@@ -1105,23 +1105,6 @@
       "title": "November’s Book of the Month: Discover Istanbul Through The Furrow by Valérie Manteau - WindsorEats",
       "title_fa": ""
     },
-    "251fadac67120dfd": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-10-27T18:04:16.293617+00:00",
-      "id": "251fadac67120dfd",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWtBZ2hzQ1pEUlJmTVlRZ2Z4Nm9IQTF0b2tPTVJUdThPRkdLcE5lempXX2F0RWNNUllVUkZYYUplLU5JaE96ZklWSGNyNFdseW5iTGhRWDVSUEsxNFZiaVJMZnpMdmtHakxidFVYeWxSeHVObEE0SjZ6OVQtWnYzTDVCdVNFcXJ0bjNEM0FIQVVJLUxoTUowRUxHZWlYcW51WG5WZg?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-20T16:10:02+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Etiler'de restoran alev alev yandı - Milliyet",
-      "title_fa": ""
-    },
     "252f5f8942359339": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -1411,6 +1394,23 @@
       "title": "Arnavutköy’ün En İyi Restoranları ve Balıkçıları 2026 - Oggusto",
       "title_fa": "بهترین رستوران‌ها و فروشندگان ماهی در Arnavutköy 2026"
     },
+    "3014c5bf4eb8d7b5": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
+      "id": "3014c5bf4eb8d7b5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0xQT3VRRmtpLWJsRVFXb21oZVNoOWhkSTUwQXBnbC00d0hUMXQzR3FsQnN0XzlkLVBGcHdZTzZnU1pMajRSeGRSTEhWeHBDRThoal9LcnlKZkx4YW9rLW8wTFhiemh3blA0dnc0ak1hQXBPZWl2VWI2TFROZzBPRldxY01Cd2JSX09Ga29lVmItckU?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-11-29T04:05:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Ayvalık lezzetleri gastronomi fuarında tanıtıldı - Saray Medya",
+      "title_fa": ""
+    },
     "30ce326b5e896008": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
@@ -1686,7 +1686,7 @@
     "3d6464333384a8c2": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "3d6464333384a8c2",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUXNOM0V2dHZhdlRSYnRXa1FCZTA1ZU9KTXpiZWF0RlItaGlKb1lncmstVHlPazdxcEpOMVhObWtwcXd4QVBiT0tvQ01KRWtvSWpoYmZhN3ZBemUzN2xRUXQyQm90Wko0a2NXbE4wc1UtZE52ak83aGdHdjh6WlF0WnhTSVRjMnMwOFV2MlJGZVRxbm8yZWhZaEJ3NXJxNzliRUtPZjVCZmFKMU8wSU91VF95b21Qd1FMc3cweHcwMktSNXJVaWo1LTZ3M1ZzeHNSS3NrZWpPTVZKUQ?oc=5",
       "message_id": null,
@@ -2281,7 +2281,7 @@
     "52956e6b92ea7a43": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "52956e6b92ea7a43",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN1pselJDaGpQMzNXQWNmWDFENnBndGpsbkJvbDlQaEtOODJCaXladE56Rkpfc1RudmdveVpvWndaSld1Z0lSd1BaQ3hRUEg2ZGJNUmVkUi0wUVl4ZF84dG9icnBjMjVoRnYwTEt6YWZtWEhBcHR2MnZrUUxmeEpWQngtekZIbTROUmJJazlyM1R2WmcwSmlxZ3p6Y0c2U1VpUl81Ul9yamlleUNTLU96TWIzTWdtZDdoWkVvTWN5ZmpqVjhWNFZRQUtiS09JbUFKRXo0?oc=5",
       "message_id": null,
@@ -3369,7 +3369,7 @@
     "7e7bd116a90c6253": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "7e7bd116a90c6253",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFUwM0tkUS1OaUwyNHp0ZHBmSjFoVWRrSjJDMUJncDNIQklWcGYxRDQxVGJvbDlscWw3clhva2xvYTMxb0gzeGRYbEI2OU1lUWxkeFZ4UmFQTTNEWDE5LThVbUdBX1E5TXozRTZZSHZhb2FqYjB2ckhNOWhGWFlxUi1qaUdmS3RPVVBvNmJvdGFvazNzQW9sZzB3MA?oc=5",
       "message_id": null,
@@ -3998,7 +3998,7 @@
     "97309b917c048182": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "97309b917c048182",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUpfeHd5WWFVMVRFLVp3dzVSNlhhLTQ2c2NlUFhNZkRsTnlVb2VFQTkwZGpDNnE2X0tyaWZaUlNSM25hOUxvTV9rekplN0JvVHB2TlE1T3I4TFVDV1I1RG5vY1hNZk1xb0xzOFJBU3ZyZjAxR3FuNW1KOEJoRFo2YzJXTjlTOS1BeDNjRFkwazE0Qms2MFlOUHBxQXdKSHdiMVBPcURTUWpxQXBu?oc=5",
       "message_id": null,
@@ -4811,23 +4811,6 @@
       "title": "Şebnem Ferah, Çukurova Üniversitesi Festival Alanı’nda Adanalılarla Buluştu - Medya Yenigün Gazetesi",
       "title_fa": "Şebnem Ferah در فرست‌قها دانشگاه Çukurova با مردم آدانا ملاقات کرد"
     },
-    "b3a561afe5e5cdc2": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "pollinations",
-      "first_seen": "2026-10-27T18:04:16.293617+00:00",
-      "id": "b3a561afe5e5cdc2",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2RNV0ZRWm96ZkdDdUtLZ0E4MHBxbGJpX0VERm5fWGdselJZRGdZV3R5U3RSeC05OEZXTWlDa2xLR2ktUm9MSWlVZWR6UENfclppaEhLY1gyRU9laTh6RTNaSUhZeVE4YlE3TzlZdDM3SmlMRG1ITGhUbWFVbVREcVgtaUllSE1PSzVYQ1g3YkJzc2g3U1U2Zk1BX2ttUQ?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-27T16:02:14+00:00",
-      "score": 0,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Police search after 'dine and dash' leaves restaurant out of pocket - The Hereford Times",
-      "title_fa": ""
-    },
     "b422e9352037c190": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -4981,6 +4964,23 @@
       "title": "İstanbul'da restorana silahlı saldırı! Arkadaşlarının yanında vuruldu - AKŞAM",
       "title_fa": ""
     },
+    "b9ac985781c1fb52": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": "pollinations",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
+      "id": "b9ac985781c1fb52",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTDJ1aGRqZFRyaWl5TEk5ejZUZllUQkd1MmZlRmVJUDRVN1EtUW52M2dUVVF2dnl5eXJtdk84anEzM21OQmh4S1hJaFc3emV5S3FQUEl6b0t0REZuN3ROUTAtbDM5UURNZ2FvSWFMenhJSjJ1aml6Mlh1TnJSZTJOR3NnUQ?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-11-29T05:30:00+00:00",
+      "score": 4,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "عنوان خبر از معرفی فرهنگ گاسترونومی آیوالیک در استانبول می‌گوید، اما جزئیات کافی برای ارزیابی ارتباط آن با مخاطبان کانال ارائه نشده است.",
+      "title": "Ayvalık’ın gastronomi kültürü İstanbul’a taşındı - Yeni Bakış Gazetesi İzmir",
+      "title_fa": "انتقال فرهنگ خوراک آیوالیک به استانبول"
+    },
     "ba215474f92e7aa9": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -4996,6 +4996,23 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "Gastromasa’da 11. Yıl - gastronomiturkey.com",
+      "title_fa": ""
+    },
+    "ba3a107fe311a340": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
+      "id": "ba3a107fe311a340",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR01HZVRkUXBla21LMnhSNWIyMjljaW9uYXRUQWExNE9SQ0p1SllsdGpNYkd6X1gxX2ppYjBKU3Z5ZFdQUkNWc1NqWVprOFJSTDlKcjl5OHNxblNzcUxDSjV4emlhUHNwYThUZURWdVN1TTU1Z2pHdVNQbHN0Z2M4RTNGNTlqREVLUzAwbXJERFh4QWhGcGJpYnNjRzZ6NV9jcDNVSTYyMmVmWk1fblRTVTRXT0M?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-11-28T12:15:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Başak Gümülcinelioğlu Grand Maison İstanbul'da: Gastronomi Dergisi Editörü Hande Olacak - Televizyon Gazetesi",
       "title_fa": ""
     },
     "ba92d242222dba6d": {
@@ -5287,23 +5304,6 @@
       "title": "DoubleTree By Hilton İstanbul Maçka, Perran Ocakbaşı İle Gastronomi Sahnesine Giriyor - Turizm Gazetesi",
       "title_fa": ""
     },
-    "c5da07a1cf22bb66": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": "pollinations",
-      "first_seen": "2026-10-27T22:15:16.311031+00:00",
-      "id": "c5da07a1cf22bb66",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmQzaGV0UHJ4RHZCcEFKWnBFZlFZdmtaNGl4M2NQOUlRUmhCbGxMakc1NXVyZ3c3OGF1UEJOX21ubzJNanRUQjdNdUxHblBiVXBzcUg0MC1qX2pzMFRWTFBhejV2NEJVNzJmbWp4VEx1VVBXQXZ4TllSdjc5MVJEbGpSSno?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-20T16:28:00+00:00",
-      "score": 0,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Etiler'de restoran alev alev yandı - Yeniçağ Gazetesi",
-      "title_fa": "رستوران در Etiler آتش گرفت"
-    },
     "c86d4b039011ebd7": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -5511,7 +5511,7 @@
     "cf15289931e31ad1": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "cf15289931e31ad1",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUkFEWERHYjZaR3FCU1IwblB3a3VISW8zYXM1a0ZScjVrZ2k2UTlhY0twVXBUMm5wMS02ZDlyQ1dibzBjTXFISjZURHVUckhBUGc5RDU5QVBWVzJLRnZhVFNnVUNYMjR6NXJYRVYwOHV5S2ZadmFkQXB3UXJZdUt2UEZPdUNjbkdtZ091eGxNM1RWZ2U0eUpJMXNacGRWTl9kSVhTdzA1SjJOR0xOTXV1YVZYRklEOFhtSU9vbkk5QzU1cXdmdDFSclhfNHdkcFVuaXVUcUZB?oc=5",
       "message_id": null,
@@ -6072,7 +6072,7 @@
     "e23028ead528037e": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "e23028ead528037e",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelpGVFd6TkVzLXE1RXV5NmZyZmlBYWNIX2tIUjZlSnY4OVR4WXhEeEFNY2JpWmhnbE82Tm8wd1FXYjZESUFGOEFDQ0p5OE1IdzJDb0pHTDh6azJsNkcyZVhhU0tjQzNiUDZSZUhhXzR4X3Q1MUZJMlFuQVZZTW1WN3R6LUNuUGdGdG1WRlZMQ2FuUHhhbW1zVnZWYmNxeVJlOVFabG1QRlRWeEhBc2fSAVdBVV95cUxNSDRHVFh1WEFzLTRKTldPLVB0aEpoSXdCYm5WSDNhakhpdWdhbEV4WGhIUXJORDl2TS16eVYyMXE2bHRRT1NuQnVLcTdSc01ZTmhmQjZlb00?oc=5",
       "message_id": null,
@@ -6225,7 +6225,7 @@
     "e601f667608ea1df": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "e601f667608ea1df",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRW5lLWZWZEhnR2JlWWh4LW9tbndnYzRSQ25TSTlDbDFxV3FLQnBTdGlGOHh6a2NFaklsenoyb3N3ME9KTGxvc1lZckNIek9hZGhRM09WNEtPSGVrYWF3Wmg3cFlGblROMHhQSjVLZGh5ZkdxT1BwNHNuNG80RDdGM0xpVHNQY3FNcEtVenc3aThrcmh5eVFHa2IzTDF6cnZZYTRnLU1UVnRkSnJ5Z0VzQ0RxOTN0YmNUbzVuUmFDWS01TXpSdTlScGFqU2xZTTdweU5RMUhsemc?oc=5",
       "message_id": null,
@@ -6361,7 +6361,7 @@
     "eabdd56a33038326": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "eabdd56a33038326",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEFJVXNKalB4OUljMXZEZnhpNDhpRC1qa0szcFIyS215aXJrM1hNQ1hNNG9fSE1JdVl2MFlVdVJDa0pROTRSMUMzVFpaenhYT3FNeUJEeGpRWlRaQnlOVzRmckRYNHkzd1RmcTVvRVd3VjQ5d1hZaWNTZVFITFZXbndvVVZ2ajd4c2c?oc=5",
       "message_id": null,
@@ -6786,7 +6786,7 @@
     "ff1c9d56c55f3deb": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-11-28T20:08:42.032932+00:00",
+      "first_seen": "2026-11-29T07:29:57.431042+00:00",
       "id": "ff1c9d56c55f3deb",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVmU1R2tCdFF4VkV4V2hadEJQU3YybWt3d1lLS1YzeUlGZG14b0wxOFhuTW9FVThnS1p1TFNpRUFHLWhBMVRGbWJZOTc3WWJJWXdEVDM1ZlNPbGVkbU5NbXpQRkZqRGdCd3RUa0VTdmliLVdHd3FMWHhHT2JRMDZ1WkpZWFMxeXl5eWpDbldkdEwxUzJURDM1WU9tZEhiazYxNUZfWUN3QXA0REZkOW55NzRna1g3Rzg1dGpRRW44MDBHMEtL?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-01T13:26:50.560924+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 3
-    },
     {
       "at": "2026-11-01T22:03:26.850164+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-11-28T20:08:42.032932+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-11-29T07:29:57.431042+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
