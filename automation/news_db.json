@@ -1,22 +1,5 @@
 {
   "items": {
-    "0063aa507a3039ae": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T05:50:57.616698+00:00",
-      "id": "0063aa507a3039ae",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5QSm9mSEZvdktpQktoUTdRUHhUSkp4YkctZnJaNElKcFRzMTIwLXlKLW04OWZmdDEyZnQ1ZlNCVnBKLTdrT1g5bVBOeV9oTERBN3YyLXh0b3F0MFZxNTQ1QUV4eWNnaE5EQnUtOGxzeWx0LXkwNmh6UkJIeFFSS3VQdWRpWmxuU2Q0UjN1c196QXJWLS1ENTk3RFBSenlzekpEemRWLUxvY3JRcWY1N2hkTnLSAbgBQVVfeXFMTmR6TGxqMDZDaTNnOHduRGp1U0g3Z0U5MlNORHBqVUUzd2VvWmNuV2dPZExMeXpCUkc5NGNTc1NCQ2tnSnBGTG50MWt5aUF4TkFnZlllcTZrZ3pGOXF0LXJzZWNGbDhsRzlTVEdBOGVxQkhlQ3BmbTcyaTFrQWw1WFF0OGFmc1VKdThaUmlSeVh4REE0ZW85ZG9MTjBMb3ZyUDhtM1BxS051WWY3U180ekNlb2VpRWgtcw?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-26T06:54:00+00:00",
-      "score": 2,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "کسی ۱۰ سال کار خود در گردشگری استانبول را رها و در بدرم çiftlik کرده",
-      "title": "İstanbul'daki 10 yıllık turizm kariyerini bıraktı, Bodrum'da çiftlik kurdu - DHA | Demirören Haber Ajansı",
-      "title_fa": ""
-    },
     "019c5a92d2d0ec55": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": "pollinations",
@@ -543,23 +526,6 @@
       "summary_fa": "این خبر دربارهٔ فستیوال کمیک در کادیکوی بود که سه روز طول کشید و برای علاقه‌مندان به کمیک برگزار شد.",
       "title": "Kadıköy'de çizgi roman tutkunlarını buluşturan festival üç gün sürdü - isthaberler.com",
       "title_fa": "فستیوال کمیک در کادیکوی"
-    },
-    "0eb79b648343e51d": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T05:50:57.616698+00:00",
-      "id": "0eb79b648343e51d",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcDJBRWNpSUlyWmxfMF95VzZXdmZHdUYtOWtLSGRhcTNkQVhoN2pRWlB1UEFPMk9QRENPbnM1djBOa0hpRWF6aVEzY1FOX01DY2ZSeDJYaUNvV293VFZPWUtZcm1pTmZPSGZSV0lPYzlUeENmb2Q1cjlWdEZwQkRlTVNETzh1dWJUY2NjWFNtTDZlVEYyRDNFSXhLQ2pIRWNfcGM4YUpJYTJRRVowSmdHMzRpLTNKaEZPN1diRnBhaFAwSW1aWEN1US1LNjBtYjdGeEhEVG9RTTJIZ1ppQTRaZEVhM1Foai12X3BxS2hsTm0?oc=5",
-      "message_id": 93,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-04T19:46:22.322555+00:00",
-      "published": "2026-10-28T05:23:51+00:00",
-      "score": 8,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "مون델ز یک محصول جدید به نام طولرین پیستاچیو در فرودگاه استانبول عرضه می‌کند.",
-      "title": "Mondelēz WTR launches limited-edition Toblerone Pistachio Gelato at Istanbul Airport - DFNI",
-      "title_fa": "طولرین پیستاچیو"
     },
     "103aab3dcee96a15": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -1108,7 +1074,7 @@
     "261810fcdb42adb1": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-05T07:48:26.759245+00:00",
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
       "id": "261810fcdb42adb1",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnVVRTFuV1ZUZExzWklmVFdjOTJBTTMxU2lMSmdwbjZLM05jS3JFb2VsSnZrcVVwZFg1Qi1zTFd4RHhTd1c3b0ZFRDB0dFZTNGk4OUEycGVBQnYxNHRHWk43a0dxM1d2cUNYNFFvT2pUMTE1czdLRTFHUDVvdnI3VmF1QmZYa3hrMjBLdEhrZ2lLTHF6SUNib2RyY20weEJfWjlKNThOcndVQ3I1d3pQenVldjM2RjlCNUlR?oc=5",
       "message_id": null,
@@ -1530,6 +1496,23 @@
       "title": "Gastromasa, 11. Yılında Dünya Gastronomisinin Önde Gelen İsimlerini İstanbul’da Ağırladı - Fuar Dergisi",
       "title_fa": ""
     },
+    "34dd85453da57d17": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "34dd85453da57d17",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmpkX2Ffd29PZEhpRlRZWmx4RlBUWTZRWVNNMHNpS19aNzRmYy02SllzVXRhQVZVa3J0dklSbUVNUzBEMG1XMFZFcWRleGRqNG5Wbk1wbkE1ZEtXUzdubEo0SXFDZV9CUm52VFpWY0szQnFJOGdMcGpHRFJhcnpjSHlSRnUzZlZONzk2SEpWYnBQaU5fOTgtZmt6RkFsd1ByeEZmSk9MU0pRTHU4LUZncUpKTFhRdmZqU21jVmVzM2E4RGVTUk5F?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T12:35:40+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Geleceğin hukukçuları Üsküdar'da buluştu: Akademik bir festival havasında 9. gelenek - havadis.com",
+      "title_fa": ""
+    },
     "3528576b8a9e4976": {
       "cat": "رستوران و کافه در استانبول",
       "engine": "pollinations",
@@ -1804,20 +1787,20 @@
     },
     "3d7ac1026dfd9e38": {
       "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-12-05T07:48:26.759245+00:00",
+      "engine": "pollinations",
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
       "id": "3d7ac1026dfd9e38",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYU9GLW1waUtxUS1ybEdXR2RCWnlzRmstY2liajAyazFPYll3OE1mNUZfVlp6MVdlZVBjRVcwQXIwVUVlU3YwTXhzQmNPbU5meklJd0NLSzNfQTktVFk1b1YyYVVkV1NFZ1l0ektoMzNPaXFMSm5ISGJUaGlZS0lTSl9uNUtwX1pTVm5IcXoyNzRMeDFETFBLOVMyQmRyR3puMzRMa0Y2UFZQMVB6MmpvdldNdi1pQV9hem9YVTFTS3I1cDNKSzlR?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-12-04T23:37:43+00:00",
-      "score": null,
+      "message_id": 131,
+      "post": true,
+      "posted": true,
+      "posted_at": "2026-12-05T20:30:40.356477+00:00",
+      "published": "2026-12-05T17:28:03+00:00",
+      "score": 9,
       "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
+      "summary_fa": "در گزینش راهنمای میشلن ۲۰۲۷ ترکیه، ۲۸۶ رستوران رتبه‌بندی شدند و ۱۹ رستوران ستاره دریافت کردند.",
       "title": "Michelin Rehberi 2027 Türkiye seçkisi: 286 restoran sıralandı, 19 restoran yıldız aldı - Gazete Oksijen",
-      "title_fa": ""
+      "title_fa": "انتخاب میشلن ۲۰۲۷ ترکیه؛ ۱۹ رستوران ستاره گرفتند"
     },
     "3d9c2ab6896a7bce": {
       "cat": "رستوران و کافه در استانبول",
@@ -2021,6 +2004,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Michelin Rehberi 2027 Türkiye: Anadolu’dan Hangi Restoranlar? - Oggusto",
+      "title_fa": ""
+    },
+    "4603274445081062": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "4603274445081062",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2RmTUVJRFNLSkJpZFNyOGw3MEtDMVpULUMxeHpQVTNsTjhIandYc1JuQVpkdHVnMUpGN1QwZHRJYzlSVjdETlB1UWl6blVsajkwOERveEdQaDU4N3ktSEstSEQ2eXJiRTVMOTk4WmM1Q3BHSzY1LUdTV2JUMWlsTm1OTm96a2JVNTdvNEVfdw?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T11:10:13+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "MICHELIN Guide unveils Türkiye’s first national selection, with 286 restaurants - Aposto",
       "title_fa": ""
     },
     "46e8eeb3a3722c13": {
@@ -2465,6 +2465,23 @@
       "title": "6. Korkut Ata Türk Dünyası Film Festivali, İstanbul’da başladı - https://www.ensondakika.com.tr/",
       "title_fa": ""
     },
+    "55a5f84fd9c67337": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "55a5f84fd9c67337",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BVTc5ajkwYjQ1MWJJci1CV2lpM1g1aGc0S0FGbW9HU0xjVThKWHhObVVEQkRNeWIxRkVzekNWM2NqN19wUkY5X0RWbTY3d0ZQUEhqUHlBN0s5WEdzb25FeU9SbE9pdm5KdHRuVVdBS2dFbGU3TU5tV2dyWnRQZw?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T12:38:01+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Ocakbaşı lezzetleriyle yeni yıl - gastronomiturkey.com",
+      "title_fa": ""
+    },
     "55ad9bfa123c8ae9": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -2788,23 +2805,6 @@
       "title": "Vienna House Türkiye’de - gastronomiturkey.com",
       "title_fa": ""
     },
-    "6570156fa3ac457f": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "6570156fa3ac457f",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVEVxeFN4dmpzMTBLWUZ1aU9ITXo4YnFUUy1QR0VjN2MzYXJkZ1ZFNkpSOFVtUTU4RUxXbmd5b0YtZVBzNzd3dUNQR3VYdG50QmYtYmM1djh6Mk8wSjV1dk9UX1h6MHhxY29sd0hieVhBa0VuWDMxZnBsb3JIdw?oc=5",
-      "message_id": 99,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-07T05:59:36.141590+00:00",
-      "published": "2026-10-30T11:09:00+00:00",
-      "score": 8,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "جشنوارهٔ آینده شеф‌ها در قلب گاسترونومی استانبول",
-      "title": "Geleceğin Şefleri Gastronomi Dünyasının Kalbinde! - Marmara Bölge",
-      "title_fa": "جشنواره آینده شеф‌ها"
-    },
     "65dfb8dbaeb16131": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -2889,23 +2889,6 @@
       "summary_fa": "",
       "title": "170 yıllık Fişekhane’de binlerce yıllık zeytin yolculuğu - Türkiye İş Dünyası Haberleri",
       "title_fa": ""
-    },
-    "67c8cacc9eb3638b": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "67c8cacc9eb3638b",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWRVOEg3N24wRjNFb29xbmdJWks0dDI4OF9zUVJZNUItME9wcGJQdlU0WGZiRGNZbm5zRUhfMVpFOHVuNmR3WmZpR0Z4RjI5dmtLV19sRzMtSk8wZVJWb3RpcVp6Qlpmb0dwQkk2a1pYeXR1WWcta0t2Sk5KNDZVWXQxRWxjRmh6dlZvaGVB?oc=5",
-      "message_id": 96,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-06T06:49:26.649730+00:00",
-      "published": "2026-10-29T23:45:00+00:00",
-      "score": 8,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "کاخ چیراگان استانبول",
-      "title": "The Royal History Behind Istanbul’s Çırağan Palace Kempinski - ELLE",
-      "title_fa": "کاخ چیراگان"
     },
     "67d13de9fc2079cf": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -3060,23 +3043,6 @@
       "title": "Gaziantep'te BOSY Chef's, İki Farklı Mutfakla Lezzet Sunuyor - Mersin Haber",
       "title_fa": ""
     },
-    "723e4449261a48eb": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "723e4449261a48eb",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CUWY0ZGdMX0FKNmRMX2k1am9oT3pHZWpvdHd1Si1nSE9HSUJ1RERlOEdUQjNtODg4QlFWd3duZmxOaXV4MHM3SnZMM181ejB0UTFxY1Q5MGxUMWZHcnNoR1lFTUxCMUl1NEJxWHhodmR2UQ?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-18T07:00:00+00:00",
-      "score": 0,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Choi Myung-gil Agrees to Sunday Dinner at Crystal Hotel's French Restaurant With Baek Do-gyeong - www.famtimes.co.kr",
-      "title_fa": ""
-    },
     "7254a0fda963b016": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": "pollinations",
@@ -3109,6 +3075,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "MasterChef Jürisi Somer Sivrioğlu'nun Sidney'deki Restoranına Kayyum: 72,4 Milyon TL Vergi Borcu - Para Analiz",
+      "title_fa": ""
+    },
+    "72f7d5a5e0b37b8b": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "72f7d5a5e0b37b8b",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWVVUGRRaUR4UUJzQWd2LWVTd3V2N0xLRjRQVzlzSWl6aDIwRnlLSUhUMloxRXoycmY5dS1ham9GY1hlc05SZFp1U1FYdnlWbHRmUUFveno2ZVd1azdRN1FSZzRWb05WdzUycG5EanRCaWJJWEx3ZUhLY0M2TTdPUWR2X2RNM2JvUlRvNHFLeGpjMHVvVWoxNU1wTGlSNmh0TzNyc1c5NXlrNGUzRlloQmVGZkstdENVVWtuWHJpbEM1QdIBygFBVV95cUxQd2c5eXVLM0NTZ1N0cHJ5dWlIRHZjZFhxcWFQTndoTzZ2Z1VPcVlOWkM3Tm9jUnFTUVRtSXdkc05mNnU1NUhBMzFoTnBTTy0yazBnbVgtZGNDQXBmYWxOcVdqdThYaGJjdUVnMWpVZkoxUmFCTzJPZkx6RlQzdUMyTlR6ZWt0ZGkwYzNhczIzMy1oV2xVRkhMZkJkX0VSXzVTZy1peGE0VEhfMUtJRldYajVuUlNEWVBPNFMxcVV1bWhzUVFfQnQ0T1pB?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T08:55:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Lezzet Noktası olarak seçilen 118 restoran Michelin Rehberi 2027 seçkisine girdi - Haber 7",
       "title_fa": ""
     },
     "72f8ba71458bc344": {
@@ -3264,23 +3247,6 @@
       "title": "MIX Festival İstanbul'da 10. kez sahnede! Kelis ve WhoMadeWho aynı gecede buluştu - isthaberler.com",
       "title_fa": ""
     },
-    "78e22040a2a4c863": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "78e22040a2a4c863",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGJlWlJ3dmFmcC1raTgwbU9uUjFxUERqSzRIMUxMMWFrRGdjczBUNjJhU0JaUEphTHFOOG91T1UzeUxsZGdhUy1DSDVIYlhJRWpEeTBYQ2FqTWNxYm42VDdIUzl6V0M3cm4zT1FJRmNyOU42c1duZ1FsOEFPWmVXYnJMOGNaTXRKbW5BTWZXVk5SSHBGa1hkZVFwOXI0UDQwSEE?oc=5",
-      "message_id": 98,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-06T19:25:25.468467+00:00",
-      "published": "2026-10-30T08:25:24+00:00",
-      "score": 8,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "бургер و لابستر首ین شعبه ی خود را در استانبول باز کرد",
-      "title": "Burger & Lobster’ın Avrupa’daki ilk adresi İstanbul oldu - gastronomiturkey.com",
-      "title_fa": "бургер و لابستر در استانبول"
-    },
     "7afe6f7af4cca6f6": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -3330,6 +3296,23 @@
       "source": "Google News — Istanbul food",
       "summary_fa": "",
       "title": "Willesden restaurant hoping to 'defend our title' at national kebab awards - Kilburn Times",
+      "title_fa": ""
+    },
+    "7be75002ea845c7c": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "7be75002ea845c7c",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGRHTGVGUzh6WEFwdmpTOEJlUFRLZF9nbkxsdFVaaHhOZm9KQUQ5RUdQbkpzY3N1SzVnV1lnMGZ3WUw4Y2RhMFVKVktuZHpWWWc0ektnZ25YSVhYSjRjaDVvLXA5SVNkU3V0RlJsWEQycVNyNzRDRS1Wc196RkpCajUtLVVXR0dDWmk5aEtrTzBub1NmQ1J2c2tZTHk?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T16:29:51+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Restoran önünde silahlı saldırı! 1 yaralı - Nokta Gazetesi",
       "title_fa": ""
     },
     "7c5e8f51d782b956": {
@@ -4233,23 +4216,6 @@
       "title": "Jakub Mizeracki Trio Uluslararası Ankara Caz Festivali Nedir? Festival - Aposto",
       "title_fa": ""
     },
-    "9f1b99853eb4c086": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "9f1b99853eb4c086",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmZzdVdpMmN6QXdTaGc5YzcyMFNfLVhVZVdqWndIaThST1RoUTVLSG84TzBqVDNJc2t0WUVkbGYwcDRqWjg5ZFo0VU9VbGN1Z05iRF9oTW1obWNiWkR4NUtfUzIyYlZFM2I3cW9ObWROQTdPUVdCelpGUDhQZEhHTGFvd3RKTDVjR3h2bi15a2g0ZU4xNFQzSmNaV2Mzdw?oc=5",
-      "message_id": 99,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-07T05:59:36.141590+00:00",
-      "published": "2026-10-30T09:46:00+00:00",
-      "score": 8,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "فستیوال با 'Bir Çeyiz Sözleşmesi' ادامه پیدا می‌کند",
-      "title": "Festival, 'Bir Çeyiz Sözleşmesi' ile devam ediyor! - Cumhuriyet",
-      "title_fa": "ادامهٔ فستیوال"
-    },
     "9fb7b2861f3315c9": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -4299,6 +4265,23 @@
       "source": "Google News — Istanbul food",
       "summary_fa": "",
       "title": "Istanbul Grill Catering Adds Event Venue Booking to Online Ordering - pictouadvocate.com",
+      "title_fa": ""
+    },
+    "a0ca35cd0f0806a3": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "a0ca35cd0f0806a3",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzhNLU5ETGJfNDh4VXpEb24wU2lWd1NlSV82VmdORnpvOVJQWkd5aUxJNzRLZG50X3lweklZNDRyekl5SFl5VklVaHE5cU5mM2ZEYkhlU1ZTYmtHMFN1OFpmY2VKT05fc2F1NGhEQ2dvd2VtYU5Ibnp5a21icnp1cUZJQW5OdGMtSmJnZ0ZVOXprVW1lS0FSelloTWx1RzQ?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T16:02:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Küçükçekmece'de Restoran Önünde Silahlı Saldırı: Bir Yaralı - Kızılırmak Gazetesi",
       "title_fa": ""
     },
     "a0caf5407d45a8a1": {
@@ -4419,23 +4402,6 @@
       "summary_fa": "",
       "title": "Beyoğlu’nda şehrin tadını çıkarmak - gastronomiturkey.com",
       "title_fa": ""
-    },
-    "a3bc511a92c17d76": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "a3bc511a92c17d76",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUFncmZ5SjhoR00weGlIQUZKUXVQeVFlV3F0dFJoc3R2elhpdmtXZ2dhUU9lTHBaNWVkUjEwbGRCTUZHbXIxaUUyb2k5d1lVMjV5S3d1Sk9Id1VCbjZkSGJMWWRjcEZPNVNjcTlKa1RINFdhZk40WURBUlBGYWZjc3o1dE3SAYoBQVVfeXFMUFFocUsxS2hSRk1OSGI4SnJZR2dJYmxWMlhXYmczT0dlaDZnTjVWdkZkTzVDZF9wLUdHM3BKekZlRHNySFU5VW9vTmh4akJOMi1WS0Fsa2ZHUmhDeHBEUWd6VXE0U2RuY2ZCMW1fSXNJQTVvM09YRG8zS2JxRkNnVXFLYlpTc0I1MFF3?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-29T12:02:00+00:00",
-      "score": 2,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "رستورانی در استانبول به سایر شهرها نیز جذب مشتری می‌کند",
-      "title": "Yalnız Kocaeli değil, Sunay Akın'a göre Bıçkıdere İstanbul, Bursa ve Sakarya'ya da hitap edebilir - Çağdaş Kocaeli Gazetesi",
-      "title_fa": "رستوران در استانبول"
     },
     "a3f2010ad8b7ccdf": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -4828,6 +4794,40 @@
       "title": "Doğuş Grubu'nun 11 restoranı Michelin Rehberi 2027 seçkisinde - Haber Gündemim",
       "title_fa": ""
     },
+    "b6e5738dfba91385": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "b6e5738dfba91385",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX0xHUk9ZMEZmSk1UYzBwSDNNVzNkZFdfaHF1OExPN1o2V3hYTjdSTnJIU2hWUWxIckJIcGRpREsxb1drbjhsRm9DSWlDbTlIVU9qNkZqOWE5RFVlcGNlOVEzWGxRbmtNMzUycmhoTDRFeDN5SDd1ZFk0LTJ6Mm42TDRwZUNMMHYtc2JxMkRya0daZHcyaDRyR0F1czNDUQ?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T08:57:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Konya mutfağına Michelin ödülü! İki restoran tarihe geçti - Saray Medya",
+      "title_fa": ""
+    },
+    "b70ff3f800e040df": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "b70ff3f800e040df",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDhLOUVlaVlmT0pCTzJUOTd6SVV4V1p5WVRCRVU4LWEtdnZDdFV3aWQwaGZ0cnUtd2UzTllfZm5ETTNFMUZGMEFGNGxpYXBOVkhOeG5jXzE3YnRzMERHQkljNTZydUJOcThFTktrVkc4WWMxTEU2SHc4YW5JeTJCbjV2Y3R5NzdkRUxpQ2NTSWF6UTEwYTBRTldqYXY4cnlONEp4emdaekkwWVHSAasBQVVfeXFMTzQ4SzlFZWlZZk9KQk8yVDk3eklVeFdaeVlUQkVVOC1hLXZ2Q3RVd2lkMGhmdHJ1LXdlM05ZX2ZuRE0zRTFGRjBBRjRsaWFwTlZITnhuY18xN2J0czBER0JJYzU2cnVCTnE4RU5La1ZHOFljMUxFNkh3OGFuSXkyQm41dmN0eTc3ZEVMaUNjU0lhelExMGEwUU5XamF2OHJ5TjRKeHpnWnpJMFlR?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T08:39:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Michelin Guide listesinde Gaziantep'ten 6 restoran yer aldı - Sağlık Dünyası",
+      "title_fa": ""
+    },
     "b90f20818647d21a": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -5066,23 +5066,6 @@
       "title": "İstanbul’un En İyi Sushi Restoranları - Oggusto",
       "title_fa": "بهترین رستوران‌های سوشی استانبول"
     },
-    "c134c46c82eb3f30": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "c134c46c82eb3f30",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSnN5VzhJakhTWklXcmp4Y09oNzVxU0g3RThRQUhUQS1Cal90WHhKRDk0dTlRZlFfU0ktS2NBWXFzeGw0elhEWWdBQmFnTEtfcnNMUHI4Smh4NWpXeVllcWt4QlpNTGVBODlRT2JnSkJFQQ?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-29T21:46:00+00:00",
-      "score": 0,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Jang Dong-min recalls banana import liberalization and price shifts from the 1990s - www.famtimes.co.kr",
-      "title_fa": ""
-    },
     "c18e60a4f9527738": {
       "cat": "رستوران و کافه در استانبول",
       "engine": "pollinations",
@@ -5099,6 +5082,23 @@
       "summary_fa": "این خبر دربارهٔ یک رویداد جنایی است و با محورهای فرهنگی و غذایی کانال ارتباطی ندارد.",
       "title": "İstanbul'da korkunç olay: Restoran önündeki kumsalda ceset bulundu - Hürriyet",
       "title_fa": "کشف جسد در ساحل مقابل یک رستوران در استانبول"
+    },
+    "c20263337090fc4b": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "c20263337090fc4b",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVNxOG50VjIxQUU2Q0Z3RnhEMlJpX1dMbW9KZGtsMVZfRFFYWDBHcEs1YjBJam12aEpyNVhZOTRnTjlwVDV1ZmwyQzlsVUVtQnpQbjBTSkVTcy1xajNSR2hSRGNOdWh0Qm4wNC1mM3lHQi1kbEd1cjFtaGpGRkJ4VENpNjNHRkE5S2dRQkhSVndCdWY1RnhiZU83S1V6cTBKNXh2Uk5OUXFHQlF0eVRr0gGyAUFVX3lxTE5jSm1YNzIwYzhHLUliNURDRlV6dTMxdkVrUmhRWGdWTFBUSHZWdGFhdGtFTEtPNklZUnVORU1qXzlFN254S2VQVzJpZkUtRHpDcUtxbEJ3eDN4aDg1YV9EVC1HdVFEUkl4b2h0UHJEVlJzX0ZyOTUzbzhqTE5GVE1DR05tZVBCeXAzc3B3YmtweTFKVkpkeHNkOFhzWnFvcUNMZFlIeWNiNmdPVWtlNnVIa3c?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T17:17:31+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Müşteriler varken restoran kurşunladılar: Şüpheliler 48 saatte yakalandı - Sabah",
+      "title_fa": ""
     },
     "c21d428d631e9019": {
       "cat": "رستوران و کافه در استانبول",
@@ -6069,6 +6069,23 @@
       "title": "Lucas Torreira’nın restoranında fiyatlar olay oldu! 2 kişilik hesap bakın kaç TL - www.yasemin.com",
       "title_fa": ""
     },
+    "e4c4512e92dc159e": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-05T20:30:40.356477+00:00",
+      "id": "e4c4512e92dc159e",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkZsN1kwZTZoUi1GZ3lOcVBzeG9NOVFKUkt2ZFUxZTBNR21xR1h5VFMxS2NzbWFocHJvRF9tWnpXNXFoWUdRTGM4c1BBa2hIRzBpUDJrRGZHZkwxTnM3WUdmaFl2Z3pqajctdjh6TWxiNnZGMnh4NXFaTml5ZFI3akp2R3BWVnRsd242dVltdXQzX3l1eGs0OUVR0gGXAUFVX3lxTE1UXzA4dmdkS29XMGZtRlBxb05WaFR3RG9yQUpNVTFodTVjcUxDclhOUGhCZndCVVFGcG15SDJ1VjViaEpmb2lyWFVjSjZ5eWZkQ0xKRTZON0NiM2xBNjlBNHZwVXl1U0RCRFYycmoxTVFRRlFLd2FYZDJ0UFRoSkI2Z25RYkI0aVh6bVE5N1I0MENzZW93YlU?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-05T13:45:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Topaz'ta 2027'nin ilk saatlerine lezzet eşlik edecek - Turizm Ajansı",
+      "title_fa": ""
+    },
     "e533e60ac305e6e2": {
       "cat": "رویدادها و فراخوان‌های شهر استانبول",
       "engine": null,
@@ -6357,23 +6374,6 @@
       "summary_fa": "سرآشپز مشهور مدرید دیگو گواریر با مینو ابلیا در رستوران اوگستو، جشنواره‌ای غذایی در استانبول برگزار می‌کند",
       "title": "Madrid’den İstanbul’a: Şef Diego Guerrero ve Abelia Menüsü - Oggusto",
       "title_fa": "مدرید به استانبول: سرآشپز دیگو گواریر و مینو ابلیا در رستوران اوگستو"
-    },
-    "ec075665d6a3fe7a": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T12:57:58.422049+00:00",
-      "id": "ec075665d6a3fe7a",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2t4ejBtMlZoZmFTR01TaXoyeHhUcnBwTEIxaTMtcVlKMFZ4X1NYNWxveUlFZ2V1cHllSGQ5THlFZlpqVFE1ZVBzRmt1Z0tUSHhZb1NQczE0ejNpbnBzV0FuWmhmS0Y4UklvRzhiRmIxOVFyRVlWWFVwTDF1VVRIMVdQWkp0YlFsMjcweGNKVVV4WVNjM2lYT0lPMWl3LUE1amUtbVpOeEp3ZnRy0gG8AUFVX3lxTFBmLUhWVkZGSk5XUVdoRGNyOW1lS2dnbVFiOEtPaTZwckhwVFhrR2QzaWNjTmFRdDJZTHR5YVNrMXlKSXBDdk96UC00cTZoMXhKTlp4Z1RBWVc4VHpzOTF5YjRud2d5QzNPNnd0blhrcGM1NWVIQjFBOHhRODZuSF9Hb3NReE5QZ2dmYWZYMzNhTEhxY0FuQ3J5Q19zQUYwT19adEpGbzBfOVh2QWR3aVduc3RYZ3dVdUYzdTZ5?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-20T19:01:31+00:00",
-      "score": 2,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "یک واردکننده آمریکایی به دلیل مالیات ۵۰٪ غذا علیه کانادا شکایت کرد",
-      "title": "Trump administration sued by US food importer for 50% tariffs on Canada - US Muslims",
-      "title_fa": "مالیات ۵۰٪ غذا"
     },
     "ec2dcbe1b7de8858": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -6803,12 +6803,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-05T06:48:49.145953+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 3
-    },
-    {
       "at": "2026-11-05T19:58:06.328740+00:00",
       "feeds": 6,
       "new": 12,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-05T07:48:26.759245+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 1
+    },
+    {
+      "at": "2026-12-05T20:30:40.356477+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 1
