@@ -3,7 +3,7 @@
     "014a838a7e7b56f0": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T07:36:37.195199+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "014a838a7e7b56f0",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmpkX2Ffd29PZEhpRlRZWmx4RlBUWTZRWVNNMHNpS19aNzRmYy02SllzVXRhQVZVa3J0dklSbUVNUzBEMG1XMFZFcWRleGRqNG5Wbk1wbkE1ZEtXUzdubEo0SXFDZV9CUm52VFpWY0szQnFJOGdMcGpHRFJhcnpjSHlSRnUzZlZONzk2SEpWYnBQaU5fOTgtZmt6RkFsd1ByeEZmSk9MU0pRTHU4LUZncUpKTFhRdmZqU21jVmVzM2E4RGVTUk5F?oc=5",
       "message_id": null,
@@ -561,6 +561,23 @@
       "title": "Kadıköy'de çizgi roman tutkunlarını buluşturan festival üç gün sürdü - isthaberler.com",
       "title_fa": "فستیوال کمیک در کادیکوی"
     },
+    "0e9d18b0fd1c2abe": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": "pollinations",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
+      "id": "0e9d18b0fd1c2abe",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFNrVkphYmdGY0Z0RHV4NEpUNzVzTVlVTnR4dVE2NE04bHFPeXQ1allPTFZjX05TMm1ETVo1NmdZU2htUFZVTjljSl9hT2RXYkFVQ016cEI2M0ZETFp2TU5Gc3djNDFWZnlOUG5sMVV3U1FVZFpYbUVkOTVCMXRKQmZnbGcwazdjeVkxWU9ZMFpRWU82bFhLX3BZYXZBUVZlMldCRzRBaUFncmNhSVg2Qw?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-07T07:50:00+00:00",
+      "score": 0,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "این خبر دربارهٔ بازداشت فردی تحت تعقیب است و ارتباطی با غذا، رستوران یا رویدادهای فرهنگی استانبول ندارد.",
+      "title": "Turkish fugitive wanted for attempted murder is arrested outside Barcelona restaurant - Olive Press News Spain",
+      "title_fa": "بازداشت یک فراری ترک در بارسلونا"
+    },
     "103aab3dcee96a15": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": "pollinations",
@@ -734,7 +751,7 @@
     "1769c41358bd8cec": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "1769c41358bd8cec",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83WGhBdG81aHp3T0VjWU1wNWhNcmg0dlVnc3ExZ3NPc0RNRmM0LTRrdDJMUjVhejBfSXdRb2lXS2hZYW1PVlQ2elBOQlk?oc=5",
       "message_id": null,
@@ -853,7 +870,7 @@
     "192fdd889f060ce7": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "192fdd889f060ce7",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kR3dRT3B4ZGhTNXVkSGtSTFI0S0NDa2dqM3RNeUo2TGZ1LVU0Q21PdXdNWWYycW1lREk5VC01bWExOTI2QXlXNDVvZmZSVlRYVk1yZmlaV09zYUJjbVB0OTZDQm5JTjhPbnBEa0pQMmp6b0U3NmxCYlNscTc?oc=5",
       "message_id": null,
@@ -1312,7 +1329,7 @@
     "292f3e4afe6f586c": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "292f3e4afe6f586c",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0FfV2FhZUlfN3RTNlpoZmt0SkoxVkVGMDBsS0RxalBJREFacVcyQ1RlSlBLdDFpSllsUElJSno5VGZBQWRnQ3pvZmhkcFJ5VnY1bVpMQnJTMHpCd3lGWlBqTWVwdTF3SzBvNHVLTzdXcThpVzNOS0JrakZQY3oxbWxZVmxETE5HRE1yWlF5cXBTSmhXVFkw?oc=5",
       "message_id": null,
@@ -2295,23 +2312,6 @@
       "title": "Festivallerin ardından doğaya 2 bin ağaçlık destek - gastronomiturkey.com",
       "title_fa": ""
     },
-    "4c328410b746dd7c": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "cloudflare",
-      "first_seen": "2026-10-30T22:22:07.422741+00:00",
-      "id": "4c328410b746dd7c",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQU0NmRnVpVElveTJKcWtkZnhPdlVOalZubGU3YWMxMkVKcFBnUVd2UjNZRHU0ZWxpU213OXdFV05WQ2ZoR2pKd0tHcC0yTG9Ob25fRGdnWUstRTNyZ0Z0MF92UkxVQjFYSVc4ZHJ3Tm9iczFUdUdJUnVJVndHeXpSLVVJWGZFTzRaZWYwNHNfMDdwZUp5djE5RkJ4dmw4Ty01M01ROHd1UWFKUllkU0NQc2hfWl8xbEcybkxSdXpja3FHVzh2TExmSmlqQnJkWkhFZTc5YjRFWGtJLVdSOGo2d3pKUTI1NV81UFk2LVppSGdQSGpNTExUTXBKRW41amhMV0JPQ2w0RDNuemdSVGtoYUdCMlNTMWVfYUx0aEVtSlZHRjNsYV90MlBDVjViaXdJQVZ6UHVfSXlmTkx4LTdyck50cE5mMHdhTTQwTzY3bWQwWTRXU205cGgxb21sRWtMWXZ2YnJrTGN1X3dKQ0ZjaWdweUFuMFpURG11VEx3LVNDejRSMkpxd2thOXJIMzA?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-29T17:09:07+00:00",
-      "score": 0,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "37 venomous snakes, 55 lizards found stuffed in bottles, socks at airport: officials - WCTI",
-      "title_fa": ""
-    },
     "4cf0c9ba57379cb7": {
       "cat": "رویدادها و فراخوان‌های شهر استانبول",
       "engine": null,
@@ -2536,7 +2536,7 @@
     "55a5f84fd9c67337": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T07:36:37.195199+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "55a5f84fd9c67337",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BVTc5ajkwYjQ1MWJJci1CV2lpM1g1aGc0S0FGbW9HU0xjVThKWHhObVVEQkRNeWIxRkVzekNWM2NqN19wUkY5X0RWbTY3d0ZQUEhqUHlBN0s5WEdzb25FeU9SbE9pdm5KdHRuVVdBS2dFbGU3TU5tV2dyWnRQZw?oc=5",
       "message_id": null,
@@ -2774,7 +2774,7 @@
     "620c98289513a440": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "620c98289513a440",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmVBQ1ZwQ0JXWVljeDk4bVN5dlZGZG9yMDhYVkNTQVF0MEhhWG04QzVBRUdESFdnYjBwTkZWRlM3ZGprQ2J4UzZoTVA2eVRQTTJPaVB2amlZdTg5Rng4TU92b0ZMb0E2cTJMdU5IeHQ0cG1ORFV0dURsVHpiS0x6TVpNcklNUk9TRUVmb1gtWEhCT1pxdXJmY1hIb3N4cDZTd2c?oc=5",
       "message_id": null,
@@ -4423,7 +4423,7 @@
     "a3f768c7279fb0ec": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "a3f768c7279fb0ec",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTW4wdEJKZXpmeW9DOUtJa1V3UWpMa25ocU0wLU1sUDFIVU1OSW5hU1N0cjlITThaeGRmWE5raUxjRHVFRUgtSU5fWGw0MzQwSHdpcHpxS2JEcGJWRERib2FJSnVEbmVRbTlyU2ZuRnNTLTNPMjdvcFVqcjlsemxJYlEwbTF2MU5TWmJqSFFvWU9FclY4dGtvemkwS3BPUmFjOEV1WWJqY0FUc3Z4bTladXhUbXZhUjFL0gG7AUFVX3lxTE5OMS1xVTRLYWpzSnAycl8wRzBSYnp4Tzl0OEhJZm14NE1uSFlBRUJXOTZicThBc1FQcUhJdGNIWFlmQ0ZLWUhiWEJHekdPTzhOeWdvaWRnNFpiUFJxTV81N0ZocjRUV3BNQnJoMi10VFRvWlAtbGFFWlltc2NxVWdPUk8xUGJtQ092MzQyb0NwVjhodmNrTm5wNmgyc1lURGhkOEFpSGpiSmxqM0E4bjVZMk9Ed29yYWpLRmM?oc=5",
       "message_id": null,
@@ -4950,7 +4950,7 @@
     "bac3dce430482ac6": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "bac3dce430482ac6",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWgyMDVpY0tqdVBOaXVLMFZJdHh5ZGtZNmxxTXZ1VXgtZVJsSUlyQm5ZaGdUVlp4Mk5uX3JuLUZUN1ZreVd6dVdCRHpybVZjQlkxR3F1cUFPVEM2ZW9Qa0RYcXdTWlRaaWNsem1sZ2tDNkhjSTVMLWRoNzhianB2Q2dYSVd5TWgtenhGSTRiVlVtMmhINXhMUjNtVzHSAaIBQVVfeXFMTkozMUlpTXhQaFB2ZFYxY3FMOFllclFNYm1McE1faEJ5QXd5R0l4c3U2LUNKYjdyT1FsMkx0UHRZVnE2Mmg4bkZwbGltWktjSlZQN2FsalJ3ZVBBNGlwTEpfeWp0bVFnb3pIY2lOdUZIZmo0RTZDclQwSVNNekdWbHo5clB2dTdxMDcxZnFDZHhmekZrS2dndkRYVU9pcWRLU2hn?oc=5",
       "message_id": null,
@@ -5120,7 +5120,7 @@
     "c20263337090fc4b": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "c20263337090fc4b",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVNxOG50VjIxQUU2Q0Z3RnhEMlJpX1dMbW9KZGtsMVZfRFFYWDBHcEs1YjBJam12aEpyNVhZOTRnTjlwVDV1ZmwyQzlsVUVtQnpQbjBTSkVTcy1xajNSR2hSRGNOdWh0Qm4wNC1mM3lHQi1kbEd1cjFtaGpGRkJ4VENpNjNHRkE5S2dRQkhSVndCdWY1RnhiZU83S1V6cTBKNXh2Uk5OUXFHQlF0eVRr0gGyAUFVX3lxTE5jSm1YNzIwYzhHLUliNURDRlV6dTMxdkVrUmhRWGdWTFBUSHZWdGFhdGtFTEtPNklZUnVORU1qXzlFN254S2VQVzJpZkUtRHpDcUtxbEJ3eDN4aDg1YV9EVC1HdVFEUkl4b2h0UHJEVlJzX0ZyOTUzbzhqTE5GVE1DR05tZVBCeXAzc3B3YmtweTFKVkpkeHNkOFhzWnFvcUNMZFlIeWNiNmdPVWtlNnVIa3c?oc=5",
       "message_id": null,
@@ -6089,7 +6089,7 @@
     "e4c4512e92dc159e": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "e4c4512e92dc159e",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkZsN1kwZTZoUi1GZ3lOcVBzeG9NOVFKUkt2ZFUxZTBNR21xR1h5VFMxS2NzbWFocHJvRF9tWnpXNXFoWUdRTGM4c1BBa2hIRzBpUDJrRGZHZkwxTnM3WUdmaFl2Z3pqajctdjh6TWxiNnZGMnh4NXFaTml5ZFI3akp2R3BWVnRsd242dVltdXQzX3l1eGs0OUVR0gGXAUFVX3lxTE1UXzA4dmdkS29XMGZtRlBxb05WaFR3RG9yQUpNVTFodTVjcUxDclhOUGhCZndCVVFGcG15SDJ1VjViaEpmb2lyWFVjSjZ5eWZkQ0xKRTZON0NiM2xBNjlBNHZwVXl1U0RCRFYycmoxTVFRRlFLd2FYZDJ0UFRoSkI2Z25RYkI0aVh6bVE5N1I0MENzZW93YlU?oc=5",
       "message_id": null,
@@ -6242,7 +6242,7 @@
     "e6ff97fd1a9660da": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-06T20:32:58.922828+00:00",
+      "first_seen": "2026-12-07T08:15:43.147433+00:00",
       "id": "e6ff97fd1a9660da",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclcxbzh5QXYxT2RpVWpKcXQxcFg3MThseFh3RkE3Y3ZKU0FIbHc5U3FQdG9XdFkzaEpqYTRNRE1Od3NIZ0N3cXF3eWM1V3VLRDhjUzFRUkRyaTVBM0c0U28ybjRlTU5FdzhlTDJLMUd0eGl1UkRhSFNFMjNuQTMyQVZFNE0yWncxQnI2ck1OVdIBlAFBVV95cUxPZTZKNllNRkdpS3B1T1prVF9SVFQxVzZBX0d1aWNzMHF3ODV0bkZxWDhtUXpJTDJFWVVDMzJkVHQwYWo1YWtNMXh1Y0FDa0t1dzh6VzdEaC1IeUJLTzBuYmpueUd2SE92aXZFSTR0aElZYzQ2RXpKYzNwWmJuUEZRS3A0a3UyaGl0QXBfajBHY1ZuQnNV?oc=5",
       "message_id": null,
@@ -6803,12 +6803,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-06T19:25:25.468467+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 3
-    },
-    {
       "at": "2026-11-07T05:59:36.141590+00:00",
       "feeds": 6,
       "new": 12,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-06T20:32:58.922828+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-07T08:15:43.147433+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
