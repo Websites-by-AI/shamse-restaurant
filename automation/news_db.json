@@ -51,23 +51,6 @@
       "title": "Bu Festival Bizim 2026 İstanbul'da Başlıyor: Güneş, Melody’s Echo Chamber ve 13–14 Kasım Konserleri - Doğayı Dinle",
       "title_fa": ""
     },
-    "021376b22d7c2b82": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": null,
-      "first_seen": "2026-11-01T22:03:26.850164+00:00",
-      "id": "021376b22d7c2b82",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JWjNoS1ByMDFzNDNidnRGb1FjMlNFSDk1QWJVQkRycWVKVXNteXVZV0tvMnFwbGFka3F0bXA1UDFUa3ltYUhvR0Fid0lmaURaZ3ZnYWxacFlVWVpBZEt0Y0NZODdMLUh5UGJLLWMxVmwzQQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-28T23:14:00+00:00",
-      "score": null,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Handsome corn vendor in Türkiye becomes SNS star with millions of followers - famtimes.co.kr",
-      "title_fa": ""
-    },
     "02614c4b4ddd2411": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": "pollinations",
@@ -169,6 +152,23 @@
       "summary_fa": "استانبول در گاستروماسا ۲۰۲۶ میزبان بیش از ۶۰ سرآشپز شناخته‌شده از سراسر جهان خواهد بود.",
       "title": "Istanbul welcomes over 60 world-renowned chefs for Gastromasa 2026 - Türkiye Today",
       "title_fa": "حضور بیش از ۶۰ سرآشپز مطرح جهان در گاستروماسا ۲۰۲۶ استانبول"
+    },
+    "046af869809740b5": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": "pollinations",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "id": "046af869809740b5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVpjZmptczdHVUx1Y01acV9zNDJKSnAzX3FpQkN4YUN3akc1dGVmTmhScXBuT01sQjZ5MXdyYWlfX1Ayc0tDQk5rVEkwM1UzbVhRWmZHMW1oOEVCMEwxay15cVQ0UGJNQWVtTHhCTktCLUNSOHFuVEV1bzJOMDNfVE0wZ0p3OVFMRmlQT3JNYXJjQlF0YTJfWlliY3VCYlZjWkQzZ0E5QlhJMTNEYkFMQ0J3?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-11T07:50:33+00:00",
+      "score": 0,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "این خبر دربارهٔ حضور سینمای ترکیه در جشنواره‌های فیلم است و به غذا، گاسترونومی یا مخاطبان رستوران ارتباطی ندارد.",
+      "title": "Türk sineması 2026’da Cannes’dan Berlin’e 12 festival programında temsil edildi - Mürekkep Haber",
+      "title_fa": "سینمای ترکیه در ۱۲ جشنوارهٔ بین‌المللی حضور یافت"
     },
     "046b716263015230": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -1853,6 +1853,23 @@
       "title": "İstanbul Kahve Rehberi: En İyi Kahveciler ve Yeni Nesil Kafeler - Oggusto",
       "title_fa": "راهنمای قهوه‌خانه‌های استانبول: بهترین‌ها و کافه‌های نسل جدید"
     },
+    "3da769d96f656110": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "id": "3da769d96f656110",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96TE9BZlFiWGxWY2dlZFMwa1k1SG9pandfZHBuQW11VjdMblBnbFZ1NnRaTVZPRk5SMjU5V0tXQUpLXzQ5ek4zakk3R0tPWko1ODM1WEZLdUtScnVJRkN2QUNLamp4YXYyTllnaFRFMW5Ddkk?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-09T14:46:53+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "🗞️ Pandeli 125 yaşında, köpüklü şarap yükselişte - Aposto",
+      "title_fa": ""
+    },
     "3f0cdaab82926aa0": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -1907,7 +1924,7 @@
     "40c781a39b566018": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-09T11:25:17.846687+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "40c781a39b566018",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmdYckY4WGZlRkFHcnJodHNOUGRPMWpnSVZBZHJjZHNzNk9mV0JHZGt1dFhMWEl5b0VXLVU2NUc1eDlDaUlRbUlJUjdWUW1Qc0VHYjA5Yk82SDl0M2tMZE5GbzdaQk51dzAwNGd1QU5aTk9nT1N2em9oSzM5YmFzRWpqOER6aTA1?oc=5",
       "message_id": null,
@@ -3097,7 +3114,7 @@
     "754080660da593be": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "754080660da593be",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlWXpTTWh0bmoydlNPRGtlRmRCZnpVSjhNcnloNzV3TDJEaE1CZmN1VW4xb1R3TkF6VGlGdzZZb0xQbTJtV3QtQU5qNEFraUJOci12ZW9ZUjNKRXViQkpWTHRCSnNwM1VPZjZqTDZnbG1NcXhIdEE0aQ?oc=5",
       "message_id": null,
@@ -3862,7 +3879,7 @@
     "924b19fba187014a": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "924b19fba187014a",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm04WE1PN25Pc1BEbFJheENlY1ZjSG1hdUdJX3I5STZHXzhfRjM1RzlnM2ZOLWVXbTlGN1hmYlVUcVJ1QzEtbVppb0RhZWJrTkdLMmJLMjJGNlRSWXN4clRZX09fdklXUXR6OHdjY1lJNTlXQm00cFN5LUg0TllQdHcwaU5LUVJvUEFPRks0ckRVUmZ0WHJWRjVnNHJ1dw?oc=5",
       "message_id": null,
@@ -4131,21 +4148,21 @@
       "title": "İstanbul'daki Gastronomi Fuarında Yabancı Şefler 'Osmaniye Pilavı' İçin Yarıştı - Hasret Gazetesi",
       "title_fa": ""
     },
-    "a083ab6fff0de0be": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
+    "a00f73e6378f2d3f": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-11-02T06:06:45.868930+00:00",
-      "id": "a083ab6fff0de0be",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdF81Q19RYTRFM1B5VGxtSWNGZ3hzOE9oX1ZEdEZSanJfdXU5MkVCX25KNmtyVnptMmphTUtGZmxpdEpBczBHUFBmbVpmRVNvT2ZsZkN1TDFFODVWZ1pHUXcwODBEZWhjU1VNeVRuZHhTQ3l0dEx0WThwa0dyMzZ0cFRMbENQUklscU83Uy1nZWN1RW13RUNSZG1rVXYyeE82V3ozcVVwMGFUeTJKUHBQMXZHVWV2OEUxSng2RjkwTGxXUEVhRjJfTk5TRXhHMFg0NHg2eGptV0dFNVVIUEJ5WGgtMnUxVjJSdXM1OVJfNG8yOVhIR2dvRmgtd3kxNHBTeGhHRkdER3dhVVU?oc=5",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "id": "a00f73e6378f2d3f",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMncxQkh4aFBRVUI1UTJZMUlFajh6bUJ6WG1OekRWZzBnT21talZ5QklXNVQ5TDZMRFRPTzc2eVRNbWV3YkhDQXlWeWpJZUVacExnSFREc2x0Y1pMbi1TbkJUM3RHd3pZbEJNYnJUY1ZPRWdMNU9UUmFzLVJlT1B2TXZWdnRhU282b1ROUlZGTHJTa1hCZ3Zaa1lR?oc=5",
       "message_id": null,
       "post": null,
       "posted": false,
       "posted_at": null,
-      "published": "2026-10-30T22:29:46+00:00",
+      "published": "2026-12-11T05:06:22+00:00",
       "score": null,
-      "source": "Google News — Istanbul food",
+      "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
-      "title": "Istanbul Grill Catering Adds Event Venue Booking to Online Ordering - pictouadvocate.com",
+      "title": "Pera Müzesi'nde 15 filmlik ücretsiz festival: Rezervasyon da gerekmiyor - isthaberler.com",
       "title_fa": ""
     },
     "a0ca35cd0f0806a3": {
@@ -4253,7 +4270,7 @@
     "a2bd1a4748ecfcd5": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "a2bd1a4748ecfcd5",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUV3QThTREZpN2xCWjJyN1hUWFNuenl6clhzNUdWM3ZDY3h5TVBBc0J3bkxFNE5BYU11Q2s0MTE5WTVxMEg5eVNKMlpra0puVjZLLVZwVGdEMzNtOHk1R0w2eVFfSklFSHdJNWZ6TjRNTkVvVkctX05uUldocDRTcUFIWUJVQ3M?oc=5",
       "message_id": null,
@@ -4590,6 +4607,23 @@
       "title": "14 İtalyan şef Terrazza Italia’da buluştu - gastronomiturkey.com",
       "title_fa": ""
     },
+    "b2bc7db422126741": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "id": "b2bc7db422126741",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUtJN1c3bko3cThwbTRQeTgtVkI0YWREOENXbzBwd0ZNM0Z5UmE1b2RyQklsT3NpczZsS3dSU0tfX1lYbnVoQlV0aFN5VUNTWmh5VGstbHZ2b0Y4akRMTlQ3MkNEQzZKSUxuRWVBYzBmWkpHSGJWZHE5dEh3WEdDYkJCTTVUV2VrSHhtYmZSbkFwUHZFcld3NElfSlI5bmVmaHNHbjJqS05yeWFyMGVyeWsxZzRPdw?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-09T07:39:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Kedilerin poşetlere konulduğu restoran için mülk sahibinden tahliye girişimi - Evrensel",
+      "title_fa": ""
+    },
     "b422e9352037c190": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -4780,7 +4814,7 @@
     "b997465437176213": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "b997465437176213",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVc2SEdtRzJHWm5QN2wxVWx4UjVsbzNUSERqZzNJMzN0RkoxNmpJdDBlQUdoYW9oUVRUQXRBMFNRUXJ2bXppZHp5ZzdKMDI2bFFVUmdFLU1Tc3dDb1BPOFJxNU5DRkRoVDhhRDk1Sk5FLW1GXzlyU1BTdUFxbnZyTGdPSUk2N2swRl8wTVUteG9nVlZmUUktLUpDSVUwUjRtMXVmMll3TzdDZGNlZ1cyV3BfSDNLZE0?oc=5",
       "message_id": null,
@@ -5035,7 +5069,7 @@
     "c17da0196d16d519": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "c17da0196d16d519",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3pCZ1NqVVIySlJFaEJhQWVFanB3eVd2UDl0TmFsOERSMTlKd2F4eEVwT24tMnkzUHlCZGFQYWhPQVZEX0lxdngxVHFwaWJrZTJtU2VhR0k3WHhUNnVaRHduUl8zZGUtSUhmTV9aR09DRVFzcVl0aU1heEhSVVk3UXR4VHlmZFBtWU96MzhDVzl1NnlEdXIxejh1UnVsT2Y4WFZyalh3cEJ6cFc3ZEg4eQ?oc=5",
       "message_id": null,
@@ -5235,23 +5269,6 @@
       "summary_fa": "",
       "title": "He had taken part in the conquest of Istanbul! His grave turned out to be in the restaurant's garden. - Haberler.com",
       "title_fa": ""
-    },
-    "cb081c35deb43a0a": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": "pollinations",
-      "first_seen": "2026-11-02T06:06:45.868930+00:00",
-      "id": "cb081c35deb43a0a",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnU5aGtpTHJ3b0Z2TlRaSklzOGx4REhlQXpyZmpoOTZsUDY0NGtpUXRvczd0VGk1MUZURHdNSVhyeFBQNlB2V1ZtcWpwYUJtb1EyOWl2eG9ad3dPVUxNUUZqNGJ1LVltTG5qMzloZGUxQy00dUY5QXg4LTZMQ0tzSFU1VU5IVlVYVkdUQTd0Wjh0eFZoMExVRFNaakg?oc=5",
-      "message_id": 101,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-07T21:52:17.692266+00:00",
-      "published": "2026-11-01T15:05:00+00:00",
-      "score": 8,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "اوزکان اوردو در حال آماده‌سازی برای برجسته شدن در حوزه گاسترونومی استانبول است.",
-      "title": "Özkan Ordu, Gastronomi Sektöründe Kendi İmzasını Atmaya Hazırlanıyor - Son Dakika 24",
-      "title_fa": "اوزکان اوردو در حال ایجاد اثر در صنعت گاسترونومی"
     },
     "cb27e58970349d9a": {
       "cat": "رستوران و کافه در استانبول",
@@ -6120,23 +6137,6 @@
       "title": "(Dec 4-5) Ground Zero Festival @ Paribu Art",
       "title_fa": ""
     },
-    "e5804327d9e0a965": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-02T06:06:45.868930+00:00",
-      "id": "e5804327d9e0a965",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV0dkZ1FOOHcwMi1IbVNzVnNsNUhiNVFmM0FkVEU1TW5OaXFsWDJOWng3SXBMcnM0UE93OGNMY2RWQU5JSGJzWDRTLUZ6dkhxMU51dFFWSmJhS1RicF9BNnpzY2tXckNka01GNVhvVHlfellOM2g0MGdwM1ZRSHZyRkYwUWN0UQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-31T16:28:19+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "İsimsiz Eserler Mezarlığı / Dump of Untitled Pieces - Ankara Film Festivali",
-      "title_fa": ""
-    },
     "e5cda265d467d561": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -6429,7 +6429,7 @@
     "eea31a3ead6c776b": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "eea31a3ead6c776b",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY1FaOWRoU2l6Ym96VTdwM2JrS2d5QW1ramtiWEhOVV9qNnVSdzBscWhzbUV0ZnlXSWozX3lnUEhHd184ZzU3U0FBVXB0UHc2Z25Fak1SbE45M1lkZnVGREhlc1FDTW5kTW5reEdzZ2V1eW5pTU5LX0dtdXpjSVhiZHdzN3dSVkZuM3hRYXg1aHRZTG00dEE?oc=5",
       "message_id": null,
@@ -6599,7 +6599,7 @@
     "f54948eb2e3136b4": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-10T22:46:19.781027+00:00",
+      "first_seen": "2026-12-11T15:08:38.037204+00:00",
       "id": "f54948eb2e3136b4",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzF1T19zZ2JyZGxNcVdISjR4em5hc3ZPOHBmdU9DYnJBeTdQc2dlSktXdDVzTUp4UUN5ZFNnODZVdW1ySExvc1BlWHRGQTRIWVZUaXhIYUlPRERYVldjenA2dENTVVhRT1AwR2tvMFdzVUkxTkZpaEo2aTdNZXVCSzBFUVFuZw?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-08T22:07:24.093248+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
     {
       "at": "2026-11-09T06:33:17.232946+00:00",
       "feeds": 6,
@@ -7161,6 +7155,12 @@
       "feeds": 6,
       "new": 12,
       "posted": 1
+    },
+    {
+      "at": "2026-12-11T15:08:38.037204+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
     }
   ]
 }
