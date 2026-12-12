@@ -952,6 +952,23 @@
       "title": "10 Restaurants With Live Music in Istanbul: Our Picks - ListeList",
       "title_fa": ""
     },
+    "1ead8da1d21aeb6e": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": "pollinations",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
+      "id": "1ead8da1d21aeb6e",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPakx5V0MzUXVFbU5jRGd2M0hLTVJta2lJMkVJMjdqQ2xtTUlSRzBZaFpFUm84OGdoRlpSQjdDRmh6VzBOWDlrME80bXl1NHpXeE9VbDhVOGZJSm5BX1NtMTBqNUtQYUN1MlUxVHZDY3l1VUZxYVFURXd2X190eG1YZA?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-11T10:17:35+00:00",
+      "score": 2,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "این خبر دربارهٔ منوی غذایی پروازهای ترکیش ایرلاینز است و ارتباط مستقیمی با غذا و رویدادهای استانبول ندارد.",
+      "title": "Turkish Airlines Boosts India Menus For Travellers - https://safariindia.com/",
+      "title_fa": "ترکیش ایرلاینز منوی هند را برای مسافران گسترش می‌دهد"
+    },
     "1efdc582b5b60a43": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
@@ -1224,23 +1241,6 @@
       "title": "Street food tour through Istanbul - DW.com",
       "title_fa": ""
     },
-    "27fc7b63d7e1bff6": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": null,
-      "first_seen": "2026-11-02T06:06:45.868930+00:00",
-      "id": "27fc7b63d7e1bff6",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSk5qLXdzZXdGZGJhY1Iya081MnNvalZ2SENtV1RnYnlBZUR6X2xRYllLRGFmUzAteUJJT3l4aDBvR05PZXd0V1hlSjVYUFJmZDAzUzVtdG5GUjhEeWtpZ0tyN3FKQlVraVV0LTNlekZMRVBZNTBKU0FlSk1UNVZjajhTOUIyR21BN3N3bHVtX195MWdGUS1ZY0Z1QTFMbDhMSVgwMGoyQXhZX00?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-10-30T23:11:38+00:00",
-      "score": null,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Tukas Gida stock gets one-year buyback framework - ad-hoc-news.de",
-      "title_fa": ""
-    },
     "281dc4624dffaac6": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
@@ -1273,23 +1273,6 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "Gastronomi Rotasında Festivalden Michelin'e 118 Adres - Dosya Haber",
-      "title_fa": ""
-    },
-    "2987e6c2e9926f11": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": null,
-      "first_seen": "2026-11-02T06:06:45.868930+00:00",
-      "id": "2987e6c2e9926f11",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3hJdVRtODVFdl9EVEYzVUtIYXR5d0MyQ2w4RlhfWWtOMk1wcVhxQUtTN0xlSDk0Njc0My1JN2hIYkt6X1FNcUFqa1ZmbDhPdWo1OFNsOXVybUNwX1RTeUFwZ2dQT3A2TTl6NjNoM09DbUVjbnZsQ1BBVmMwSHV2T1JWa3dSbVgzUXNJelljRDU2cE9vNm5lNmVtMzlWMFpWVmhHSw?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-01T05:46:31+00:00",
-      "score": null,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Top 5 Best Iftar Deals in Islamabad for Ramadan 2026 - TechJuice",
       "title_fa": ""
     },
     "29aa1fd0837b637b": {
@@ -1856,7 +1839,7 @@
     "3da769d96f656110": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "3da769d96f656110",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96TE9BZlFiWGxWY2dlZFMwa1k1SG9pandfZHBuQW11VjdMblBnbFZ1NnRaTVZPRk5SMjU5V0tXQUpLXzQ5ek4zakk3R0tPWko1ODM1WEZLdUtScnVJRkN2QUNLamp4YXYyTllnaFRFMW5Ddkk?oc=5",
       "message_id": null,
@@ -1924,7 +1907,7 @@
     "40c781a39b566018": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "40c781a39b566018",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmdYckY4WGZlRkFHcnJodHNOUGRPMWpnSVZBZHJjZHNzNk9mV0JHZGt1dFhMWEl5b0VXLVU2NUc1eDlDaUlRbUlJUjdWUW1Qc0VHYjA5Yk82SDl0M2tMZE5GbzdaQk51dzAwNGd1QU5aTk9nT1N2em9oSzM5YmFzRWpqOER6aTA1?oc=5",
       "message_id": null,
@@ -3114,7 +3097,7 @@
     "754080660da593be": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "754080660da593be",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlWXpTTWh0bmoydlNPRGtlRmRCZnpVSjhNcnloNzV3TDJEaE1CZmN1VW4xb1R3TkF6VGlGdzZZb0xQbTJtV3QtQU5qNEFraUJOci12ZW9ZUjNKRXViQkpWTHRCSnNwM1VPZjZqTDZnbG1NcXhIdEE0aQ?oc=5",
       "message_id": null,
@@ -3879,7 +3862,7 @@
     "924b19fba187014a": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "924b19fba187014a",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm04WE1PN25Pc1BEbFJheENlY1ZjSG1hdUdJX3I5STZHXzhfRjM1RzlnM2ZOLWVXbTlGN1hmYlVUcVJ1QzEtbVppb0RhZWJrTkdLMmJLMjJGNlRSWXN4clRZX09fdklXUXR6OHdjY1lJNTlXQm00cFN5LUg0TllQdHcwaU5LUVJvUEFPRks0ckRVUmZ0WHJWRjVnNHJ1dw?oc=5",
       "message_id": null,
@@ -3942,6 +3925,23 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "11. Gastromasa İstanbul Uluslararası Gastronomi Konferansı & Fuarı İstanbul’da Gerçekleşti - Maxi Haber",
+      "title_fa": ""
+    },
+    "971023de12c3d3e0": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
+      "id": "971023de12c3d3e0",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDQyYzlFXzZBN1Ita2V1cmI0Ujg5c3NyMkhzVnZraFhzeXpOcVVEVTF3RFF5NXU3MlZ6OUN4QTBobnkzMjQ4UVRZendoT3JWd202OGRpdVp5dktwbVFZd3JRYWJ1LXNGMm9vNGVQM0h0d052SXpsbjJjbVdfa2ZkdWdhNVk3OE0zdEQ4SHJJb2RPcFNQdE9relRzVlZ6UFdvd2ZueVdMV09vZkdROWVaMDlVYkF0SF9SbVJpckN5SQ?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-10T14:47:12+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Türkiye'de Çin yemek kültürü... Kaç restoran var... Misafire ortak soru: Yemek yediniz mi - Odatv",
       "title_fa": ""
     },
     "97309b917c048182": {
@@ -4151,7 +4151,7 @@
     "a00f73e6378f2d3f": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "a00f73e6378f2d3f",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMncxQkh4aFBRVUI1UTJZMUlFajh6bUJ6WG1OekRWZzBnT21talZ5QklXNVQ5TDZMRFRPTzc2eVRNbWV3YkhDQXlWeWpJZUVacExnSFREc2x0Y1pMbi1TbkJUM3RHd3pZbEJNYnJUY1ZPRWdMNU9UUmFzLVJlT1B2TXZWdnRhU282b1ROUlZGTHJTa1hCZ3Zaa1lR?oc=5",
       "message_id": null,
@@ -4270,7 +4270,7 @@
     "a2bd1a4748ecfcd5": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "a2bd1a4748ecfcd5",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUV3QThTREZpN2xCWjJyN1hUWFNuenl6clhzNUdWM3ZDY3h5TVBBc0J3bkxFNE5BYU11Q2s0MTE5WTVxMEg5eVNKMlpra0puVjZLLVZwVGdEMzNtOHk1R0w2eVFfSklFSHdJNWZ6TjRNTkVvVkctX05uUldocDRTcUFIWUJVQ3M?oc=5",
       "message_id": null,
@@ -4610,7 +4610,7 @@
     "b2bc7db422126741": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "b2bc7db422126741",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUtJN1c3bko3cThwbTRQeTgtVkI0YWREOENXbzBwd0ZNM0Z5UmE1b2RyQklsT3NpczZsS3dSU0tfX1lYbnVoQlV0aFN5VUNTWmh5VGstbHZ2b0Y4akRMTlQ3MkNEQzZKSUxuRWVBYzBmWkpHSGJWZHE5dEh3WEdDYkJCTTVUV2VrSHhtYmZSbkFwUHZFcld3NElfSlI5bmVmaHNHbjJqS05yeWFyMGVyeWsxZzRPdw?oc=5",
       "message_id": null,
@@ -4814,7 +4814,7 @@
     "b997465437176213": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "b997465437176213",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVc2SEdtRzJHWm5QN2wxVWx4UjVsbzNUSERqZzNJMzN0RkoxNmpJdDBlQUdoYW9oUVRUQXRBMFNRUXJ2bXppZHp5ZzdKMDI2bFFVUmdFLU1Tc3dDb1BPOFJxNU5DRkRoVDhhRDk1Sk5FLW1GXzlyU1BTdUFxbnZyTGdPSUk2N2swRl8wTVUteG9nVlZmUUktLUpDSVUwUjRtMXVmMll3TzdDZGNlZ1cyV3BfSDNLZE0?oc=5",
       "message_id": null,
@@ -5069,7 +5069,7 @@
     "c17da0196d16d519": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "c17da0196d16d519",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3pCZ1NqVVIySlJFaEJhQWVFanB3eVd2UDl0TmFsOERSMTlKd2F4eEVwT24tMnkzUHlCZGFQYWhPQVZEX0lxdngxVHFwaWJrZTJtU2VhR0k3WHhUNnVaRHduUl8zZGUtSUhmTV9aR09DRVFzcVl0aU1heEhSVVk3UXR4VHlmZFBtWU96MzhDVzl1NnlEdXIxejh1UnVsT2Y4WFZyalh3cEJ6cFc3ZEg4eQ?oc=5",
       "message_id": null,
@@ -6599,7 +6599,7 @@
     "f54948eb2e3136b4": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-11T15:08:38.037204+00:00",
+      "first_seen": "2026-12-12T09:36:49.632932+00:00",
       "id": "f54948eb2e3136b4",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzF1T19zZ2JyZGxNcVdISjR4em5hc3ZPOHBmdU9DYnJBeTdQc2dlSktXdDVzTUp4UUN5ZFNnODZVdW1ySExvc1BlWHRGQTRIWVZUaXhIYUlPRERYVldjenA2dENTVVhRT1AwR2tvMFdzVUkxTkZpaEo2aTdNZXVCSzBFUVFuZw?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-09T06:33:17.232946+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
     {
       "at": "2026-11-09T22:23:07.607039+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-11T15:08:38.037204+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-12T09:36:49.632932+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
