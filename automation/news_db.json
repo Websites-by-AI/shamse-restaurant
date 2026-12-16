@@ -153,23 +153,6 @@
       "title": "Türk sineması 2026’da Cannes’dan Berlin’e 12 festival programında temsil edildi - Mürekkep Haber",
       "title_fa": "سینمای ترکیه در ۱۲ جشنوارهٔ بین‌المللی حضور یافت"
     },
-    "046b716263015230": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-06T19:25:25.468467+00:00",
-      "id": "046b716263015230",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiUG5QbWNpcGVfRnZGLWV2X3k2N1BGNmtOVW43bFdycFFTSGd6UklNYW1lWU5ZNV9LeGtlX21NRjA4LUNuZWNXeGdPcHczUWtSVGl2LUNRUlBISE9ZRVJrZEF2MGpqRmc1TENGYS0zMEpfQ1pOeWtSUQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-05T13:01:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Devrek’te gastronomi alanı için önemli görüşme! - Elmas 67",
-      "title_fa": ""
-    },
     "046dc32d562db89c": {
       "cat": "رویدادها و فراخوان‌های شهر استانبول",
       "engine": null,
@@ -202,6 +185,23 @@
       "source": "Google News — Istanbul food",
       "summary_fa": "",
       "title": "Istanbul Cafe Planned for Buckland Hills Mall - Hoodline",
+      "title_fa": ""
+    },
+    "051f3d3f4bc1bc68": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "051f3d3f4bc1bc68",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW42UVRJWTJQUzE4YmlNMzZLZGMyc3dtTTAtWkQtZFNXdW5JVzViNFBQWG9TX2toSWJtQmRFZUJQN2lUdnp1S2lSaHdJeThRQk5wWVZqb2VGdEk5TVdtak9iV1kyM1hXc1EzRkRqMDFxQ1Y3WkJlazB4M3BZaXJpRnA2anE4TTJUeVhQMDc2QzFFTEg5Rng4?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T09:17:57+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "» Gault&Millau Türkiye ödülleri: Yılın restoranı Teruar Urla - 10Haber",
       "title_fa": ""
     },
     "057bef94ef8652fc": {
@@ -357,23 +357,6 @@
       "title": "MasterChef Hüseyin Kankaya kimdir, kaç yaşında, nereli? Restoranı nerede, şamandıralı buğulama nasıl yapılır? - Sanayi Gazetesi",
       "title_fa": ""
     },
-    "096f6fd07b2edce3": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-07T13:03:25.366219+00:00",
-      "id": "096f6fd07b2edce3",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0JmRlluOXlPd01jVU9QMy03RWp5TVhiTzE5Uy0xNUp2X3N2TDZKbFN3aTkwaU9oRmQ1OGwzb2drMGVQSEtteTZxQ3NLcnFReTVyNDRaMXVqTHlQUUVLSnF0NWh2T2dDVjVEZ0pvVFpMZTNsTmVRV0JlcG11cGM3emRxbTRtTkNyczE4TUVsU3NHUQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-07T11:31:20+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Sarıyer’de restoran bacasındaki yangın söndürüldü - https://www.ensondakika.com.tr/",
-      "title_fa": ""
-    },
     "09f974bff001ed79": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -407,23 +390,6 @@
       "summary_fa": "",
       "title": "10 Mother's Day Restaurants in Istanbul — Local Picks - ListeList",
       "title_fa": ""
-    },
-    "0a5d6a1007f6ce1c": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "pollinations",
-      "first_seen": "2026-11-06T06:49:26.649730+00:00",
-      "id": "0a5d6a1007f6ce1c",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVQ4ZGJDUk53S1pIOW56OXNJVGZCbnRfR211OU1pQm1aTEpCY3VVbjNUOHJuRDA0X3N1cUJmcVB1RUpyUWRWR01yb09PbGhPS0ZpR0NIckhTZEhMVnBoTFpsUnhudEkzVlJQczk1TGlOZkdWRG9HcE85SVBubFJZVlplT0hDZ2xBcnVkdXhaalBlUDU3aGFBVUp6RkxNaUZHZG9nNjJZWQ?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-06T06:10:34+00:00",
-      "score": 0,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "این رستوران در Coventry، انگلستان، بخشی از تاریخ شهر را با حفظ دستورات قدیمی و نسل به نسل منتقل می‌کند.",
-      "title": "The Coventry restaurant that's part of city's history with recipes passed down through generations - Coventry Telegraph",
-      "title_fa": "رستوران Coventry که بخشی از تاریخ شهر است و دستورهای نسل به نسل منتقل می‌شود"
     },
     "0b43a0130870ed75": {
       "cat": "رستوران و کافه در استانبول",
@@ -508,23 +474,6 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "Haliç Üniversitesi Sürdürülebilir Gastronomi Eğitimine Katkı Özel Ödülü kazandı - https://www.ensondakika.com.tr/",
-      "title_fa": ""
-    },
-    "0d409e22bff45ac8": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-07T13:03:25.366219+00:00",
-      "id": "0d409e22bff45ac8",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXpnVnhYQkdFQ2tOUU9TU1dwOEFTckU5Q2FlVERvbEJtZ1kwZ2xhSERCNklobC1Bai1leTViSTJfTGpCWEpwdnZMQUp1ZndXSXctOUZjVUpITERIMEJqY18zN1l3cjJmenpWcl9GZ21STlRSWnRXR2dTa3JTMHBxTFg1TUx4aERrSVVQY3FVQ2NkWlRYV2VXSTMtbXRpNkVmWlBEeWZBeWdTTW9nQjdxN05GR2JRbXV2dlJLcnFn?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-04T08:05:59+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Korkut Ata Film Festivali İstanbul’da kapılarını açtı! İşte festival programı - Radikal",
       "title_fa": ""
     },
     "0d5db02470fa6e17": {
@@ -836,7 +785,7 @@
     "17eaf42c043bba6e": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-16T08:35:42.189169+00:00",
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
       "id": "17eaf42c043bba6e",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlJucGRtMUE4NmFZUWFKZEVVX0dqbjJyOG9ocDhrTmRaSl85VGJZUHlwbVdNaXdVeE90MHJmNnhlaGc3RE9tREpBaXlMU0JGcGw0MnJLUHFaSkl5WThLR2oyc3NBOW15RUJMSWoxSUpiNWhLX0NHRUFUNVdibEtSejNNSQ?oc=5",
       "message_id": null,
@@ -2431,6 +2380,23 @@
       "title": "Türkiye’nin İlk MICHELIN Ulusal Seçkisi Açıklandı: 286 Restoran Listede, 19’u Yıldız Aldı - Karaman Haber Al",
       "title_fa": ""
     },
+    "551ae24f20229b10": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "551ae24f20229b10",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVdIU0ptMXpVMTBILW1aWEtfZVJBY2VNOHlkTG1BMUVIeHpFOW1iSmNIekpjQnBlUW0zV1dWMkdiRG9nYVlueW5SR3FEZGRpLXhxUm9FRGNta1hNNnhibE0wMFFGSEladjljazZVSTZXS3M1V3c5aWtYYmI1RElFSnpBaXU5VmNRekxDUW5iV19nR3M?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T11:37:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Gault&Millau Türkiye 2027 Gastronomi Rehberi açıklandı - Gazete Oksijen",
+      "title_fa": ""
+    },
     "55a5f84fd9c67337": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -2770,23 +2736,6 @@
       "summary_fa": "",
       "title": "İstanbul'da Bu Hafta Sonu Neler Var? Konser, Festival Ve Ücretsiz Etkinlik Rehberi - Doğayı Dinle",
       "title_fa": ""
-    },
-    "6630d573c0013e10": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": "pollinations",
-      "first_seen": "2026-11-07T13:03:25.366219+00:00",
-      "id": "6630d573c0013e10",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM0ZGRV9nOU54RWFlMFFZdjlGdUFNSE9RLTc4bTlWeGpBd2tzM200M2tGOFpucDZ0LWZnUERNWTl5cl9uRXdxM096RlNWTHNBWTE2Y25ucUd3MDhDTGh2NjJ6SkVVMUc2OTNIc3Y0WHJ2OXFfZEhQdkw1TnBscEtJc3NSRW01V05DUHlEXw?oc=5",
-      "message_id": null,
-      "post": true,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-07T11:31:20+00:00",
-      "score": 5,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "آتش در دودکش رستوران سارییر خاموش شد و تیم‌های آتش‌نشانی در محل حاضر بودند.",
-      "title": "Sarıyer’de restoran bacasındaki yangın söndürüldü - Canlı Gaste",
-      "title_fa": "آتش‌سوزی در دودکش رستوران سارییر"
     },
     "674a5f00a60fbbfe": {
       "cat": "رستوران و کافه در استانبول",
@@ -3162,23 +3111,6 @@
       "title": "Şef Selim Ay imzalı Uzak Doğu lezzetleri 360 derece İstanbul manzarasıyla buluştu - Odatv",
       "title_fa": "شِف سلیم آوی: غذاهای شرق دور با مناظر 360° در استانبول"
     },
-    "78d2cd541ff12ce3": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-06T19:25:25.468467+00:00",
-      "id": "78d2cd541ff12ce3",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0RlcVBqLXNpam9IdXJBVHotazkwdW9wN0N5ZGFFNGNXcmlKZmVhLUtOUmNWX09mdlFublhlS3hCZVNCbEMyX3BRZVd2c3BMY3N1TDdrczFFYVlGUEVYWXJDS3Jiay1aYl9sWGI3ZzE4TjlfLW8zWGJubHdwYkhKYnJUUGFYcVBPS3p1d0J1bHpMWlpfYlBSTUZ6bFRZRGU5MEQtMTVn?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-06T07:18:19+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "MIX Festival İstanbul'da 10. kez sahnede! Kelis ve WhoMadeWho aynı gecede buluştu - isthaberler.com",
-      "title_fa": ""
-    },
     "7bb780aebb2c8e56": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
@@ -3228,6 +3160,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Restoran önünde silahlı saldırı! 1 yaralı - Nokta Gazetesi",
+      "title_fa": ""
+    },
+    "7beb2e458161f004": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "7beb2e458161f004",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0plbEtoZW5KOGk5UlVmakpVek43eHhCWEV4SGhWV08zZG9PTEhvTlptZ25vVXF5MC04S1c5UWF4WHNMYjhObEQ5RHY5bmwzdnRFZGdIX1JsV3piQ010S1lZSzM4RFB5YzNVZUR6amRrTWZiNjlIcmtMcUdyVWFMN1J0bHRmNzRDUEpjNHhhVGU?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T16:15:31+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "İstanbul’da düzenlenen 14. İpekyolu Film Festivali başladı - Haber 1",
       "title_fa": ""
     },
     "7ca2602a09ce9f5b": {
@@ -3740,6 +3689,23 @@
       "title": "Eren Kesimer kimdir, kaç yaşında, aslen nereli, ne mezunu, ne iş yapıyor? Eren Kesimer'in hayatı ve restoranları - Milli Gazete",
       "title_fa": ""
     },
+    "910ac3bd06d1ab48": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "910ac3bd06d1ab48",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUWtoY1I1VGtBWl9LUkk1dUoxdW9LbUJsSWJxOTlOTVdZLW56ZlYtQl92Z25qRFJtWHQ2Yi0wbHBCV245U0V5SDdYMkdpMmI4S3ZIX2Zvc1ZGN0xITTgtaDBXTlJDMi1FcnhlSV9KaWdDVWRJMkdTMTNFVVByY181SWh2aXVleXVfelB1MkpJMHpWTDZwN0F2Umg0ZFZ3T3FINjROZVV0Ukt2VGp3?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T07:00:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Gault&Millau Türkiye 2027 gastronomi rehberi ödülleri sahiplerini buldu - Turizm Güncel",
+      "title_fa": ""
+    },
     "9203e5e63f818e12": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -4063,6 +4029,23 @@
       "title": "Pera Müzesi'nde 15 filmlik ücretsiz festival: Rezervasyon da gerekmiyor - isthaberler.com",
       "title_fa": ""
     },
+    "a046487458f2593d": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "a046487458f2593d",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBoUEY3UjBfOTNhTzFvdjFLNXJLSmEteFQ1N0hyenUzLW91QURJaUFhWXk2elFSaDJkZkZF?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T16:08:00+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "WorldFood Istanbul opens at Istanbul Expo Center for the first time, adding food technology and hosting 900+ buyers - Howl.Link",
+      "title_fa": ""
+    },
     "a0ca35cd0f0806a3": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -4318,6 +4301,23 @@
       "title": "Malatya'daki 9 Restoran İncili Gastronomi Rehberi'nde Yer Aldı - Mersin Haber",
       "title_fa": ""
     },
+    "a5cc271fc089fa73": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "a5cc271fc089fa73",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmprdk5Nd0FSTzJNaTEwb2FSYnlKMHU3LWtyQUsyRzI3NlZYWHZuZGs4aFB1Zk1hUGUwaWtvUWxmazB4RkRjc1pCWHBYQWs0NkNBaTYzV040QmZUZjQ3ZTVrNXdqM2VudnBYODVnLUFTUmNlZ2FxTW5HZWZzYjFzVnRPTnpuMjQwNU1ITm5SV2FxQWRZZ3Jsa1pNdnpEMHdjSUp2bVZuZFJvSWJ3QjNjaHpaLUgyM19XdGswVndn?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T08:22:18+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Gastronomi dünyasının prestijli rehberinden Akfen imzalı iki restorana büyük onur - Havadis",
+      "title_fa": ""
+    },
     "a676653e859e3dd2": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -4355,7 +4355,7 @@
     "a8446ae98f969bb3": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-16T08:35:42.189169+00:00",
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
       "id": "a8446ae98f969bb3",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSll4Y3FzV0FpdnhkYWtLeVBMMjZmRS1vWlc5QUFfWHctNXlweWhGTnRkQ2FDWElkTmc4RXd6cEgtX0xOZlctMkZfaU9HdWxYeEoyeW9xbGJFY1NLTUQwZDBnM1QtTk11Wk9DaTlNQ1psVlhORkh5T1hsS2tvZDNfa1hObmlETlJKMjFMcDVUVm5YTHJ1U1ZKcW45U0tPbjNfM3JEN0N30gGuAUFVX3lxTE02NnhPTU9HMnBSeHdpdjd6MUFobGdQT21BZWxHN3NjQUJlbUdNRGlEV1g1UUhuTTBrY3JVcnNjLU9BZG5RTWxnQmZ3TmU4OTJrTlNHRTdHNm92aWd6REdua00wLXhHNEg1YWktYVhfc21GX0h6WlUwdFNTRFFSNXMweENINTJHRnZNME5ZUXl4UnZuNUZyMlJoeTVxLTBXUXBLT3VFMmV4RmtEUWtVdw?oc=5",
       "message_id": null,
@@ -4605,23 +4605,6 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Restoran işletmeciliği yapıyordu! MasterChef Güzide Mertcan'dan sürpriz proje - Türkiye Gazetesi",
-      "title_fa": ""
-    },
-    "b5df30d772b2823e": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-07T05:59:36.141590+00:00",
-      "id": "b5df30d772b2823e",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1dQcEdNYkpRRTZSRmVONWU0aF9fTXNZU2dpMDh5SmdMSTRWYjBKcXB4YVNjcFY0RW0wUzFiMTJkWC04Q2FYSm5KWGRBM2gtdWJ5bFIxX2UtcTU0SlBsRG1na1BrVVd2NHhHaWMxLWtmRTBvYUVnUC1pdVdCUXJ4UnNmMjlaX0pUb2tDWWo4NnBIYmFCN19VQW9YbHpBY0Z2Ql9PUk1EUXpLTTNEajEzMEU0TFBQa3VvWEl30gHAAUFVX3lxTE4tVWpwTTRkakxpREdvX3F0d1NaNnlvb2IzRXlka3M3Mko0SDJUVjJfOWYweldEUVp0WjVlX3BqSHhqb3RVSjRiN3ZFVDQyUzB1OUN2S0ZSangwcThZSE8zajcwRl9wTGVGS1ROdW92ZG14NS01UTFvUTViXzl1SGluYVk4Ry1yem5TMndHS3QyU3BXMHVuUmU3cEVqYzI1WFJOLXZGNzNtNEllS2Q5S01VNEZvWmRaUl9MMlVIOUZWdA?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-05T19:55:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Sakarya'da restoran menüsü dijitale taşınıyor, esnafın faturası küçülüyor! - Sakarya Son Dakika",
       "title_fa": ""
     },
     "b616d0cc0e03042f": {
@@ -6188,23 +6171,6 @@
       "title": "İstanbul’un En İyi Street Food Mekânları: İki Yakada 17 Adres - Oggusto",
       "title_fa": ""
     },
-    "e8b363dcf1782a9c": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": "pollinations",
-      "first_seen": "2026-11-07T21:52:17.692266+00:00",
-      "id": "e8b363dcf1782a9c",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdEN2U0dfT0Z4NXYxUjZ5MndVOVdwZnFxUUFVM25OOG9WY0J6WWhrSEhmYUtYVkhRZTNQNEpYOTREcEZBdVBidldpSHpBdGNDTFN0OFpMRzg5Nk9pb0dmZjQ1TlVRU09rWUlDMV93cExubU9aRTlHekVXem1sR0xWUW1iSVdZNm03NWFKcU5URW9IMmpsRnpsNmdRMEtrUmM2YnNiU2t1LW5mRU5zLXM2MmdYVWUtUFBsSlFB0gFXQVVfeXFMTTB5NzdoOVdFTHJYdTdOVWUxNDBiZE9xR2hfN2dLNEtFSm5Gcy1tVm1TcDZOeG9rSVJtUVBLSWNRUFVpWmdWUS1QQzNQT3BJWHRqM2FTYVVz?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-07T11:06:00+00:00",
-      "score": 0,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "دفاعی را در کوره یکی از رستوران‌های Sarıyer استانبول به‌جای کشته شد. آتش‌سوزی باعث تعطیلی موقت رستوران شد و نیروهای آتش‌نشانی سریعاً واکنش نشان دادند.",
-      "title": "İstanbul Sarıyer'de Bir Restoranın Bacasında Yangın Çıktı, İtfaiye Müdahale Etti - Mersin Haber",
-      "title_fa": "آتش‌سوزی در کوره یکی از رستوران‌های Sarıyer استانبول"
-    },
     "e934ad6f5dbde4e5": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -6289,23 +6255,6 @@
       "summary_fa": "",
       "title": "Nobu Hong Kong’un Şefi Jason Au ile İstanbul’a Özel Omakase Üzerine - Oggusto",
       "title_fa": ""
-    },
-    "eb513690a0eac783": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": "pollinations",
-      "first_seen": "2026-11-07T05:59:36.141590+00:00",
-      "id": "eb513690a0eac783",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1RBSmZob1JTczhpOHhYdGQ5M3VyQTZqRHJXYnBJeml5d3FNMFZXMTFhOTl2eEw1SHMtVGdSNWhHNmlzV2luc1QtSXh3ZlpBTUk3RVlWUkJuR2tfemhMZktDTXh5dkptVExEYnI4RUJ4OV9tc2I0Y2pCWTAzZDMtcVRvX253bXJLSjlpbVpYNmxMbzl5Q3c?oc=5",
-      "message_id": 101,
-      "post": true,
-      "posted": true,
-      "posted_at": "2026-11-07T21:52:17.692266+00:00",
-      "published": "2026-11-06T12:45:54+00:00",
-      "score": 8,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "سرآشپز مشهور مدرید دیگو گواریر با مینو ابلیا در رستوران اوگستو، جشنواره‌ای غذایی در استانبول برگزار می‌کند",
-      "title": "Madrid’den İstanbul’a: Şef Diego Guerrero ve Abelia Menüsü - Oggusto",
-      "title_fa": "مدرید به استانبول: سرآشپز دیگو گواریر و مینو ابلیا در رستوران اوگستو"
     },
     "ebe2e5d5f91ceb02": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
@@ -6511,6 +6460,23 @@
       "title": "Aile Arasında 2 çekim yerleri neresi? Adana'da mı İstanbul'da mı çekildi, filmdeki ev ve restoran nerede? - Milli Gazete",
       "title_fa": ""
     },
+    "f3359b7d692d2665": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "f3359b7d692d2665",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOajlPaExxb3FQTmRFd1lXUFBuWXFER1FHOVhjaUZLRDM5UUtzTUxLSXZnRHQ3dEY1dDBvT1Etb0I5OTljcEhOR1JJLWZqeldXRDNJZnhwQzF3Q29la3ZTS2pSRkxjOHh3RE1VeDlmYi1IRDlhVU80RkJJU1hQajFFNVhFekFDWUdlRU1JbDBHRTFlREJWd1ZBdFZSV3hoUQ?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T08:22:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Akfen’in iki restoranına Gault&Millau Türkiye 2027’den ödül - DHA | Demirören Haber Ajansı",
+      "title_fa": ""
+    },
     "f45bc7752012e873": {
       "cat": "رستوران و کافه در استانبول",
       "engine": "pollinations",
@@ -6681,6 +6647,23 @@
       "title": "\"Atta Festival\" 10. yılında çocukları sanatla buluşturuyor - Anka Haber",
       "title_fa": ""
     },
+    "f7f36627590281de": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "f7f36627590281de",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaTg1andFRlo2WHROb1JwRWhJbDVZSzlOTXRWeU5QOG1SM0RoQk5XdFNjNDNfdEM3azNVVkRIWUlwUFhvTkxHXy1BNG01V2FYZ2ppVXZNeGNLbDJoMXZWdWZNWVNXQ0xMQm5pTVFzckJMempleXhHamoyVjJqdUN4VVNnX1Y3TFRfc0NwZDc3ZXpjbzUzUEVoZU5CLVlfQ0lyVWRqcVJHSVg1cEd5VHRrb1R3VTZlYVVEakRDUWdVc2ZYZHU0YTVsMjcxeHdYZ1psQ1VIOWpCNzQ3QktWWGh4Ug?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T12:13:43+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Gault&Millau Türkiye 2027 Gastronomi Rehberi açıklandı: 15 şehirden 408 restoran 40 otel değerlendirildi - Hürriyet",
+      "title_fa": ""
+    },
     "f8990dd782c93e54": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
@@ -6713,6 +6696,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Endüstriyel mutfak sektörünün devi İstanbul’da buluştu - Yeniçağ Gazetesi",
+      "title_fa": ""
+    },
+    "f9fa2bf4b4ee5785": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-16T21:04:58.265860+00:00",
+      "id": "f9fa2bf4b4ee5785",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZm1mTy02T1JRZkxaRTM0MklITVVzUDBpSHBNSmZqZGJNU0JpcVJiZk5aYzF3cDFCWnRrdVhqOUFnTDNOYWtPeE9RS2ZROEI1YlhrbG13cG1NYWZRMDUwMlp4LXFYLXVNd2EzT1RMYXM5ZV9IZ2E4MHV3eDNQTXdmUnFMN29jU0RkRlBLZzR5dmprVERaSzZuSWhPOFRyQdIBowFBVV95cUxPWHR5eVRrcTA3OFJuYWFEU1BQcVhxbWZvMER4ekRRSTl3WGVaSkZBTWpMZThTNXpGenh6SzlHaWRuLVBZS29kUy1ZWUZTWEkwV3ZPeXlzazZrVFF6dTRYUF93SW94TUx6YnhLZ01ZUTZfR2VlRS01dHFESE9Zb3gxc3RvLWxNNlZ3RV9nR3ZmdnNzV3FkTjFjUDN6SmdhMVRYbFE0?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T10:45:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Akfen’in iki restoranına Gault&Millau Türkiye 2027’den ödül - SacitAslan.com",
       "title_fa": ""
     },
     "fa24db91e21d01d5": {
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-12T07:12:46.075868+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
     {
       "at": "2026-11-12T19:55:33.898520+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-16T08:35:42.189169+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-16T21:04:58.265860+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
