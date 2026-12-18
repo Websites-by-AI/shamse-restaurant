@@ -238,23 +238,6 @@
       "title": "MasterChef Konuğu Hüseyin Kankaya Kimdir, Kaç Yaşında, Nereli? Restoranı Nerede? - Haber Kenti",
       "title_fa": ""
     },
-    "0647e55b91343eba": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "pollinations",
-      "first_seen": "2026-11-09T22:23:07.607039+00:00",
-      "id": "0647e55b91343eba",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CVVRzbzJUdVN3bkxWSU1Janh4aVZUbWg4UFUtOVpwWFJpX3lUakU1QUxXdV9ESklFR0dMS0NramNKRmc1eU5objhPdzMxSjdlbV9VRVk0R0JJQXVycnFrS0pyd0Y?oc=5",
-      "message_id": null,
-      "post": true,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-09T22:16:48+00:00",
-      "score": 6,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "یک لیست از نود رستوران پاستای برتر استانبول که در برترین مکان‌های محلی انتخاب شده‌اند.",
-      "title": "9 Best Pasta Restaurants in Istanbul (Local Picks) - ListeList",
-      "title_fa": "بهترین رستوران‌های پاستای استانبول"
-    },
     "067adf24ab0f5bba": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -972,7 +955,7 @@
     "22f0e3676bce2c3a": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "22f0e3676bce2c3a",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGpYZ0NwT2xzc3JIS2Zvc1dWbk9uc1dzOWc1dzdnQldmMlMzQUxZemlXcTA2Sm9rQUxGQWpQbm8xUXBmazNkeWNPRGpicVBSblAwUWhFSm02UE1yLTJoTEtscjlqaENCS0Q5SU1pcEI0aGJHNzVwLVdLbUZXQnpna2VBVTVOQVgtYXhlb1VNR09nS19LVXljeUtn?oc=5",
       "message_id": null,
@@ -1955,6 +1938,23 @@
       "title": "Restoran Menülerinde Yeni Dönem - Gazete Anadolu",
       "title_fa": ""
     },
+    "42f631f418c50ba1": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "id": "42f631f418c50ba1",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE5aZDc3My1lczhyVlhjRDd4d2lJcnNQWTk1QjNVSVBCMTF5aXZlSWdITUpPQVpkOEpxNVRZeUJwOEllMTVHdURJb0R6MTV5MXhFMzVZTzRCRXBiaDk3OVAtV3J2VWxQREJldFhZUU1HNm1waUU0enJNc0trOFpwTnd1LWhON2xUSlRrMnk0amo2VHprcl9Sc01kRXhBdmpFYTluZVN4S0d3bkNuUTlualhlTlc?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-17T20:22:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Kars Kafkas Üniversitesi Öğrencileri 23. İstanbul Mutfak Günleri’nde Yarışacak - Gazetekars",
+      "title_fa": ""
+    },
     "43ed7d847fb4ec30": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": "pollinations",
@@ -2145,7 +2145,7 @@
     "4a9db16a9e005763": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "4a9db16a9e005763",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRR3hNLWVBeU1Lai1WUmMxN2c3d2NpaW5kSWlTTUhxRlhOcVdJNHZpdVBsQ05yNWppWkVkZDlzUEstbG9ZSHVNWktXSjI3X01rREs1N2ZYSVd4RTdPbHJ2LWZrQUExMkNXcXJqQQ?oc=5",
       "message_id": null,
@@ -2842,7 +2842,7 @@
     "69b38e2b552116ca": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "69b38e2b552116ca",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3hLdU44SndlUmszVFllSUFrS3lYbVoyU2RBZkpvRTdXSThDLU9Ma19qZXY5X0VPU0MwdkNxcTRpQlpoZkVxNTJITGpJMXl5UzhQY3Vwb2x1WUg5VU5vaEJiZ21ZSUZBMlhENm9mdHhFdXNfdEhncHBRSm4tOG5kR1VrVXYwWnpRMUplZVpzbUo5azFta3NPWWlWUUtzM2t6ZEJ6amZyeGpvSXVVSjk2blAyckZMQQ?oc=5",
       "message_id": null,
@@ -2961,7 +2961,7 @@
     "7282abc47e796e2b": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "7282abc47e796e2b",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkJkNE9QN2o2dGgxc2NCUXdXYVJPMElTdXhUenZjeFlGZWFNYjJDMnBHbWhwdU5Nb1h0LVMzX0xBblV1WHVBV0NqQ19ORk1sdl9NS3Q3TXVXYnNkODhwa3dFZmFXZDh4NkxLV0pscDB1dDZIX3VSM3BfNFRDZ0VMYlp3c0luXzlPUHNmRWNUc1M3Q014NlRZVnhMOVFIZWcxTmc?oc=5",
       "message_id": null,
@@ -3638,6 +3638,23 @@
       "title": "Michelin yıldızı artık sadece İstanbul'un değil: Anadolu sofraları dünya sahnesinde - ABC Haber",
       "title_fa": ""
     },
+    "8ee21415f7973607": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "id": "8ee21415f7973607",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ESjJmSFR2R1ViLW5qbkZMVjJjZXJYSWdaVm5xVjUweHplbVlkWXF4RTFtRjFONmpIUW9v?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-17T08:36:00+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "WorldFood Istanbul 2026 opens FOOD Arena with UN agencies on food security after COP31 | QiPlume.com - Howl.Link",
+      "title_fa": ""
+    },
     "8f5cd87804bf7d33": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
@@ -3743,7 +3760,7 @@
     "92e9af01b0b16609": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "92e9af01b0b16609",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3NmbnA5WmpmQ0JHUWpfM1lBRkJHeHR5Rm41WWVSVXV0a0gyNGVQX1VhUnpxWUwxcFJQdjFjcDhqV1dXWDNWa1lseS1SYVI0Ty1PM3E5a21kS0tFSkctbDZ6aHVLQjk0QzNKYnIzdWd5eDhYbzhNb0ZMTmJSVFdGTDJkSGtuUlZkejdGck1qRFpDcWNTZnVYeTVrdmJnajdnTXJkbDk1QmkwQlNEejRqempucEVKZjYtbmI2M1dJbk1ZYjh5NmtaMQ?oc=5",
       "message_id": null,
@@ -4066,7 +4083,7 @@
     "a046487458f2593d": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "a046487458f2593d",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBoUEY3UjBfOTNhTzFvdjFLNXJLSmEteFQ1N0hyenUzLW91QURJaUFhWXk2elFSaDJkZkZF?oc=5",
       "message_id": null,
@@ -4198,23 +4215,6 @@
       "summary_fa": "این مقاله به بررسی گاسترونومی در استانبول و چالش‌های فضا محدود آن می‌پردازد.",
       "title": "Kapakta İstanbul, Gastronomide Dar Bir Çerçeve - Turizm Gazetesi",
       "title_fa": "کاپکته استانبول: گاسترونومی در قاب محدود"
-    },
-    "a395b979b65bc709": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-09T06:33:17.232946+00:00",
-      "id": "a395b979b65bc709",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeERxaGRZb2pIQUJaMGthOHRHc2tHekV3UkZ5V29uZG1CTGlEdURqZ2Juc2FKaVNqMG81SjVnSkFpUVg5MDE4ejdPMW5jbG9sdVc4N1JFX01icGtsX3l4YVBNT2JmZUVGYzhzaGxRZjUyQXZudDk3ODZMaTJwWThCbzNXXzlYMjQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-03T10:48:57+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Beyoğlu’nda şehrin tadını çıkarmak - gastronomiturkey.com",
-      "title_fa": ""
     },
     "a3f2010ad8b7ccdf": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -4639,6 +4639,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Michelin 2027'de İlk Yıldızını Alan 3 Restoran: İstanbul ve Gaziantep Listede - Onedio",
+      "title_fa": ""
+    },
+    "b5522c72744ab30c": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "id": "b5522c72744ab30c",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDY0dnpTalJNUW9iTERvRlUzVWs1eldEOWVaOE5JSVptWjc2dVpzbG5nUWVYTjFRNzFVNUY1YUFFUDhRbnpMOGMyYklqUXYycmFlb2pfby1wanQ5SGRNTHdQWFVkOGVaaGZFTnVvdVdtSjlFemxnS0g4TVFNX3VTam9BbW9yS2NNTWFoZl9KdTVnbU12UG1ldmx2MNIBoAFBVV95cUxOY1ZZeVk4VHNqcXo2eDRFQjIwLUF1bDhXTEtjRGNCQUlYR2FYSzNxQXB6RE1tSWNWcUdScVZoMnUyWjJoeWxfZVdaQXJZOENSYjlaZ3hfVElWVVBCMi1qTnFXRDViN0o3TWp0SzVoUlVyTGhMd2Q3QnZ2dWkzTEVKQkpjUXlfTzRmelAxS0k1alQwWUZHbEJTbkdMMUZMVzUy?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-16T20:05:17+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "ÇERKEZKÖY’ÜN GENÇ ŞEFLERİ İSTANBUL’DAN MADALYALARLA DÖNDÜ - trakyaflashaber.com",
       "title_fa": ""
     },
     "b5c3f6a1d0a45b23": {
@@ -5664,7 +5681,7 @@
     "db286ecf30d31a3f": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-17T22:07:06.190336+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "db286ecf30d31a3f",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3VVhGV3NlamM4VmlaaTNnUUgwZXNTQUZwalJNYmVUbjJoaFhYTXZOLU9IaUNsTGNRQWJnX3gwbmRkTy15QmJrVWlrWnVRZ19ybUtGdEQtVTJzWlk1M3RyaGVSaFpTa3ViXzR4Vklpbm9IX3RsRjVUVUo4NFVWUQ?oc=5",
       "message_id": null,
@@ -5727,23 +5744,6 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "68 yıllık restoran zinciri 132 şubesini kapattı - Dosya Haber",
-      "title_fa": ""
-    },
-    "de103333f2e7eda0": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-09T06:33:17.232946+00:00",
-      "id": "de103333f2e7eda0",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDdZc013SWtaTlVYSXo3REhfWlcwUzEwTUJaWUJSeVloNGFkcmJCelY2QTBLcWFoVG9MMmtnc3VsNkxkWTRvTGJVUnJ0NHg0aWlWcnB6dmRKMzJjSjVnZzRueWhLbDk4T2tPVHJ1S2VmdHAyWUxzRDFnTWhoQ3M0WDlB?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-06T10:09:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "6. Korkut Ata Film Festivali İstanbul'da Başladı - Sabır Gazetesi",
       "title_fa": ""
     },
     "df459441aebe64c2": {
@@ -6650,7 +6650,7 @@
     "f7f36627590281de": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-17T13:08:16.437216+00:00",
+      "first_seen": "2026-12-18T05:25:29.029449+00:00",
       "id": "f7f36627590281de",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaTg1andFRlo2WHROb1JwRWhJbDVZSzlOTXRWeU5QOG1SM0RoQk5XdFNjNDNfdEM3azNVVkRIWUlwUFhvTkxHXy1BNG01V2FYZ2ppVXZNeGNLbDJoMXZWdWZNWVNXQ0xMQm5pTVFzckJMempleXhHamoyVjJqdUN4VVNnX1Y3TFRfc0NwZDc3ZXpjbzUzUEVoZU5CLVlfQ0lyVWRqcVJHSVg1cEd5VHRrb1R3VTZlYVVEakRDUWdVc2ZYZHU0YTVsMjcxeHdYZ1psQ1VIOWpCNzQ3QktWWGh4Ug?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-14T06:25:35.103230+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 1
-    },
     {
       "at": "2026-11-14T18:03:48.874230+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-17T22:07:06.190336+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-18T05:25:29.029449+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
