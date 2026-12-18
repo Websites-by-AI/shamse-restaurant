@@ -34,23 +34,6 @@
       "title": "Bu Festival Bizim 2026 İstanbul'da Başlıyor: Güneş, Melody’s Echo Chamber ve 13–14 Kasım Konserleri - Doğayı Dinle",
       "title_fa": ""
     },
-    "02614c4b4ddd2411": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": "pollinations",
-      "first_seen": "2026-11-10T07:20:38.942341+00:00",
-      "id": "02614c4b4ddd2411",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT09GX092R3lEcExVTVVQSTZXT282ZVRJWWR1N1VXUFdHQWhfd0ptTUNjZUM3OVRoVzltRmVwcVJGc09DTEVvcjdlQjlyVjJuT0Qxb2V5VEFLUjFfM0Z2NDc5ekNIdHVvT2g3Z0htMzVJdzZOdENQRXZUT005QWQ0MzJWSkNDUVRWWHJTSWJiRjlieG96YkN6eDkyUzBjUi1OTnpYQ1F4Wm9WZw?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-09T11:46:35+00:00",
-      "score": 0,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "14. Boğaziçi Film Festivali’nin jürisi festival programını değerlendirdi - Canlı Gaste",
-      "title_fa": ""
-    },
     "027e0e85bfb4d8cf": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -270,23 +253,6 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Sarıyer'de restoran bacasında çıkan yangın kısa sürede kontrol altına alındı - Aksiyon.com.TR",
-      "title_fa": ""
-    },
-    "07b7960520ed50c8": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-10T07:20:38.942341+00:00",
-      "id": "07b7960520ed50c8",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkNINGpIbEptb1VhMGUwaGtUSWJPMjBhUUU0VmlMSWtQZnM0N0xiQXBlSmhTVTVrRHVDLWF1eWhwdl91ZG55dkNLd2NaRW5BM1M3MU9BLUo3WkkyTUtmWkVUVllFSXJFVzBQQ0ZmRVhwZmprb2t1S3BWNjF3ejAzbXpGRDc3ZVVZSEtaN2h0NTZFZkUydG41YmZpUXFHVUZRbzZBdFNR?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-06T12:00:44+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "2026 yılı için dünyanın en iyi restoranı belli oldu - Time Out Worldwide",
       "title_fa": ""
     },
     "07f03646efea8010": {
@@ -833,6 +799,23 @@
       "title": "9. İstanbul Comics and Art Festival başlıyor - Kadıköy Life",
       "title_fa": ""
     },
+    "1aeab60197ac46aa": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
+      "id": "1aeab60197ac46aa",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWVYcl9CWHVmTUwyRWZYcHJ5RWhLcTZ4RGk3SmxtaS0yUHdHNGJhS0xmYmY2elZzNXhlZDZfVjR4d0F0cEFlZGRMekxMd3ZEWUZZbjk4M3BoNlRRc19tNnBaUTc0blAwOVpOa2I5ZDljZmhrSXF4bThDMlB3LVZKM0c0S2gzVE03WGotRmc4NHQxR1U3a0RHemItdU5ya2ZlYkJGa2JYWGFiQ2d5?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-17T14:25:05+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Le Cordon Bleu İstanbul’dan 19 Aralık’ta Gastronomi Dolu Yeni Yıl Şenliği - Hotel Restaurant Dergisi",
+      "title_fa": ""
+    },
     "1b73752302d9e765": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": "pollinations",
@@ -955,7 +938,7 @@
     "22f0e3676bce2c3a": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
       "id": "22f0e3676bce2c3a",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGpYZ0NwT2xzc3JIS2Zvc1dWbk9uc1dzOWc1dzdnQldmMlMzQUxZemlXcTA2Sm9rQUxGQWpQbm8xUXBmazNkeWNPRGpicVBSblAwUWhFSm02UE1yLTJoTEtscjlqaENCS0Q5SU1pcEI0aGJHNzVwLVdLbUZXQnpna2VBVTVOQVgtYXhlb1VNR09nS19LVXljeUtn?oc=5",
       "message_id": null,
@@ -1222,6 +1205,23 @@
       "source": "Google News — Istanbul food",
       "summary_fa": "",
       "title": "Medical student, 24, dropped dead on vacation with her friends in Turkey and doctors blamed food poisoning until trove of new evidence was uncovered - Daily Mail",
+      "title_fa": ""
+    },
+    "29f5a08d866f5e08": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
+      "id": "29f5a08d866f5e08",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3FCZlZaTUo5RTdIdHdRNW5nRlVMQ0JjZUQ5NTZRUTByOGJVVWJDVHRYaUdWVHdGSVgzdi0wWk5UUFVOU0FfYndYb2ZaWHFWeTJvR3NYZUwtMVZnLXJoSnR4M1J5WVFsRmpuZTcxQldiTVhEbHlObUluQnZ2a1NSUS10cHJjOU1Fa2hITlVuZGRnLWFoSUliUUE5SE1ORF9iODJITWR5bmM3Qm5fM0JydnJtSTlxWnpUSVc4R0lGSk8?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-18T07:22:45+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "The New Geopolitics of Food to Be Discussed at the 12th Sustainable Food Summit - Turkchem.net",
       "title_fa": ""
     },
     "2a90a3fd9d464ec0": {
@@ -1941,7 +1941,7 @@
     "42f631f418c50ba1": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
       "id": "42f631f418c50ba1",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE5aZDc3My1lczhyVlhjRDd4d2lJcnNQWTk1QjNVSVBCMTF5aXZlSWdITUpPQVpkOEpxNVRZeUJwOEllMTVHdURJb0R6MTV5MXhFMzVZTzRCRXBiaDk3OVAtV3J2VWxQREJldFhZUU1HNm1waUU0enJNc0trOFpwTnd1LWhON2xUSlRrMnk0amo2VHprcl9Sc01kRXhBdmpFYTluZVN4S0d3bkNuUTlualhlTlc?oc=5",
       "message_id": null,
@@ -2754,23 +2754,6 @@
       "title": "İstanbul'da Bu Hafta Sonu Neler Var? Konser, Festival Ve Ücretsiz Etkinlik Rehberi - Doğayı Dinle",
       "title_fa": ""
     },
-    "674a5f00a60fbbfe": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-10T07:20:38.942341+00:00",
-      "id": "674a5f00a60fbbfe",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zMFo5c18ySUJ0WENHSThfUHR1aUdsdGlIdlBzT2luQkNoaHhpVURPbTBNeXhVVlZNUl9CZTVTbnFuQkhSVnQ3aVBqR0Q4TE82ZS1iWHdSdU9OOTdVaFp2dlhLNnc0cXQzNUo0OG5sTmg?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-05T08:00:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Dünyanın En İyi 50 Restoranı 2026 Açıklandı: Zirvede Kim Var? - Oggusto",
-      "title_fa": ""
-    },
     "67586ed88a187892": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -2842,7 +2825,7 @@
     "69b38e2b552116ca": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
       "id": "69b38e2b552116ca",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3hLdU44SndlUmszVFllSUFrS3lYbVoyU2RBZkpvRTdXSThDLU9Ma19qZXY5X0VPU0MwdkNxcTRpQlpoZkVxNTJITGpJMXl5UzhQY3Vwb2x1WUg5VU5vaEJiZ21ZSUZBMlhENm9mdHhFdXNfdEhncHBRSm4tOG5kR1VrVXYwWnpRMUplZVpzbUo5azFta3NPWWlWUUtzM2t6ZEJ6amZyeGpvSXVVSjk2blAyckZMQQ?oc=5",
       "message_id": null,
@@ -2889,6 +2872,23 @@
       "summary_fa": "نتایج جدید راهنمای گاسترونومی انجلی اعلام شد که شامل رستوران‌های برتر ۴ و ۵ امتیاز در استانبول می‌شود.",
       "title": "İncili Gastronomi Rehberi’nin sonuçları açıklandı: İşte 4 ve 5 inci alan restoranlar - Tourism Today",
       "title_fa": "نتایج راهنمای گاسترونومی انجلی: رستوران‌های ۴ و ۵ امتیاز"
+    },
+    "6a59c403433c9889": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
+      "id": "6a59c403433c9889",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU3RDTDNZNm9kV2lqeUYwcklTSlpZWUtnbFJ2cjBsV2d6TG9nM0JqWTFCZkl1YVNSN0tLb2dEdnpfZHRyR19NWkVYZ1luZ3MxYk5NdFNkLXlFV2lZVkdtNEhaSmFpUjJLSzF0azBibHZMQlluaU9mcGViWUR1UFRYZ1NvSWJZZUxrblplM19MOTNUR0Qwb0V3VVRMRFBBeS15U1pPR0w3Zk9OMVlJVzdNZWpvaHZIYlVkdVQ4M19PV1FYR3pI?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-17T05:40:06+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Kuşadası’nda restoran yakınında görülen Büyük Balaban güvenli sulak alana salındı - dikGAZETE.com",
+      "title_fa": ""
     },
     "6af9f7440e432a1a": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -2961,7 +2961,7 @@
     "7282abc47e796e2b": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
       "id": "7282abc47e796e2b",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkJkNE9QN2o2dGgxc2NCUXdXYVJPMElTdXhUenZjeFlGZWFNYjJDMnBHbWhwdU5Nb1h0LVMzX0xBblV1WHVBV0NqQ19ORk1sdl9NS3Q3TXVXYnNkODhwa3dFZmFXZDh4NkxLV0pscDB1dDZIX3VSM3BfNFRDZ0VMYlp3c0luXzlPUHNmRWNUc1M3Q014NlRZVnhMOVFIZWcxTmc?oc=5",
       "message_id": null,
@@ -3229,23 +3229,6 @@
       "summary_fa": "این خبر دربارهٔ تصادفی در شانلی‌اورفاست و به استانبول یا موضوعات فرهنگی و غذایی مرتبط با کانال رستوران ارتباطی ندارد.",
       "title": "Şanlıurfa’da otomobil restoran bahçesine devrildi: 5 yaralı - https://www.ensondakika.com.tr/",
       "title_fa": "واژگونی خودرو در محوطهٔ رستورانی در شانلی‌اورفا"
-    },
-    "7cd84e509caf11c1": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-10T07:20:38.942341+00:00",
-      "id": "7cd84e509caf11c1",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oRzJUTjlNeTV0RTJLYzRHRG9WeFN3OFllRVQ2bV9sc0Y0ZkJzTm9CazByUFJQajJMMnF0SW5MTG1jU0VIQ1pET052SU90UjZpVDNFZHJyZVAwSjJlTEtMMWtqV2xlby1TeTJr?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-06T13:28:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Burhaniye'de Büyük Festival Başladı - Marmara Bölge",
-      "title_fa": ""
     },
     "7d37924123110c31": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
@@ -3641,7 +3624,7 @@
     "8ee21415f7973607": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
       "id": "8ee21415f7973607",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ESjJmSFR2R1ViLW5qbkZMVjJjZXJYSWdaVm5xVjUweHplbVlkWXF4RTFtRjFONmpIUW9v?oc=5",
       "message_id": null,
@@ -3687,6 +3670,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Eren Kesimer kimdir, kaç yaşında, aslen nereli, ne mezunu, ne iş yapıyor? Eren Kesimer'in hayatı ve restoranları - Milli Gazete",
+      "title_fa": ""
+    },
+    "90194d5a187911c4": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
+      "id": "90194d5a187911c4",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVRQdzlWYVdRSVFjOVFfYUhNZF83bXFnNm1yZHBFYkVtQVR3MFhrM18xUldGcEp0TnNmVjBvMTA4RnhhZlAxTXhaRXJ6eDJCVGRzYmNGeW5RLS1NS2dhTFBlZ1dVeDlXNndJZjdpd3VvUmJIVk9Rbjh6THRqQlVETW1mb3Fzb3hpOUM4?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-18T08:25:48+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "Nusr-Et's menu is jaw-dropping! Burger prices go up to 1,900 lira. - Haberler.com",
       "title_fa": ""
     },
     "910ac3bd06d1ab48": {
@@ -3760,7 +3760,7 @@
     "92e9af01b0b16609": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-18T05:25:29.029449+00:00",
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
       "id": "92e9af01b0b16609",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3NmbnA5WmpmQ0JHUWpfM1lBRkJHeHR5Rm41WWVSVXV0a0gyNGVQX1VhUnpxWUwxcFJQdjFjcDhqV1dXWDNWa1lseS1SYVI0Ty1PM3E5a21kS0tFSkctbDZ6aHVLQjk0QzNKYnIzdWd5eDhYbzhNb0ZMTmJSVFdGTDJkSGtuUlZkejdGck1qRFpDcWNTZnVYeTVrdmJnajdnTXJkbDk1QmkwQlNEejRqempucEVKZjYtbmI2M1dJbk1ZYjh5NmtaMQ?oc=5",
       "message_id": null,
@@ -4180,6 +4180,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "MasterChef'in Yeni Jürisi Murat Bozok Kimdir? Kaç Yaşında, Nereli, Evli mi? - Kahramanmaraş Bugün Gazetesi",
+      "title_fa": ""
+    },
+    "a21e226aed50846a": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-18T12:48:14.315292+00:00",
+      "id": "a21e226aed50846a",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQS1nNXpYRFlVSXNSRGozNG10dk5TQ28tdjdiWHB5Y1I2Ulp1R2tvUU1WUkEtbldlVkFBVWpUTEhfR1dNcjdnWl9jMjNFNXZZN1ZmYjRnczFfOE9rRDZTZnVPMVRzOHBlQ0JEZHAxT1A0Qnh3S1pIbnR0dU94MlU4TUE4WEJ6anI1aFE1OTZ6R0NyYmp5eEhwOFotbF9IQmlzWWVqdlRrRQ?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-18T03:16:15+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "Anatolia sheds light on humanity’s 2.5-million-year food history - Hürriyet Daily News",
       "title_fa": ""
     },
     "a2bd1a4748ecfcd5": {
@@ -5491,23 +5508,6 @@
       "title": "5 Yıldızlı Otelde İntihar! Müşteriler Yemek Yerken Kendini Boşluğa Bıraktı - Medya Rota",
       "title_fa": ""
     },
-    "d478bf1ea90887d7": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-10T07:20:38.942341+00:00",
-      "id": "d478bf1ea90887d7",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FS3BRYlhYWU5OV0ptTi1rX0xydVFESHZPOGdNb2VHdURXSzlEZXF4VmlZaWJNVjlBLWk5YXZIMkxfSU1DUWdnNDlxWUtvRV9kbkpVdl9TNFVoRWdDZGNrR3otYWYxbjI0M0xaTU9pWQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-05T08:00:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Mardin’de Ne Yenir? En İyi Mardin Restoranları ve Kafeleri - Oggusto",
-      "title_fa": ""
-    },
     "d4a1505757fea200": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -6803,12 +6803,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-14T18:03:48.874230+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
-    {
       "at": "2026-11-14T22:25:41.224100+00:00",
       "feeds": 6,
       "new": 12,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-18T05:25:29.029449+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-18T12:48:14.315292+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
