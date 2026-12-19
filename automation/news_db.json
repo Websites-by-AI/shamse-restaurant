@@ -105,7 +105,7 @@
     "038f59f921fdf93c": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "038f59f921fdf93c",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzkxQzBFbVMyZDItYU9vNk5zTVBMY0dsWHBacGhrTWVIc0REb3hRbUlnd25tN0pwenhkTTRRWGJuTl95clZCejBBVnprSjMyU0hvd2ZNRkJYWTRvSWVYVVd1S3hjSHB3T2JaazFuekJocl9EbkRQVHM2d0tvcG05Y1BjclU3Y1VUTndfaWhfRDA2SXBlQW51WkdWVDV6aW9lUm9nYVd4TQ?oc=5",
       "message_id": null,
@@ -253,23 +253,6 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Akfen’in iki restoranına Gault&Millau Türkiye 2027’den ödül - Haberton",
-      "title_fa": ""
-    },
-    "06ee6d4a269d0d34": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-12T19:55:33.898520+00:00",
-      "id": "06ee6d4a269d0d34",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWVCU2ZkQ1hPejVFY1Q4SUlMZmx3NC1zUEF1UTF3TDNmNVhOZm1wTlJKZnluQVEyWjRBbkhtbmVaRm1wNTBSQy1kVThQRUo0MUd1cWRsYnpVYUgwTFpoODJfYXNCLW9lM0c0Y2FrMXQ4eVNtRWR6ZkpFb3hhQ3dmUFluUGxFWHg5bGtTYlZHXzZpVUVSX1R4cEYxbzYzRGl1Z0xTa3diYlNKMVJEalg00gG0AUFVX3lxTE51UjFSaVNrX0NhcDNPNnJZcnhVeU5oVE81T1hHd1BjemhVSFVORWFqek0xajFIcFFYQThHY3dfVDVZNnJHR296M2Z5UlFrWnJscG8xQlRaUEN6bm14SG4tRmU1akp5Q3ludng2YmUxYlNPVkEwZkVPYmQ5WlJjZWlGc05Sb19hR2lveVZSWXNoYThFSzctWWx5TmV6YmJEdi1USFNoM050dk9Dc3dobU5nVHV4TA?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-07T11:11:34+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Sarıyer'de restoran bacasında çıkan yangın kısa sürede kontrol altına alındı - Aksiyon.com.TR",
       "title_fa": ""
     },
     "07f03646efea8010": {
@@ -1139,6 +1122,23 @@
       "title": "Antalya'da Vahap Restaurant'a Michelin'den Bib Gourmand ödülü - Gün Haber",
       "title_fa": ""
     },
+    "2748a82032e2afb9": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
+      "id": "2748a82032e2afb9",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGQ0WGkxbEZsNUpobEd2dFJvV0c5cjFtOVJiQ1JIckpndElZQkRTRDkzc3BWMEpocnNPZFVCRThjV3pqWmkyN2J5WlR6X25kTVJQQkJobTNzaUFzaGxPVUpxcWRXdkMzWkpKai1fbDVqa2RBTS1iLUVoTDNHaEtuOWNHTVlkemNFNGlETi1tdU9GSGM?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-19T16:31:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "Kocaeli Gastronomide Zirveye Çıktı! 10 Madalya Birden Kazandı - Kocaeli TV",
+      "title_fa": ""
+    },
     "27c985d2b4ade816": {
       "cat": "رویدادها و فراخوان‌های شهر استانبول",
       "engine": null,
@@ -1720,7 +1720,7 @@
     "3be775219aee793e": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "3be775219aee793e",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT25yNnhNeGFVMnl0QWUxVEJiejZDNkpGWGJNWVoyREhvaUNjTURNRDBFNTVUTmthU01ybW82d2oySExISGVwXzMySVJEYWZEUTNuRzFFMjlXV0ZzX1VuMk1haW5vRE44dmF1VUhDTWpUUDNOQVdVV2FKdmJnUDF1ZDdKVy1NUkg0bjdvZC1YLW5YSjVRTEQ4cjFOMkFCMThvY3I4RXlVa0hqRmFPTllCaFlERW1ROUFFVmZvb3ZDWEVzNmc?oc=5",
       "message_id": null,
@@ -2213,7 +2213,7 @@
     "4e5174a9036233fb": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "4e5174a9036233fb",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0ZEOTZ1cXA5eG9hZXpid2RCZEtOLTVGNHpNYmJZMXlUeWIxY0Zkb193dWNFLTM3OXNHVU1td3ZpWmkyZ3RYRnkzQi00ZnllcUN2RVpUWEVDU0ZEbHdjbGxZRTNYLWhoR3JjNlZHMnBpNU14OEp5WklDVS1TRlV4Ml9vZzdmZjN5U1J0UXNOdkxfWVZKc3lN0gGTAUFVX3lxTE5qZTN1enlpQmFvSEJUbWQzMWdMVTdRT19jYXV6Z3pPSE9yRWRDYnRYbWNVLXQ3STdablBsU1JTODE0VXRGZU9obHRWekFGSXRqdktVRnVvcDQwQW1rUW5JY01UVFdYQ1k3RUd0cFdRQXhWYnJkZndBdExpc3R0aEVxcGVlWk1Mcm0wb1JLRFNBR2tzTQ?oc=5",
       "message_id": null,
@@ -2298,7 +2298,7 @@
     "521d96d3ca4d3395": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "521d96d3ca4d3395",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd2Z0LTlhSzlJVkJic3BpckMtU055UDNUZ0o0OXliMzhLOEpGNjZZSnFJa08yWUdJU2UyMDYxUkdFZGxPNE9LWkREeGhFNU02UUpoTzRGeE02Y1BUMVdXVXB1ZjI2VjZqX1FGc0N3bTVHZkIzVmxoMnQ3bF9SQWQ3bkpkQlNWeHdVdGFVUzY4Ykhxd1g0WDhWV2tva2tweV9ZX096dW9SbTlqY0ZHajRDM1NJUkpvNWl1eG9rdklHRTZsWjVBbHBSS0tMTDdfN2oyd3pJZ0VzNUIwenR50gHiAUFVX3lxTE5NVVpnX0NqNGRzcEk1Y2R0SllhSVBIbWxGOFQ1NUpTUmE1anQ4QXZoVlpHWXBIaGF6M1VzSU1hWlcyZkMyRnJYYm91QS1MMWN0bV9rQ2N6c1JVUzNxVEh6US1JcGlmY3BRQS1mbldTOVJ3c2FyR25mNXdDVVgwWDlFMFkxelFDNEdXaVVKT29pS3hFWUJyY3lEQTcxYnBlc2ZzUjJuUGlJWU0zZVRNOFkwRTFJZzh0RTBtVlV4RTNDX3lJTkJIZlRTUTBLN1l2WVZhWGRqUWdGMnNId0JZZjV3ZVE?oc=5",
       "message_id": null,
@@ -2838,6 +2838,23 @@
       "summary_fa": "فروشگاه کتاب استانبول در ۴۳امین دوره‌ خود، ادبیات و فرهنگ را به هم می‌آورد؛ این رویداد بیشتر به هنر و ادبیات متمرکز است و برای کانال گاسترونومی مناسب نیست.",
       "title": "İstanbul Kitap Fuarı, 43. kez edebiyat dünyasını buluşturuyor - gastronomiturkey.com",
       "title_fa": "فروشگاه کتاب استانبول ۴۳ام: ادبیات و فرهنگ"
+    },
+    "67ffce7f843f6321": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
+      "id": "67ffce7f843f6321",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnBLUEJWb0tMVjh3MXZyV2F3X2ZVT0tMTkdaMXdtT01jUDZ0UUo1enRjY1liMnk3Rm1qdHpZUnI1Ymp5WV9iLWd6WTRQeWlHRkpUMFZiXzljdmtzRFNJbkw0R193TmtvLTBZV055cG00TWZOVUxON2RfTldWa21yaFhjWVRVY2p6QTloMzdBMHY0dVBhY2c?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-19T15:30:00+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "Family-run Suffolk restaurant wins Turkish food award as it marks eight years - East Anglian Daily Times",
+      "title_fa": ""
     },
     "6967ec7103b9ea36": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -3400,6 +3417,23 @@
       "title": "Eker, Gastromasa’da gastronomi dünyasıyla buluştu İhlas Haber Ajansı - İhlas Haber Ajansı",
       "title_fa": ""
     },
+    "83416fafc6721195": {
+      "cat": "گاسترونومی و جشنواره‌های غذا",
+      "engine": null,
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
+      "id": "83416fafc6721195",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3ZnTUpGcFhLTG9hNFVDUnRCQmFKR0VSZVBNcGV6NEVOVGRSUWNVcHJULTI2em9XWlp0SUlwWU5QRXBrdjk2UVlDQ3lFY24tR0ZDeXl6VkhscDQ3RnVITUZ3aXhkZzZ3bTU4b2pKWFZpUVpNRzVnXzZGZnBjbGc3cC11VzRGQ3pZZkdhYkRvcHowUdIBlwFBVV95cUxQTC1JU1R1MFNOeUFpanFNZG1ZMUlLQkZ3OEYxYXR1RzZ6MDZaWHNpVTdya3NGUkVTNjJGTGJJbzhIZEdTY090b1N1SzBrWjYzUzhsdDNacGJ1S2czdWkxMjlzM253U2wwSFJWQnR3UUpaVkFWUVNVVWF3VkNCT3I2UnY3VldpZzVFUmVsRkhMckx3LVZSMkhZ?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-19T12:25:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul gastronomi",
+      "summary_fa": "",
+      "title": "İstanbul Uluslararası gastronomi Festivali - İstiklal Gazetesi",
+      "title_fa": ""
+    },
     "84e9dc772f119e64": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -3471,7 +3505,7 @@
     "87f4645d10014168": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "87f4645d10014168",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3RVREtnVjdiNkIyTjhtWmR0YTBKYnVFWGcyeW5nd25wSVVCdXNmN1hsX0I1ZmhOaHM4Q0FNSGpzdDdCS1VISnF6Q2dwMkprWG03UEtyUmtWUjNKd25LLTVuOXMxUmhSZUpSTnZnazZuNENJQllTUEVwclBKeWNlMVU2WnQwTmcxNktCWEMxeDhhdmQ1VjNNb0JRRGNlMVhqLVl1SDd4U05kelJKcTd3d2p6Zy1FeXJvemQ1bHk4bjNKb09pYWZncU9VS0NvYkRX?oc=5",
       "message_id": null,
@@ -4015,7 +4049,7 @@
     "9ba5744f9339bd09": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "9ba5744f9339bd09",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1lJVDg0YWlaZS12b3l2Qm5zc05aakE1a0JGLU56bWNmU29aLVRtZE9URTJLTWs0MU1aRm5ObVIta2Ruc1BjdHhHWUR1Q215Zm1YaW1GNUN2UDdjVkp1Y2xEVUJoT3p2bk05NkdZbVhPOGpGTFE5SXlrRV90cERUckJpZUppR3BwdE1KZ01ZMFRBeUV4Xy1fcHpxdzdlVkx1bzFwQUJhTl8?oc=5",
       "message_id": null,
@@ -5239,7 +5273,7 @@
     "c525971721a1c768": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "c525971721a1c768",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORm03eXllaVg4M1dFbldULU0wQ29nLWhCX2NYVjRqQ0txRnBpLVhIZjZiQktCRWJJUUhLRDBHcTd1NzZlOVVSTXNyLWMyTDdBVlVYTVprZjhpUkJpbThJTkotWWhucmVqLWc1eXBvejBObTZtOXk5WEFxTGVTRHdheFlueDR1Zw?oc=5",
       "message_id": null,
@@ -5800,7 +5834,7 @@
     "de35bf7349d1bf3c": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "de35bf7349d1bf3c",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUNRSGpBekZFdXBrNFZxaTBLZWt1QmVIemlSZ3Z6N0p5b24yZEhuUktOMkpXY2NhTTFMc2ZiWVBHM2h1czZTdm93M0xxa2VZbmpuVFJNNGVubkJhdGhkSGRyQ1oxWEZLOFl4bTVlVnJNQlYzLW1XUWtlTW1xYU9Tb2M5ZnVzWVJfdUFQTFBsSG85c1k?oc=5",
       "message_id": null,
@@ -6494,23 +6528,6 @@
       "title": "Akfen’in iki restoranına Gault&Millau Türkiye 2027’den ödül - DHA | Demirören Haber Ajansı",
       "title_fa": ""
     },
-    "f486f5f517f6a03c": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-13T06:48:17.000361+00:00",
-      "id": "f486f5f517f6a03c",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUpqc3pQOHRtZEZSbE4wR2tuSmpSdFJjbEFPenJpakxCXzc3SGMwSVEtT3BJd1RmbmRvMG1VbEV5TV9qc3pxaVkzSDRkbDljYkl4blNicnItaWU2bHlSTU9SUWF6Xzc2ZHlWZkExWDFTNlA0SVI2eTJXZU5HRWd3bnNnWlAyaV91SnR6dlZ2S2Fla0wyWWc?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-10T08:45:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Dünyanın en iyi 50 restoranı 2026 seçkisi - Habertürk",
-      "title_fa": ""
-    },
     "f49e6386bc204dc3": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -6664,27 +6681,10 @@
       "title": "Nutrition Students Face Higher Food Addiction Rates Than Practicing Dietitians - Bioengineer.org",
       "title_fa": ""
     },
-    "f92fddac2c39d5bd": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-13T06:48:17.000361+00:00",
-      "id": "f92fddac2c39d5bd",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjFvcTkyYTRUdWhtZ1FOajV3dGhWcHFYM3ktUHdNZ25kYk9ucFh3Z25Ia1h4WnpQVEs4MkpKMi0yOGQyVElfUXpwQ2hJenJhRkxfQTR3ZkVpT1hQdUNnYUwtZ2cxc1k4MElvSFlJWExZaTlhZXdRRTVXTmNGYWF4MklyLTVOU2lEMHhKckRsczRpNEN2VWJBdWtFQzBnZDQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-10T15:30:30+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Endüstriyel mutfak sektörünün devi İstanbul’da buluştu - Yeniçağ Gazetesi",
-      "title_fa": ""
-    },
     "f93b4fc76d596362": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-19T12:10:55.606573+00:00",
+      "first_seen": "2026-12-19T17:08:12.526224+00:00",
       "id": "f93b4fc76d596362",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWHRsQjlfVGswUWZEOEczLVdLOWhfRUw2WnFpVW1DZUZWUzlOQ2lNWnIxT2M1X3JSOGF4VDJfTUJaM1JWSXBXeXhLR1ZSNlpuLW1QUkZDNUZrSWRDaDhja3R2X0ZsanhPaGk2VTdpSUZZZ3liSVMtbExCZ1dxN0x4aU9xbjFiY2dfVHRVdWNVRTFEVC1mc0ZISkJ6VjFoTFVPUDZsWGpQNFNwZmVzUnZ6aEZjTWZVUFVCbTFZRlRB?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-16T06:31:49.022517+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 1
-    },
     {
       "at": "2026-11-16T22:03:47.204129+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-19T12:10:55.606573+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-19T17:08:12.526224+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
