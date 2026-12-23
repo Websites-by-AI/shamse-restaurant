@@ -139,7 +139,7 @@
     "04eb67ac92f5c97c": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "04eb67ac92f5c97c",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMlBiVWxONmpxWm52TXdzNzUzbXJyYWFHWlF2OFJYT21pNXRxcnM2MnQtNVA0MkIzdVBIX0NsVjdmV2FxNHg4VjNzODVwaEpKWk9ORTk5VUM5UXB6X2dXcFo3b0QtZGx1WUhTNl9DWGlUUFE3OS13TU52N1lfNVluUVg1dkFwUGlvWkhfNjZHODFId00?oc=5",
       "message_id": null,
@@ -275,7 +275,7 @@
     "08815087475e3600": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "08815087475e3600",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVc5bFVMejVsdEI0MzFsZndJTVd3eW0wSEsyNUJreEdPMWFEWGYxOTczRktkVDEwLXUzRkliMFE4QUN4WDlwMkNZNUQxclRpRGYxTWVpYU1XZmpsWVV1d0p5VGI4ckM3NUREbEJKUTNoUlp6OGZueVNjUS1QZ3F2Y1BDc1RsUUFhRWhoc2VlVUFQT0hUbVVmWWFQclhLbHM5aDR5aFBQSlM1NWkwempZ?oc=5",
       "message_id": null,
@@ -394,7 +394,7 @@
     "0d493461e1253378": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "0d493461e1253378",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSzM5ZVc3YmVoNlhUaWZjN2xhRzNBaGpsaFdzWjUxdTFERWp0MnpOdV9URUJPSkZWRGw5OEVGUnh6d2FCQkQyZkpWWXczakU0Yy1Eb2xFZW1FclI3U0dtTUEyc2J2UHFlYktJaUhkN1JpTnZTaXlvbFdQNWtwOUhlM29sQ2E5RWc5TlRhb3hQRU1OZHM?oc=5",
       "message_id": null,
@@ -782,6 +782,23 @@
       "title": "Doğuş Grubu 23 Restoranıyla İncili Gastronomi 2027'de Ödül Aldı - Haber Ege",
       "title_fa": "دوران جوایز گاسترونومی 2027: گروه دوگوش با 23 رستوران، برنده جایزه"
     },
+    "1ccb1f46bcd77be3": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
+      "id": "1ccb1f46bcd77be3",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEphanl6NnJLa2RhcWVTbzhuZzBtb1ozVUpZUUtQVXFvX3hhREFWWC1sdzZvd05hZVRkVUVUZUVWeENyOGJ0Uzl4eEZXR05JMFUxU2FQNVFTVXA2VU9FSV96NktVN29fcVl2OWtZcWZSSndkU1drVEc4UG9feWhfRXhha3gwUktHak1seF8wUWVOY0J4NlBF?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-23T00:00:48+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Yemek Kartı Bakiyeleri Ayın Ortasında Tükeniyor - Analiz Gazetesi",
+      "title_fa": ""
+    },
     "1d8773ff28626308": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -870,7 +887,7 @@
     "222cb9648a650a7b": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "222cb9648a650a7b",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUhLWXA0VnQ1UWJ5RU9oTHlsODhIQVljeFpsMk91WnV5TE5CSFM1Q3U2LWlGUXlKeHNzaE5rQjFBanU3MDhvRTRiVXZ2SFA3bWJkaUVMcnJMYmZxOU1VUWNwOVBOendjZ3pwOC1GbWxCemlZUTN6YkdKdWpsNnc0MU5hcW82UmtEeEVaNWRmakZXQXZiOEN3djBPTdIBoAFBVV95cUxON2EzNzBWaGFpSXFfMFgybTBpVDY2TUZEY2dyLVBuajhPVkl0RU1Bc3RpUVFXVXNqSXdFbDltRXNkMUlULUVEQ3o4ZWVHSUhHN1Q2cGtneXlIZGRGdzlOWlJhS2JUaVRMOXBqUGpSS2lxRG1pV0JqXzFxa3ExdU9aMEg5THN3Tnd1b05xbjZ0WUlVaXhFTHh5ZUlCd0RUTlpS?oc=5",
       "message_id": null,
@@ -2094,7 +2111,7 @@
     "4acb32d36d9a1b5b": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "4acb32d36d9a1b5b",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmZGdm1YNWJWdkZubm45eU9RWktqSE1jeGJ1QXFqbmJqeWhDSzkxQWFabjdjdmdXc0p2YldhZ3lPZHdFczNEc1g4VEZhcGxjalFqcGpTWkhRaE1VUU5UcDRFeTZ4OS0xUURHdFJzNXp1TXdyTVlVbjMwcGR5cGxtbzREc0RjZnVGd3Z1TGhDQkZ1Um1HcUNoeXFjNGdBVHRHZ3k1TmlFWlZuX01U?oc=5",
       "message_id": null,
@@ -2145,14 +2162,14 @@
     "4cf90211c39c0ac9": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "4cf90211c39c0ac9",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UdDJDSU53c2NRZHEwN3V0ZWgtZUJpeEVydzJsNHRtYktnVm5oZE83WUw5czk0RlZtWDFwY1pGbElrQ281VVZqODdRMnkya004QW5HM29KZEhnTk4xSTVQWEN1cEd6aVYzcWRERFA5bVh3Y0k0c0NfY19CaUVwTEU?oc=5",
       "message_id": null,
       "post": null,
       "posted": false,
       "posted_at": null,
-      "published": "2026-12-22T10:09:00+00:00",
+      "published": "2026-12-23T02:37:45+00:00",
       "score": null,
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
@@ -2499,23 +2516,6 @@
       "title": "Malkara'da otomobil restoran bahçesine devrildi: 3 yaralı - Hey Haber",
       "title_fa": ""
     },
-    "58733a929c4df0b2": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-19T20:38:53.118771+00:00",
-      "id": "58733a929c4df0b2",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PcnpIYlZ5cFBMTjk1aTNoVy13TUh3S1YxYWJBU2lsMk1xWFEtdE5mWTFsa3c3MnI3akxNWWs2d20yRnNnSm1lUEloSlJPVWpPQS14aHV4eUVrcmhfMGFmcVVvS1AtNmJWLTc5RWlkSDNhdw?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-18T09:56:12+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Şehrin Her Noktasında, Her Frekansta: Long Play Müzik Filmleri Festivali İkinci Kez İstanbul'da! - Beyazperde",
-      "title_fa": ""
-    },
     "59846d9e8f1d7139": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -2587,7 +2587,7 @@
     "5b9b53447947e89b": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "5b9b53447947e89b",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80VUpsNXh2cW1oUXhiZVZ0STF2ZS1Id004NDVEOVpoRmtDejh0aXI2SzR0cjRsekdreThIVVQtMjI?oc=5",
       "message_id": null,
@@ -4933,7 +4933,7 @@
     "b75cccc34ca44e2b": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "b75cccc34ca44e2b",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ25DV3NZdFlQN2Y5bUNPNnlVN3YxY1d4WEFIblEyOGFTcmtUSlVWU19yQkdpbW9JWndQQ3Zncko4dnE0MTBaS1p1OWdxajNPbGhtYmFZTGxYSTJLU0lhcHo4akN3WU5GTWdZUWJIc055Y3BMRmVkd1FVMjFteXQzVWtWVTVHNUctMGlYQmlUVXp4QVZDYnBDNmZ4WHUyRS1uUnAtLURjbFFzdUYzSFQ4?oc=5",
       "message_id": null,
@@ -5511,7 +5511,7 @@
     "cb7d1a7010ed7ef1": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "cb7d1a7010ed7ef1",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFk4TDlMWllkdUQxWERIcnBCZHFlMlFJRXBEU1o2d29tWmhwOVVHRGhNNUR3MnV3a0RPa3pIaEdfb1NkYW14VFhJMUs0QlJCTDczMXZXQjlFSnI0YTlvQXJ3RVBHanFCYlY5a3RjU0xqLU4wT2dWZEFwTVlvTnRMQ2cydlhGeGN6Rk8zMkZQQkFrVTFyaHlPdnNUUEdCMHc?oc=5",
       "message_id": null,
@@ -6412,7 +6412,7 @@
     "f16d3d9eb35a35d4": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-22T23:08:40.519045+00:00",
+      "first_seen": "2026-12-23T06:02:11.082347+00:00",
       "id": "f16d3d9eb35a35d4",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbVkyZG5uY29tTU90NFBLS3Nqc1VSNXVMVUo4alhsU0o0dWdVd3lXTGhvWUNkeVVaZ0FITi1nUnluUks1bk8waU5GcmhPR2FuZ3ZXakZLaWJ0UUd0WmJtMkt6YU9mOXdadzc2NUxtOHZUM3dxTXhRMi14ZlI3azFsUDllUzN2X2I2dEtWQzZFcHIxeFRCWWZ2QXdIUUdKdmtZS1RzU3lEdmJuWk8zSmpr?oc=5",
       "message_id": null,
@@ -6803,12 +6803,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-21T07:10:15.370318+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
-    {
       "at": "2026-11-21T19:22:41.506467+00:00",
       "feeds": 6,
       "new": 12,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-22T23:08:40.519045+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-23T06:02:11.082347+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
