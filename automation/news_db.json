@@ -938,7 +938,7 @@
     "243ecf9b3f84837a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "243ecf9b3f84837a",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSExicUUzbnFSSjdSb0V0M0twR2p3aUtWZmxzTkljN25iXzh2bmcxb2xKMG1sQnNUNkttZ3pJZmc3MXYwZzRWNFZDQlpyUXJfOE05dEdnX1FzQUlnelZvbFdBSXd1UU9oNUEtelZWSHpjT2kzQXczbFhPT1g5NnV6X0lxTFFEWHM0b1hlOG51MjNsTUFQWFpldXdaSXZGSmRTQnVRT0ZYTnRtc1ZlQ0VzakZob09KTlpFSUFPMXpB?oc=5",
       "message_id": null,
@@ -1006,7 +1006,7 @@
     "259ca6b7216ebeb3": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "259ca6b7216ebeb3",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVRsZjdHR2ZXT3FOd0Zpb1ZOUjRENFd5OXhDSFh5QlA0b1otOEZaWWEwcXBZcHM0MkdxS0JnWFZUTFA2bWRWUTd6WFpJRlAyRGxTd3Fld0t3Xzh6YkZXcEhQMFZzMkIzWUwtQmE5MFdBTUN5NGdrTGlGMmJwM0xMa3hhVFhuV25Zak82X0wxOWxtTU1uQ204OE1SSUVHSFBvSXR0S0RuVE0wTGNtOEhsN2pJVmlJc0RGMFo4OVZ2bDRLcWNKdkk2cWpR?oc=5",
       "message_id": null,
@@ -1904,6 +1904,23 @@
       "title": "MICHELIN Rehberi'nde ilk ulusal seçki: Türkiye genelinden 286 restoran listeye girdi, 19'u yıldız aldı - GZT",
       "title_fa": ""
     },
+    "41b2e8b2412092c8": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
+      "id": "41b2e8b2412092c8",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjRKdzRFWkdjUDJmcTNQUnFFZDNNdkdOMnVMY1pNSmY4VlY4d0k1dnBFM0hYaHBOZUtIdi1wdVdGSGpnWHBVd2FaR0JZZUQ0NzJIeDBVZjBMUUktb254elg3MUxwU1RRZS0zSFRPa0JNandjaHJzWGg5U1JvOEFkZ1dXWjJKcnFVT1ZOMmNtbHlBNUZoVmt5bXpsb3pTUU5wOXlfZDBxMUZnU01ZcVljdi0xTF9GQUFlbGc?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-23T10:04:42+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Pluxee Türkiye araştırması: Yemek kartı bakiyeleri ayın ortasında tükeniyor - Ekonomist",
+      "title_fa": ""
+    },
     "42e18253041f6be5": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -1958,7 +1975,7 @@
     "44dd603e4b4ad897": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "44dd603e4b4ad897",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUI5RUNhUU9fSTVsUEw3dDMtQnBiQXpQUng2UDVWRmVNaUxnTXl3cnB0RHNFanNBdjYydGtIemQtdnFrWHJwZHAwRWdDSlIwY1U1VkxDaVV4QjczaUhjTkVJaEFHekJ3eFVFQjloMUhTSG93Umx3enJzREprU3NOeFN4WFNjQ3hXSm9YeXh0MV9qRUwwdy1sWXBjZ2ZzNGFyZU5nTXlDRWNjc1hYWmNiQTY4RQ?oc=5",
       "message_id": null,
@@ -2720,23 +2737,6 @@
       "title": "İncili Gastronomi Rehberi 2025-2026 Ödül Töreni: Lezzet Dünyasının Yeni İnci Sahipleri Açıklandı - Oggusto",
       "title_fa": ""
     },
-    "630d3e572bbbefa6": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": null,
-      "first_seen": "2026-11-22T06:50:10.844545+00:00",
-      "id": "630d3e572bbbefa6",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdndhT2hNemNxUjdLemhTc0lHbk1NQVA3NUxBYkkzcVJrSmNnRGRwWjdVcjlLM2NGRUlELV8tMWRjS0tMNDFtUEdvdUpUdjNUV3U0SXFiVVMwTU9Na0Y2Q3laZ29sX1ZzSmUxMkVKRkY4T014dHhHdzJxeU9fMVlXbV9RNDV2Tkg3ZFNDR0NCQkJIajBmYmtyTHZRZGloUFp5VXVfVlZtdl9ndGs1dzlZMjRESEI1LXdoOWctWQ?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-21T10:51:14+00:00",
-      "score": null,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Italian chef Danilo Zanna seeks court assessment of Istanbul flood damage - Türkiye Today",
-      "title_fa": ""
-    },
     "63a3cf028dca90fb": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -2961,7 +2961,7 @@
     "711eaddb5d450b2f": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "711eaddb5d450b2f",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmxfUDdiT05vZktwQ1ZxUk9NRmZVbmY4bUc1UzRQZ3lpMEFKeGpZaHp5ZEJMQXB4S19MMUVWM2h2dl9YRnZNQ2dHRS1tb1RQM1B2WHBJLTA3ekRvRUo4d1pVaXZuUjd0N2c5TFkxTlpYSzRvZVdmbEhPbzhEUkJHVUptRHZTYlhGTEltbDhrQVFvVldwOWJsa0Vodw?oc=5",
       "message_id": null,
@@ -3590,7 +3590,7 @@
     "8b3c7a5eb53a606a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "8b3c7a5eb53a606a",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXZOdXFOWXNaaTdodWswVHdNZTZNQ0o0RUVnV2NMa21fSGV6c1JmNEo2Ym5uRXphUGdXaU1CaWkxNnAyYUJCcHVEaWZTbjZSYktoS3lQRGRvajB6SUVzMTI0RVNqWk1McW1rUWxmeGtOaEV2WHNURWNtVEJOQ2VSdlhfM3I5SkV1ZzBXOGtNa1IzVTlBdURQek5aRmNLMXpDblHSAVdBVV95cUxQbVZva1BPX0dxbHoyaWE0aG14azlRQS1oUXkxb1hFanBjaG1CNWlRZ2doTkNoM05iNVVkcFZuVEdHUW1jSU5nYXRGajdralM4azduSkhTVkU?oc=5",
       "message_id": null,
@@ -4321,7 +4321,7 @@
     "a2e2ba021fce923b": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "a2e2ba021fce923b",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTlkZ3JwWVJtY3NoUlQ3OW9hQWc0Q3d4X3NuRkljWVZNY05CZmd5MG80dzNkM2pFdnBIYU1JMENXdF9YVWtTak1PbWU1MGZRX1JvNGpWeXdieUJaejI4NXNFeVhjQVBxNkI1RGpyQmRKYW5mdlZvaXh0NFNXMGJyeUlLMzhOMzg5ZDBqVU9YMHRUUlpY?oc=5",
       "message_id": null,
@@ -4368,23 +4368,6 @@
       "summary_fa": "",
       "title": "Türkiye'nin gastronomi hamlesi sonuç verdi! 118 restoran seçkiye girdi - Bursada Bugün",
       "title_fa": ""
-    },
-    "a42052ce61ca20b1": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": "pollinations",
-      "first_seen": "2026-11-22T06:50:10.844545+00:00",
-      "id": "a42052ce61ca20b1",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJXNHlwUlpSb2NCNzFVeGo2UGYxYndZMWRIMmdfN1B1TnNiRkh2aVFBNkRPaTVyWWRseTRqYzdtellyYmJDVTF1TXFxSWNZaGRYczFISHNUQ0NCWWFPUFlsNW52N2txcWRrZEY1TldpOVNCa01YbF9DUWk2ZzVTeThrcVVpRldtbnNCamNNaDlmc2VGMHFWMQ?oc=5",
-      "message_id": null,
-      "post": false,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-21T20:26:24+00:00",
-      "score": 2,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "خبر در مورد راننده‌ای است که در تلاش برای پارک در نزدیکی رستوران 12punto وارد رستوران شد، اما موضوع فیزیکی و پارک‌کردن است و به گاسترونومی یا فرهنگ ایرانی ارتباط ندارد.",
-      "title": "Vale park etmeye çalıştığı ciple restorana girdi - 12punto",
-      "title_fa": "ورود راننده در تلاش برای پارک کردن به رستوران 12punto"
     },
     "a48b1f7d968ba229": {
       "cat": "رستوران و کافه در استانبول",
@@ -4797,7 +4780,7 @@
     "b5bd7c267bcb720f": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "b5bd7c267bcb720f",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnFrU0NCMU51S2pNTklRa01fX3YtWTEteXQ1SklrOC1SbFBLMGVUSTZ1a2oyTGpUd2o0OEdIZkhDVFRIOXdteFRsVUZIcDdIckFxSzRkRm1UMFRIQVBleVlIZFQwT3RtcmFWRDZ4dVVoa1VaNDdjVnZVZ1BDZ3hmS05hY3ZDMVVaemFPYzctR0FtUkNsbWs1X0E1di1PSzFlRExSNU9n?oc=5",
       "message_id": null,
@@ -5630,7 +5613,7 @@
     "d40814ab591d7cfe": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "d40814ab591d7cfe",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFAxRTdBbE1WWTloQTN3Z2d4Snh1SlNsQWFZbFQ0NnFXTDJzbl9SU2h2a3R6SGhTQm5vbmFtMzd1Sy0zaGFiOHhOdnR2VkJoMWtPSDZkZ3pGb2g5d1Z3RHBUNUswRXhxc3ZLbkh2YlVmRGRfUlVCVi00TmxCOGZxaW03ODdsNzBIWjNUckI2RHVyQVBPaUNtUy1nVXNQRnpIdklENURUek5FTHRaT3pEQ2xwRFM1engzSUZ0NHJuRQ?oc=5",
       "message_id": null,
@@ -5698,7 +5681,7 @@
     "d77e159f7943d894": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T13:50:47.376736+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "d77e159f7943d894",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWExoZHdKZ3d1dTh1Z3F2QVpvS2piMkhBdTRoX1RqY0RNbEV5RW5rWktQaHUxTTFsdkJ4ZFJBQ3hnU09adjJZeWsyTVFZY3daME94QmlFMEl1OXZyN0g5WVBLMC1NbEhtYVdSQ0x4cmNVQmt2R253MnRPRVRNUDdMZ0toVkhLWFNkR3NVUVFPaDYtdU8tNE1JOHF1SllxM0pmMzJROHdfX09jZXB1Tnc?oc=5",
       "message_id": null,
@@ -6055,7 +6038,7 @@
     "e2dbce54b3273bc2": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-23T22:57:57.675502+00:00",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
       "id": "e2dbce54b3273bc2",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0xlSUZOY0pscVFITjZ3b2lOaXJxclUwbXZwYWg1Q2VqVE51SUNabUV5b2JRTGs0ZnVkdUx3OWVQVGY5eEZQQVktZ2tpdkdvZTMzVzRYdHRqUWl1bFV6bmFUS2NmYXJER0ZJci1KOE91dXlNVVhsSml3YTdjLVE1WjZDbHdadGhMOTQ0eXJjd2FqRW82cERHZWJqeXNEN2VQZzhmcjktVlcyWWJ1Y01UZ2NldzdzQmN6Y1pkaW1LRnF6aGc0OHc?oc=5",
       "message_id": null,
@@ -6067,6 +6050,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "İstanbul’da Market ve Restoranlara Denetim: Kasım Ayında Zam Yapanlar Tespit Edildi - Yenidevir Gazetesi",
+      "title_fa": ""
+    },
+    "e2fbddcd1a747154": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": "pollinations",
+      "first_seen": "2026-12-24T06:07:39.770568+00:00",
+      "id": "e2fbddcd1a747154",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTW1UWTEzNVE5UGpLcVZ6eUQ1VUxHa3RwdnJzSERzUEpYZFFiZ18xdUdUTlU1RVV4bVp0R0R0NHR4b1Uyc2RiU3ZxOHUzNElzY0NUMDEtUG10c0pLbi1XTlJuSVVzVk5YZGVZNjlKMTdpMDJLYUgzcm9iV2lONVhCWHhhZWxRRWl2NHZiUlZiTnNKNzQ4bVpaZXJISncteGhkZDhjaXhHNzM5YmxiNUR0OGpXOEFoMElSMEpKbzlveVdFWnRjQ0xB?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-23T20:02:00+00:00",
+      "score": 0,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "Eating Christmas dinner out? Columbus restaurants are open - The Columbus Dispatch",
       "title_fa": ""
     },
     "e35c98ca4fd78418": {
@@ -6803,12 +6803,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-22T19:42:34.841480+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
-    {
       "at": "2026-11-23T07:41:03.410000+00:00",
       "feeds": 6,
       "new": 12,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-23T22:57:57.675502+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-24T06:07:39.770568+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
