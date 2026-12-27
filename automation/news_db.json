@@ -136,23 +136,6 @@
       "title": "Türk sineması 2026’da Cannes’dan Berlin’e 12 festival programında temsil edildi - Mürekkep Haber",
       "title_fa": "سینمای ترکیه در ۱۲ جشنوارهٔ بین‌المللی حضور یافت"
     },
-    "046dc32d562db89c": {
-      "cat": "رویدادها و فراخوان‌های شهر استانبول",
-      "engine": null,
-      "first_seen": "2026-11-26T21:33:36.711583+00:00",
-      "id": "046dc32d562db89c",
-      "link": "https://yabangee.com/istanbul-wonder-village-atakoy-marina-arena/",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-25T16:25:29+00:00",
-      "score": null,
-      "source": "Yabangee Istanbul (رویدادها)",
-      "summary_fa": "",
-      "title": "Istanbul Wonder Village 2026 @ Ataköy Marina Arena",
-      "title_fa": ""
-    },
     "04eb67ac92f5c97c": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -253,6 +236,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Akfen’in iki restoranına Gault&Millau Türkiye 2027’den ödül - Haberton",
+      "title_fa": ""
+    },
+    "079eae90b50fdcd5": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": null,
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
+      "id": "079eae90b50fdcd5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWFzZ28yVWtBSjNKSlpZalRNdXQ3N0tzX3pkZ3ZYNzZqc0tORTNycnAwcm8zMGFwVzVCS083THgwZzZjYXRJODgyVTNuX3NfTlZmcGw0VGdLVkszWTc0Wms3bzhtZmsxNWZVckxwd19PRXpQS3ZYOFJnSkY5OEZmLTRhZThhMmVCYWZsNGRfRDB3R2xQTXBr?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-26T18:33:24+00:00",
+      "score": null,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "",
+      "title": "#spicyfood #chickenfeet #mukbang - NewsBreak: Local News & Alerts",
       "title_fa": ""
     },
     "08221d974798a969": {
@@ -1091,7 +1091,7 @@
     "293385d01ec0cd4c": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "293385d01ec0cd4c",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkNDZkx3by1tXzNwYTJTX09tV0cxTkkwT0pDS0tiVEw1blk5M0ZwNXROa2VKbExXQ2FPaE5RQmdIMjNWTjNfYVBkeXFBVjRtQjJTV0lpdE51UEEwUU1EWGFYR0lzamFDYWluSDR3T1R5VXZ5RTNPRHp5YTB4bENOdnBhaEU?oc=5",
       "message_id": null,
@@ -1329,7 +1329,7 @@
     "308f9e27bd0519f2": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "308f9e27bd0519f2",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa2N2ZHBTRlNUM2w3d1R3eHJ1dDJmRDNHVGx3LW01ZHZUUUdDU3B1ZmJpUXhvMWJFWW5vQWNJQUFGN1hKVDhFeHVLUzNNTDFCbHp6bXJLbDJUMUVDdFhudEJ5Um40clF6M0w3ZDZENWR5V0dvYlZoRW52TnVBUGhqaGpSY0RFbmM?oc=5",
       "message_id": null,
@@ -4117,7 +4117,7 @@
     "a27d871de1d38aea": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "a27d871de1d38aea",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWpaR0hyRXdBel9FZk5Wa3VzZ0RtTEl3eVk4MGhtY3ROWFdKcDNBMU5YaUViYTB2RmJpZzhsMW0zY2NXNXdpeUsyRWpHTDF3ZEItLUdqbV9zQW96MExwUHl2RDdlSDV1cTd3VTB4M202UDlqRzk2TkRmbGp1amlJcGp2NlN4QUl6azJYZ1VKMUZhY3BMVnBxc0FHV1JFU3pJdDkxaE1CU0xOejdXYTNySQ?oc=5",
       "message_id": null,
@@ -4286,16 +4286,16 @@
     },
     "a5e725d6762a9916": {
       "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "engine": "pollinations",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "a5e725d6762a9916",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEFwUjlWX0p6Sjlwa1JvbkhoaHhSNUFTZVU1ejdHLVY3VV9TOEJLM2ZaOFZVTzBWTGJmazhDQWlpQWRXcEotM01QejVaRjFnTGZKb0ZnSFdqXzY3c2VLR0R3U1dyVnY4OFNpTjE4TndtUEJmMUtiLWV4SzJCVENlcTMwQjgyNTFZa0tZUE1JUQ?oc=5",
       "message_id": null,
-      "post": null,
+      "post": false,
       "posted": false,
       "posted_at": null,
       "published": "2026-12-27T09:09:32+00:00",
-      "score": null,
+      "score": 3,
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Bodrum'da otel, restoran ve eğlence mekanları yılbaşına hazır - İşin Detayı Haber",
@@ -4457,7 +4457,7 @@
     "ad9cc568737194c4": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "ad9cc568737194c4",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUxhbWVrWEZWX0otUTdHQjJsYlkxX2tNVUlMTlZRbFhPaFR0dkZmd3g2MDl6aWFvMDg1b0xoVm1UYlBEbWlpd2dHVEF4cV91ckx1RUs5S2Q5emhZYkQ5Wk5sT2ttQ0RjRUQyTGRGOHctVm8tY1BxLWVOelljdlNNZHVadmF0c0Q0U29IcjRwVlFRM2M?oc=5",
       "message_id": null,
@@ -5613,7 +5613,7 @@
     "d9d1add2ce1cae94": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "d9d1add2ce1cae94",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFdmUkRucE9LMVJaR0hKMTlvYXlYZ3pCT1Q1Szd5dncwelVaRkY4X19pdUY4WnRTWHNNUUpIV0J1dnNTX2xGQ3ZyYlFobENOekpmSkFfdVgzVzNIeFhnOFFVWE5SM0s0dS1SdndUaXVfLTFYVUI4ekhuQzUweTlXcURTR0wtVzJmaGtjbEpEbmNkSWxyZy03UVhFd2t4ZEw1bXJfUjBaZGZicFBvNWY2WU9YMNIBuAFBVV95cUxPMnVTNl9Ba0xLLUdKSDdPSmtoTXlpR1FOQjhzWnptUkNncGp1V21iWXYxZUd6RF90aHJFMVFDWVNvb2tUUkcxdENuQkQ2VDEzc2RneE52OWxDc3BjLTVySlBWa3hzQ19YUEpOU1JhSDhWZDZ5MDR3bWRkVW1WTXNzYVhMSDJvbU84dTY2ZTBYN0JmeHRwNE9ZdFpVOVU2c3ZNN2FBWXBYNDVuQkZZRU9tUlhYUmtLbWlz?oc=5",
       "message_id": null,
@@ -5630,7 +5630,7 @@
     "d9e1cd9979ac0f84": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "d9e1cd9979ac0f84",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkhxNlExeW12VGc2VXNXWHNvamRqcFl1MmlNS29rSzBFRnBkSkxhTlg2TnA4WUZjbkRvN2s3QXR4blB2dTFPal8xMjlzR0NuNV8tWnRPeklXMjVJQUJyTTZ1Qk1Jblp6V2ZsYXhocHJWN0NTWUJPRXNUY084TmRNaElnS0s1SjB2Y2dfcjROWUFEV1ZSUHN1cE9PcklOdURVS2tmUUhzLWVHT2ZBeVI5SDQzNkE?oc=5",
       "message_id": null,
@@ -6310,7 +6310,7 @@
     "efe2e0335e907505": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "efe2e0335e907505",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYTBaRER6eTRtbFFDcXFMLTd2bXdheVZfWnJ6U0VBLVljalRCMnV0SW1HcGVYSnl1QWVyUlJLOGo2c3dLZzFzQnlwVlM0ck5oaTRhX0NuOVZEY3cySmkxREsybDZZN1lvejY4RXNJNDZLLTNRM2ExaFpWMHZ0aW9xczlQS2xMdTFjLXZULURoemdZakwzNVR5UFBfWGFobFh1ZVdCYjFmVUw?oc=5",
       "message_id": null,
@@ -6684,7 +6684,7 @@
     "fa4d10e6a9c840e9": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "fa4d10e6a9c840e9",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGRMVU5GV0JRbnNPWEtxd1lPX0pDNklIeGpwQzBucVRwb0RxUllpMUFxMHZjSWpXZjd5SUVYQzR5T0pkYnBPVi1ISFlFTS0tM21Yb0pWOXVoZ1NUbnlVaXlGZ3RBc0pzb3FhMzk2cjdReHdCbDBFLUpuVzA1S0Q1bTJVZFVIVkQ0R2JPOUFIV1psTWlLbDdxNjFTY2otOFlHZ3FvSnVBeWh6WUVjRVQ3TDR1WUV3dmthUlRIeA?oc=5",
       "message_id": null,
@@ -6718,7 +6718,7 @@
     "faa7ee20db410ab3": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-27T13:20:03.961748+00:00",
+      "first_seen": "2026-12-27T22:17:44.304774+00:00",
       "id": "faa7ee20db410ab3",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJTlpJd0dUMF9JUVZjb0FtYTh2RmxGTFd3d1RxeDlVTVVIem5aeTM0Z2hRTkRzVWo5TV9YamdxdUVBV3FkV2FOSmVaQjN6WXJGOGR4S0VIVlBtOXhzOWhONktsclhidjNJR0lGaWlabV91ZGdaRGZR?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-28T07:51:32.053158+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 1
-    },
     {
       "at": "2026-11-28T20:08:42.032932+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2026-12-27T13:20:03.961748+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2026-12-27T22:17:44.304774+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
