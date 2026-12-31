@@ -343,7 +343,7 @@
     "0a5e4f277febada4": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "0a5e4f277febada4",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUFOZ2dNX3lrdWRaQVl0WUdqR1lNdEh6QU93eWdnbi1naVlHdTBYbW9CSmdLR0ZtdFhKcWt3YkdDR1R4aHZGRVZoVl9JR2dIWVU2Y09Zc0k5SzJETzJOY1FPVTBUcFpJVnVKYWduYWxxZEVkSzloeUFOd043bjd0VEtDT3BVcmVubkV3dFZtaFdWdnVzN3ZkZUpkN2tfbWdJSHZnNnF0amhhU3JNZlRoMldWcl9WMDN6bDctWVZ0SFpfNXM4bGxTZzkxMTZVMmJLZHhFOA?oc=5",
       "message_id": null,
@@ -629,23 +629,6 @@
       "title": "Selçuk Ramazanoğlu | Gastronomi bir memleket meselesi - Independent Türkçe",
       "title_fa": ""
     },
-    "179df6da53ccbb8b": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": "pollinations",
-      "first_seen": "2026-11-29T20:33:00.444934+00:00",
-      "id": "179df6da53ccbb8b",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkRKRTY3YUktV1h6ajNSRzZtQVl4Z1UzU0RnWTZxVVZHd2NTcDRva1FvcDlfWmxoMnJ3Z2dDRC1iLWs2eVNhaXcyR1lnLUt0YlVhWUlGSG11RDh5dG8wa0hQNDE5RW43QlhVRWp3WUs1RXRtd2ZTSjM4akFmWTVjMTBkVEVENEVMOUNJdEZrYWRpQXFmZTNHbEJmMUtXQQ?oc=5",
-      "message_id": null,
-      "post": true,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-29T18:15:00+00:00",
-      "score": 6,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "یک کافه در استانبول با سرو قهوه در کیسه‌هایی شبیه سرم، در فضای مجازی پربازدید شده است.",
-      "title": "Istanbul cafe goes viral for serving coffee in 'IV drip' bags - Zamin.uz",
-      "title_fa": "کافه‌ای در استانبول قهوه را در کیسه‌های سرم سرو می‌کند"
-    },
     "17b30b9a58beedc4": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -700,7 +683,7 @@
     "19b739b5360953ac": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "19b739b5360953ac",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUlfY0xNMGthWjdvSGlBeXVReHVjcTEzSFVEa2l1bUFSV1A5UlBOaHhLWUtNYTZQZ2QweTlLVldjeUtJdlIwQUZWcER0Y0R6OGFiYm1sYzNJQjB1REVQVjZ4bGFwdWJSVkdWMDY4SE5veDRLdFM0YldXY2dObzBlOFd0bVZXazVxQlRHZHF0cEk4UQ?oc=5",
       "message_id": null,
@@ -899,6 +882,23 @@
       "source": "Google News — İstanbul restoran",
       "summary_fa": "",
       "title": "Saraybosna'daki restoran yangınında 2'si Türk vatandaşı 3 kişi hayatını kaybetti - TV5 Haber",
+      "title_fa": ""
+    },
+    "24270e192f78af8f": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": "pollinations",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "id": "24270e192f78af8f",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU0dVTUhkV3FZMmloZXQ2X2d4aTVMQU4tSzJlYWFKZnppRXR1TUV5U0trUy01cW1hOXF4dklHYVlTQjNsNVVlWFUwLXU1NDd4bEFrNXJhSC1XczJSQy1KY2FPUUMxOTBCNVhaZkItWDQxS1EwTW9NR3ZxRjU3X3NpZXpTUmh1S3NYRnFZSG9HUjdhVWZETGp0cXZyakRGR3NZbmpfRWlkTF82UHVZOW5TNDlOZmtmLTB0azBnR1h2X3Jzc2trSHJBTmF3?oc=5",
+      "message_id": 148,
+      "post": true,
+      "posted": true,
+      "posted_at": "2026-12-31T19:51:47.138061+00:00",
+      "published": "2026-12-31T17:58:00+00:00",
+      "score": 8,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Rafet İnce'nin restoranı nerede, hangi işletmenin ortağı? Çengelköy Lokanta Nevnihal hakkında bilgiler - Milli Gazete",
       "title_fa": ""
     },
     "243ecf9b3f84837a": {
@@ -1805,7 +1805,7 @@
     "3eca0f1863d680c1": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "3eca0f1863d680c1",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTNxSUpqN242RUItSERWaXRDc2dKcExRWDFBNjdMcE50UjV3SnVlNFp2UXlCVEZDWktvbEwtRm9QMHN2eVh3WGJoMlAwb0tIcDdiTjFrZ3J0OUJNRzc0UWx6V3BfcEdad1RqeVVMQ0x3eExhUEpRQU0yV1JNU3RBVU4tZks1cXlwelhGWTlaaHUzY01GbkZZ0gGUAUFVX3lxTE5XbFdwQWJfN1NPck02YkI0TnFROFZBWkRJcnREcFlITEpWUTl5UlpobmJpLVpPMHhOYTg4cVZxTEdPSEcxNGJLRUJVNUU4azBDbTBES2x6dUdBV2xWanRVMTlyemw1Y0JoQklnMWVLbzBZMm91ZVFMdVdfRjB4MlQ0UllzbnZQelVmeEVSNnpfRmxmVXI?oc=5",
       "message_id": null,
@@ -2856,6 +2856,23 @@
       "title": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy: 'Gastronomi, Turizm Stratejimizin Öncelikli Alanlarından Biridir' - Avrupa Gazete",
       "title_fa": ""
     },
+    "6e619c6027c1cc6b": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "id": "6e619c6027c1cc6b",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdTlENl9XUmg1bkxxR21RNUhMZjdHN1huMjBTbEJjSno5bnA4c2xEU3RsdEFfT1o0UF93MUpLV0NOYWVqRmhQWTYzQVBqdDhoU25oMDU1XzFiYWs0UHNHRHV3SW1panlvbHJyT1FEWVROYUpseWEwQ193WmpKUzN6elVkOWV2OUFFWmhnc3NGUTNVd3ZHM0xKNnVrVm8tek96anFVUFotVEQ3dVlDYUFXTVI1Q19URXc5RUtfRV9SajEtM3RmZXo0U2VSdVBiSFN1?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-31T14:03:15+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "MasterChef Muhammed Yahya Haliloğlu kimdir, nereli, kaç yaşında? İlk finalist Muhammed'in hayat hikayesi - Mersin Haber Merkezi",
+      "title_fa": ""
+    },
     "6f4242cc78de5cc1": {
       "cat": "رستوران و کافه در استانبول",
       "engine": "pollinations",
@@ -3043,23 +3060,6 @@
       "title": "Tekirdağ Malkara'da restoran bahçesine devrilen otomobilde 3 kişi yaralandı - Son Dakika",
       "title_fa": ""
     },
-    "77485dba437b6b64": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-29T20:33:00.444934+00:00",
-      "id": "77485dba437b6b64",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3FJc1hYaWJKUHF5ZHdyY1YyWFh3S0xIa25QYVhBcjk4U0ZTMUJFd1VwaEdIVHhWc3A1UDQyZnBEMDRmT3B4LW4zb041cXRYQzRnTGpOWjM0SEZJb3hxMVU0dkNNWnozUDZweUZzdjQ5cDBnSXdJQ3gxR1BVUmN6Mks5OFFiUElrWjJvVUkzcmg5UGl2QVFzV2syUW9rSDhXaFJGYzJyZVE?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-28T08:26:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Ayvalık'ın ürünleri Gastronomi Fuarı'nda - Habertürk",
-      "title_fa": ""
-    },
     "783584fe4e104e79": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -3097,7 +3097,7 @@
     "7a82493255eb22d1": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "7a82493255eb22d1",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1hDWW1wdklCWnQ1enRZNWl1cTZObVdkWmJ1Q1QyNjZuek9HSTRVRDVhUU1iRS1lWWVhRkN4Q3F6SkN1dXVaWUVYLXVkOG9oNjJUSUpUYy13WWV2Z2dwSlhYdnJuejhTN2J6bnFmcUx2VVBUMzlfdUpzdzZVVF9PNnNJUzdvUVFyYkE0bFZPZFVkcHNz?oc=5",
       "message_id": null,
@@ -3143,6 +3143,23 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "Muğla Üniversitesinin Gastronomi Ekibi İstanbul’dan Madalya ve Kupa ile Döndü - dikGAZETE.com",
+      "title_fa": ""
+    },
+    "7b938a8805379b66": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "id": "7b938a8805379b66",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk1QX0RDLUdNWlhHRzhEcWJBN01pNE80cC1LOEhOcWIwMi00MnVjOW1QSUdhQWpBM3N5bU5DZkYzNkhWUm0xWVlBTTJIakdaTm40YU5BRkJIemhjV2t0LTVmVkZldldDVXRpY0xZeGRlcVVEZWR4aXpXbjFQQTRaWXJ2Qy1TQVNCbGhSR2t6bUkySk1ZV21kUlBxV0pyTjhXeUYyMVYwVFNnaFJpcFBzRWhQUVNDR25EaWtSQVBXYXBhWnRucy1vTFJR?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-31T13:35:00+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "MasterChef Muhammed'in restoranı nerede? Kaç kişilik ekiple çalışıyor, Moskova projesini nasıl yönetti? - Milli Gazete",
       "title_fa": ""
     },
     "7be75002ea845c7c": {
@@ -3777,7 +3794,7 @@
     "93881a6685837b27": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "93881a6685837b27",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjlsd0k0cjQ3OWM0ZWdxVEVQVTVXbnppR3dsYW9aQnd6TkF2d2F2cUY2R1ZpaUJSTjVxcXJwY3VLNEo2V2wyNXVwZXg3UUh0X21WQ2JfYlRKZklUU19sSzN0Z0VlTm50d3FEcnJVX2dsS3pRSnROSHB0V2k5SzFIbTRUTlZYNzZrV0xGZkFKVXRrZ1FiN00wa1VUQTM3VG8wMVFIcUtUVFplQlJRZGcyZS1JVGZkU3c?oc=5",
       "message_id": null,
@@ -3794,7 +3811,7 @@
     "93cbad379bdfdb4a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "93cbad379bdfdb4a",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNlA3VUg1QWRyd3luM1lqSTBLOU5ESDBHV3ltS3FVeXBLQlp0c213ay1wd2hMSnNpZ2RBdm1qU3ZsQVhVTzNEWDluQ2t5TWlCY1Z3OWZTWXFBM2EyWWdfN3Q1UkRkN3F2TXVHc0xXYjFRc2w5Sldud1FMMUgtSkZBMnl6QUtzQ2lpUW83dXhNN3hkai1mdG96NFNZbXk2d1poOU5nbW5HWjRSMUNlS2tDUjNNYkx1aFZETUQzbV9UaHdhS01ITlJhY19yeG55UFBzMnhrQ0hZS0gwVTVyUGFQMkZaU0FuanM?oc=5",
       "message_id": null,
@@ -3981,7 +3998,7 @@
     "9d024d26ba62fc07": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
       "id": "9d024d26ba62fc07",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzgwUTdva0ZQTDNjbXNOd3ZrcTZpVGZ2QXVONm9yamVxNnQtVGUwNFUyb2M3SzMzeHZacHl0dTRPT0N1bkFrVm9TdEwySXYtcHljME9BOGhQbzZqczJvR0Nka2I4SG1scjB4NUItMmxtMUtCOEIxeTJ6QWhkRDhGMHVFcEdEN0E3M0l5UFVtM1hMbmhLVzRrMFZtVXU2dlRDR2NxamJseU55VmZIVGlURjRyNU5iamdBWmc?oc=5",
       "message_id": null,
@@ -4367,23 +4384,6 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "Bakan Ersoy: Ülkemizin mutfak zenginliğini dünyanın dört bir yanına taşıyoruz - DHA | Demirören Haber Ajansı",
-      "title_fa": ""
-    },
-    "a518929af402d3e0": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-29T20:33:00.444934+00:00",
-      "id": "a518929af402d3e0",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFE2aUR1eGstMUp6OVZETEFHQ0Vpb1UxMnhpQnpsRm9vNS1LaXZwR0RqSWZWTkNibC1Hdk5sQWdPbV9adHpDZnEzRV9TUFJmOFVNNXI5QTh0bUExN1JRRlBvc2ZaZjNBOTYxeDJwNEhZWUROZ21yQ2dMcGVNNEdqbGNram1xM1Nnd1BJczBGTGxGcmRoaS1wMGlsY2NucjVrcXZZ0gFXQVVfeXFMUGYtY084YlloNmhHZzNwd0RjNnZFaDV6Z19SRlBNcTdKSXo4ZzRBMWJYeFdoM2dpd2k5VFRlcHo3RVU5RVVGMENHcUFNaVRiZXBhckZhbFVj?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-29T12:31:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Malatya'daki 9 Restoran İncili Gastronomi Rehberi'nde Yer Aldı - Mersin Haber",
       "title_fa": ""
     },
     "a5cc271fc089fa73": {
@@ -4996,23 +4996,6 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "KÜDEF’İN ARALIK AYI GASTRONOMİ VE KÜLTÜR BULUŞMASI KASTAMONU LEZZETLERİYLE RENKLENDİ - Yaşam Gazetesi",
-      "title_fa": ""
-    },
-    "ba3a107fe311a340": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-29T20:33:00.444934+00:00",
-      "id": "ba3a107fe311a340",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR01HZVRkUXBla21LMnhSNWIyMjljaW9uYXRUQWExNE9SQ0p1SllsdGpNYkd6X1gxX2ppYjBKU3Z5ZFdQUkNWc1NqWVprOFJSTDlKcjl5OHNxblNzcUxDSjV4emlhUHNwYThUZURWdVN1TTU1Z2pHdVNQbHN0Z2M4RTNGNTlqREVLUzAwbXJERFh4QWhGcGJpYnNjRzZ6NV9jcDNVSTYyMmVmWk1fblRTVTRXT0M?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-28T12:15:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "Başak Gümülcinelioğlu Grand Maison İstanbul'da: Gastronomi Dergisi Editörü Hande Olacak - Televizyon Gazetesi",
       "title_fa": ""
     },
     "bac3dce430482ac6": {
@@ -6120,23 +6103,6 @@
       "title": "Türkiye Michelin Yıldızlı Restoranlar 2027 (TAM LİSTE) Türkiye’de Michelin Yıldızlı restoranlar hangileri? - Haberler",
       "title_fa": ""
     },
-    "e601f667608ea1df": {
-      "cat": "گاسترونومی و جشنواره‌های غذا",
-      "engine": null,
-      "first_seen": "2026-11-29T20:33:00.444934+00:00",
-      "id": "e601f667608ea1df",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRW5lLWZWZEhnR2JlWWh4LW9tbndnYzRSQ25TSTlDbDFxV3FLQnBTdGlGOHh6a2NFaklsenoyb3N3ME9KTGxvc1lZckNIek9hZGhRM09WNEtPSGVrYWF3Wmg3cFlGblROMHhQSjVLZGh5ZkdxT1BwNHNuNG80RDdGM0xpVHNQY3FNcEtVenc3aThrcmh5eVFHa2IzTDF6cnZZYTRnLU1UVnRkSnJ5Z0VzQ0RxOTN0YmNUbzVuUmFDWS01TXpSdTlScGFqU2xZTTdweU5RMUhsemc?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-28T08:54:00+00:00",
-      "score": null,
-      "source": "Google News — İstanbul gastronomi",
-      "summary_fa": "",
-      "title": "11. Gastromasa İstanbul Uluslararası Gastronomi Konferansı ve Fuarı - Türkistan'dan - Haber - TRT Avaz",
-      "title_fa": ""
-    },
     "e647eca12a5ddf53": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -6647,6 +6613,23 @@
       "title": "İstanbul Üniversitesinde Arap Dili Günü kapsamında sempozyum ve festival düzenlendi - https://www.gazeteburdur.com.tr/",
       "title_fa": ""
     },
+    "f983dc6e00231694": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "id": "f983dc6e00231694",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnhmMXlQUGRuY25uU2Y0ZEEwZjFtMUtWVHJ4MFd0YjRFcHc4akJyS0YwdDl5R0tGclktQ2E3QnFDVEUxTHV4WF9xUWF2NHJzQVZsUEYzeV9GX2M5M1R2NU84dGtoV1A3YUZ4VmdJVTJxU1Zoa2pWbm9DUUJzNXUwLVBWZ19FOXJPSzc5SEE1RU9jRjZTRG4zYW5xUVA?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-31T12:55:09+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "MasterChef Yahya kimdir? Muhammed Yahya Haliloğlu’nun hayatı - Haber Gündemim",
+      "title_fa": ""
+    },
     "f9fa2bf4b4ee5785": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -6732,6 +6715,23 @@
       "title": "27 dev restoran ve kahve zincirine soruşturma - LEBLEBİ TV",
       "title_fa": ""
     },
+    "faea62cb5d03491a": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "id": "faea62cb5d03491a",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTjZXLVBmNXlPeUhleWROSWo0Zy1CWHZ5T0ctenpsVUZNUW1JVHdKY0pCdGxhbmhtM1o3Si1lWVJEaTNjeVJaTDgyeEI0SmJveHlNUGpHVUs2VGM3NDhmNlRKZVpXbG1MelRBUG5DcWkxNE9nd0FHajB3UzgxTl9oZlZuZ3l2VzZM?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2026-12-31T07:16:15+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Kırklareli'nde market, restoran ve pastaneler denetlendi - İşin Detayı Haber",
+      "title_fa": ""
+    },
     "fb41a7f78390ce3b": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-12-04T07:56:48.691111+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
     {
       "at": "2026-12-04T20:52:43.288376+00:00",
       "feeds": 6,
@@ -7161,6 +7155,12 @@
       "feeds": 6,
       "new": 12,
       "posted": 0
+    },
+    {
+      "at": "2026-12-31T19:51:47.138061+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 1
     }
   ]
 }
