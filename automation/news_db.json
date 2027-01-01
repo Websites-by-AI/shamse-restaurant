@@ -343,7 +343,7 @@
     "0a5e4f277febada4": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "0a5e4f277febada4",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUFOZ2dNX3lrdWRaQVl0WUdqR1lNdEh6QU93eWdnbi1naVlHdTBYbW9CSmdLR0ZtdFhKcWt3YkdDR1R4aHZGRVZoVl9JR2dIWVU2Y09Zc0k5SzJETzJOY1FPVTBUcFpJVnVKYWduYWxxZEVkSzloeUFOd043bjd0VEtDT3BVcmVubkV3dFZtaFdWdnVzN3ZkZUpkN2tfbWdJSHZnNnF0amhhU3JNZlRoMldWcl9WMDN6bDctWVZ0SFpfNXM4bGxTZzkxMTZVMmJLZHhFOA?oc=5",
       "message_id": null,
@@ -700,7 +700,7 @@
     "19b739b5360953ac": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "19b739b5360953ac",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUlfY0xNMGthWjdvSGlBeXVReHVjcTEzSFVEa2l1bUFSV1A5UlBOaHhLWUtNYTZQZ2QweTlLVldjeUtJdlIwQUZWcER0Y0R6OGFiYm1sYzNJQjB1REVQVjZ4bGFwdWJSVkdWMDY4SE5veDRLdFM0YldXY2dObzBlOFd0bVZXazVxQlRHZHF0cEk4UQ?oc=5",
       "message_id": null,
@@ -1822,7 +1822,7 @@
     "3eca0f1863d680c1": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "3eca0f1863d680c1",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTNxSUpqN242RUItSERWaXRDc2dKcExRWDFBNjdMcE50UjV3SnVlNFp2UXlCVEZDWktvbEwtRm9QMHN2eVh3WGJoMlAwb0tIcDdiTjFrZ3J0OUJNRzc0UWx6V3BfcEdad1RqeVVMQ0x3eExhUEpRQU0yV1JNU3RBVU4tZks1cXlwelhGWTlaaHUzY01GbkZZ0gGUAUFVX3lxTE5XbFdwQWJfN1NPck02YkI0TnFROFZBWkRJcnREcFlITEpWUTl5UlpobmJpLVpPMHhOYTg4cVZxTEdPSEcxNGJLRUJVNUU4azBDbTBES2x6dUdBV2xWanRVMTlyemw1Y0JoQklnMWVLbzBZMm91ZVFMdVdfRjB4MlQ0UllzbnZQelVmeEVSNnpfRmxmVXI?oc=5",
       "message_id": null,
@@ -2244,6 +2244,23 @@
       "title": "Bozüyük’ün Gastronomi Şampiyonları Kaymakamlıkta Ağırlandı - Gündem11",
       "title_fa": ""
     },
+    "4f8f8a5e238b6318": {
+      "cat": "رستوران و کافه در استانبول",
+      "engine": null,
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
+      "id": "4f8f8a5e238b6318",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHNMSVdIc2M3RkdkMWluRGszaWl0WERnOHo5Smdjb2NZTlZqZlNQLWlIcENkZXc0UExpUXA0c3hEVGpkYlVtNDJmRi1HWWJOWTBFcE9pNGVtNFAwcVB3N2lMUkl1U2NGZWZyazRCZDUxRUhHb0x2OVhDZHJQR3BlVTE0ZmtIeEU?oc=5",
+      "message_id": null,
+      "post": null,
+      "posted": false,
+      "posted_at": null,
+      "published": "2027-01-01T08:29:42+00:00",
+      "score": null,
+      "source": "Google News — İstanbul restoran",
+      "summary_fa": "",
+      "title": "Otelden restorana tek çatıda dijital dönüşüm - İstanbul Ticaret Gazetesi",
+      "title_fa": ""
+    },
     "500849f99a08ca23": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -2345,6 +2362,23 @@
       "summary_fa": "",
       "title": "2027 yılında restoranlar ne kadar zam yapacak? - Gazete Pencere",
       "title_fa": ""
+    },
+    "53b0fc37dafc43c9": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": "pollinations",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
+      "id": "53b0fc37dafc43c9",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWk1vTXNibmR4cHVocVVCdDUwbW5qLUljMG9FcFp2S1BqaG80X2RLWDZKSnhMRHZhWVEwRENianljNHhoZDl2aC16RC1Vc0RYTVdGa3Q4ekVzSER6eWl2ZkFQNlN5Wk5zak1zZzExUW5fR0ZDR3BhVVh6d0xBek9mekw1UFhqM0FKQmU5Zjg5NFhBeTVMdWF2NGtxU041QVUtTGRxZmJmdTg5bmpmZVpB?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2027-01-01T13:01:18+00:00",
+      "score": 0,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "تهیه شده",
+      "title": "Istanbul inflation reaches 32.98% in December as food prices surge - Türkiye Today",
+      "title_fa": "تهیه نشده"
     },
     "53e3f650caf6586e": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
@@ -2876,7 +2910,7 @@
     "6e619c6027c1cc6b": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "6e619c6027c1cc6b",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdTlENl9XUmg1bkxxR21RNUhMZjdHN1huMjBTbEJjSno5bnA4c2xEU3RsdEFfT1o0UF93MUpLV0NOYWVqRmhQWTYzQVBqdDhoU25oMDU1XzFiYWs0UHNHRHV3SW1panlvbHJyT1FEWVROYUpseWEwQ193WmpKUzN6elVkOWV2OUFFWmhnc3NGUTNVd3ZHM0xKNnVrVm8tek96anFVUFotVEQ3dVlDYUFXTVI1Q19URXc5RUtfRV9SajEtM3RmZXo0U2VSdVBiSFN1?oc=5",
       "message_id": null,
@@ -3114,7 +3148,7 @@
     "7a82493255eb22d1": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "7a82493255eb22d1",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1hDWW1wdklCWnQ1enRZNWl1cTZObVdkWmJ1Q1QyNjZuek9HSTRVRDVhUU1iRS1lWWVhRkN4Q3F6SkN1dXVaWUVYLXVkOG9oNjJUSUpUYy13WWV2Z2dwSlhYdnJuejhTN2J6bnFmcUx2VVBUMzlfdUpzdzZVVF9PNnNJUzdvUVFyYkE0bFZPZFVkcHNz?oc=5",
       "message_id": null,
@@ -3165,7 +3199,7 @@
     "7b938a8805379b66": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "7b938a8805379b66",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk1QX0RDLUdNWlhHRzhEcWJBN01pNE80cC1LOEhOcWIwMi00MnVjOW1QSUdhQWpBM3N5bU5DZkYzNkhWUm0xWVlBTTJIakdaTm40YU5BRkJIemhjV2t0LTVmVkZldldDVXRpY0xZeGRlcVVEZWR4aXpXbjFQQTRaWXJ2Qy1TQVNCbGhSR2t6bUkySk1ZV21kUlBxV0pyTjhXeUYyMVYwVFNnaFJpcFBzRWhQUVNDR25EaWtSQVBXYXBhWnRucy1vTFJR?oc=5",
       "message_id": null,
@@ -3811,7 +3845,7 @@
     "93881a6685837b27": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "93881a6685837b27",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjlsd0k0cjQ3OWM0ZWdxVEVQVTVXbnppR3dsYW9aQnd6TkF2d2F2cUY2R1ZpaUJSTjVxcXJwY3VLNEo2V2wyNXVwZXg3UUh0X21WQ2JfYlRKZklUU19sSzN0Z0VlTm50d3FEcnJVX2dsS3pRSnROSHB0V2k5SzFIbTRUTlZYNzZrV0xGZkFKVXRrZ1FiN00wa1VUQTM3VG8wMVFIcUtUVFplQlJRZGcyZS1JVGZkU3c?oc=5",
       "message_id": null,
@@ -3828,7 +3862,7 @@
     "93cbad379bdfdb4a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "93cbad379bdfdb4a",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNlA3VUg1QWRyd3luM1lqSTBLOU5ESDBHV3ltS3FVeXBLQlp0c213ay1wd2hMSnNpZ2RBdm1qU3ZsQVhVTzNEWDluQ2t5TWlCY1Z3OWZTWXFBM2EyWWdfN3Q1UkRkN3F2TXVHc0xXYjFRc2w5Sldud1FMMUgtSkZBMnl6QUtzQ2lpUW83dXhNN3hkai1mdG96NFNZbXk2d1poOU5nbW5HWjRSMUNlS2tDUjNNYkx1aFZETUQzbV9UaHdhS01ITlJhY19yeG55UFBzMnhrQ0hZS0gwVTVyUGFQMkZaU0FuanM?oc=5",
       "message_id": null,
@@ -4015,7 +4049,7 @@
     "9d024d26ba62fc07": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "9d024d26ba62fc07",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzgwUTdva0ZQTDNjbXNOd3ZrcTZpVGZ2QXVONm9yamVxNnQtVGUwNFUyb2M3SzMzeHZacHl0dTRPT0N1bkFrVm9TdEwySXYtcHljME9BOGhQbzZqczJvR0Nka2I4SG1scjB4NUItMmxtMUtCOEIxeTJ6QWhkRDhGMHVFcEdEN0E3M0l5UFVtM1hMbmhLVzRrMFZtVXU2dlRDR2NxamJseU55VmZIVGlURjRyNU5iamdBWmc?oc=5",
       "message_id": null,
@@ -5763,23 +5797,6 @@
       "title": "Akçaabat’ın Genç Şefleri İstanbul’a Damga Vurdu! Tam 12 Madalya Kazandılar - Taka Gazete",
       "title_fa": ""
     },
-    "db3e416cf2f88d08": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-30T08:25:56.208117+00:00",
-      "id": "db3e416cf2f88d08",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTBxLURCWkNrRmh4TGVaWjJKM3BkcS0xWXcxcDZEMGUzSmF3RUNxYmJaU09Od0tBVHc4VEliemdQaG5XYW9UdG5lU3QyTFNOV3N6dWFoTHdaM3JHS0VWaWlEbzZhdVktQWg5NlhaRTBfdW9CQ1dNOUc4YzQwNnpYYVZLMnJpRWxabWEtcE51TXU0WmNKVmU5MG9PTFdMVnNVRmfSAacBQVVfeXFMTUVhYnVpWmk3SGtvMlpQQk92WmlMcFdoYzN6Z3V5cjFBaTNXa3VjZjNqb0otU3N3cFpjU2RoR3IxSjJwNXVFZjRfNlhQdUwzTHQzWWlQcFNxaktLQTlxOS1vUjZRRHdrOEk5SWItVUJUMkxfUXFHYVp1blM5NUtLbHRkbnN5TlExYWRDN0ZibzBfQ1o3WHZJS2hMYl9VTEtwVXJ2akYwWDA?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-29T12:34:01+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Malatya'nın dokuz lezzet durağı İncili Gastronomi Rehberi'ne girdi - Aksiyon.com.TR",
-      "title_fa": ""
-    },
     "dd8ef67ac427c308": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -5931,23 +5948,6 @@
       "source": "Google News — İstanbul gastronomi",
       "summary_fa": "",
       "title": "Fairmont Quasar Istanbul’un Aila restoranına Michelin’den üst üste ödüller! - Tourism Today",
-      "title_fa": ""
-    },
-    "e0c49e26907c9920": {
-      "cat": "رستوران و کافه در استانبول",
-      "engine": null,
-      "first_seen": "2026-11-30T08:25:56.208117+00:00",
-      "id": "e0c49e26907c9920",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPak5GQlY0WW9nSFcwb2FFUDJ4T1d2ZmE4WW40Wk51Y2NzSmE0VEJoYjlpYXQzQWkzTW10Q3ZOUlJTb05xMXBQeDlTczlweC1WcWdJNWlLbEg3UnNPX2dPSm95Q2o1Vzkzb2l6S1pDYWtEbkRES1V2bXJaa3d2ZHVDb2tIeDVMazNNYWNmTGVxS1dxdzQ5Mmh0LTJKQWQwUGtQZGgxWHM4TmdONVQtOWV6Mw?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-29T12:31:12+00:00",
-      "score": null,
-      "source": "Google News — İstanbul restoran",
-      "summary_fa": "",
-      "title": "Malatya’nın 9 lezzet durağı İncili Gastronomi Rehberi’ne girdi İhlas Haber Ajansı - İhlas Haber Ajansı",
       "title_fa": ""
     },
     "e0e18b16003e6405": {
@@ -6735,7 +6735,7 @@
     "faea62cb5d03491a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "first_seen": "2027-01-01T19:59:15.505852+00:00",
       "id": "faea62cb5d03491a",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTjZXLVBmNXlPeUhleWROSWo0Zy1CWHZ5T0ctenpsVUZNUW1JVHdKY0pCdGxhbmhtM1o3Si1lWVJEaTNjeVJaTDgyeEI0SmJveHlNUGpHVUs2VGM3NDhmNlRKZVpXbG1MelRBUG5DcWkxNE9nd0FHajB3UzgxTl9oZlZuZ3l2VzZM?oc=5",
       "message_id": null,
@@ -6802,12 +6802,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-12-05T07:48:26.759245+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 1
-    },
     {
       "at": "2026-12-05T20:30:40.356477+00:00",
       "feeds": 6,
@@ -7158,6 +7152,12 @@
     },
     {
       "at": "2027-01-01T06:56:58.294720+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
+    },
+    {
+      "at": "2027-01-01T19:59:15.505852+00:00",
       "feeds": 6,
       "new": 12,
       "posted": 0
