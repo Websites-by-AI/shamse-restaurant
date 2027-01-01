@@ -343,7 +343,7 @@
     "0a5e4f277febada4": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "0a5e4f277febada4",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUFOZ2dNX3lrdWRaQVl0WUdqR1lNdEh6QU93eWdnbi1naVlHdTBYbW9CSmdLR0ZtdFhKcWt3YkdDR1R4aHZGRVZoVl9JR2dIWVU2Y09Zc0k5SzJETzJOY1FPVTBUcFpJVnVKYWduYWxxZEVkSzloeUFOd043bjd0VEtDT3BVcmVubkV3dFZtaFdWdnVzN3ZkZUpkN2tfbWdJSHZnNnF0amhhU3JNZlRoMldWcl9WMDN6bDctWVZ0SFpfNXM4bGxTZzkxMTZVMmJLZHhFOA?oc=5",
       "message_id": null,
@@ -646,6 +646,23 @@
       "title": "Kafkas Üniversitesi Öğrencilerinden Uluslararası Gastronomi Festivalinde 13 Madalya Ve 1 Kupa - Kars Manşet",
       "title_fa": ""
     },
+    "17cebb3be89a1cba": {
+      "cat": "خبرهای بین‌المللی غذا و رستوران",
+      "engine": "pollinations",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
+      "id": "17cebb3be89a1cba",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aamhXVkFtdHNON3lnZWZrOFpnWXV0N285WWpvTkFjdWQ2aFFDVnRJNzBPV3hxdEpCT2FF?oc=5",
+      "message_id": null,
+      "post": false,
+      "posted": false,
+      "posted_at": null,
+      "published": "2027-01-01T05:45:00+00:00",
+      "score": 1,
+      "source": "Google News — Istanbul food",
+      "summary_fa": "خبر رویداد بین‌المللی غذایی در استانبول با attracting ۵۶,۱۶۷ بازدید.",
+      "title": "WorldFood Istanbul 2026 Draws 56,167 Visitors and 2,225 Brands in First December Run at IFM - Howl.Link",
+      "title_fa": ""
+    },
     "17eaf42c043bba6e": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
@@ -683,7 +700,7 @@
     "19b739b5360953ac": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "19b739b5360953ac",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUlfY0xNMGthWjdvSGlBeXVReHVjcTEzSFVEa2l1bUFSV1A5UlBOaHhLWUtNYTZQZ2QweTlLVldjeUtJdlIwQUZWcER0Y0R6OGFiYm1sYzNJQjB1REVQVjZ4bGFwdWJSVkdWMDY4SE5veDRLdFM0YldXY2dObzBlOFd0bVZXazVxQlRHZHF0cEk4UQ?oc=5",
       "message_id": null,
@@ -2162,7 +2179,7 @@
     "4ebc8717d62a100a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T06:24:38.728948+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "4ebc8717d62a100a",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmJ2MU5rb3NQaGJlTVpLMXZXZld4d0ZpWUNCN2cwTE82MTFQMDhUZTAzMW1qRWVLZ0JhVkhCTnZHQkZNdENaM1Fac3U1QWRqZ1BlaHdPQzB3MklRTzJ4SlFRSlR1cW5aSU5NcUNIRlcwWWVhNnRjTlNKVkxEOFMzVGw1RXYzb1M1c0NLQnhqWmprT3RjcV9PRUo2c2M?oc=5",
       "message_id": null,
@@ -2859,7 +2876,7 @@
     "6e619c6027c1cc6b": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "6e619c6027c1cc6b",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdTlENl9XUmg1bkxxR21RNUhMZjdHN1huMjBTbEJjSno5bnA4c2xEU3RsdEFfT1o0UF93MUpLV0NOYWVqRmhQWTYzQVBqdDhoU25oMDU1XzFiYWs0UHNHRHV3SW1panlvbHJyT1FEWVROYUpseWEwQ193WmpKUzN6elVkOWV2OUFFWmhnc3NGUTNVd3ZHM0xKNnVrVm8tek96anFVUFotVEQ3dVlDYUFXTVI1Q19URXc5RUtfRV9SajEtM3RmZXo0U2VSdVBiSFN1?oc=5",
       "message_id": null,
@@ -3097,7 +3114,7 @@
     "7a82493255eb22d1": {
       "cat": "گاسترونومی و جشنواره‌های غذا",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "7a82493255eb22d1",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1hDWW1wdklCWnQ1enRZNWl1cTZObVdkWmJ1Q1QyNjZuek9HSTRVRDVhUU1iRS1lWWVhRkN4Q3F6SkN1dXVaWUVYLXVkOG9oNjJUSUpUYy13WWV2Z2dwSlhYdnJuejhTN2J6bnFmcUx2VVBUMzlfdUpzdzZVVF9PNnNJUzdvUVFyYkE0bFZPZFVkcHNz?oc=5",
       "message_id": null,
@@ -3148,7 +3165,7 @@
     "7b938a8805379b66": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "7b938a8805379b66",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk1QX0RDLUdNWlhHRzhEcWJBN01pNE80cC1LOEhOcWIwMi00MnVjOW1QSUdhQWpBM3N5bU5DZkYzNkhWUm0xWVlBTTJIakdaTm40YU5BRkJIemhjV2t0LTVmVkZldldDVXRpY0xZeGRlcVVEZWR4aXpXbjFQQTRaWXJ2Qy1TQVNCbGhSR2t6bUkySk1ZV21kUlBxV0pyTjhXeUYyMVYwVFNnaFJpcFBzRWhQUVNDR25EaWtSQVBXYXBhWnRucy1vTFJR?oc=5",
       "message_id": null,
@@ -3794,7 +3811,7 @@
     "93881a6685837b27": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "93881a6685837b27",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjlsd0k0cjQ3OWM0ZWdxVEVQVTVXbnppR3dsYW9aQnd6TkF2d2F2cUY2R1ZpaUJSTjVxcXJwY3VLNEo2V2wyNXVwZXg3UUh0X21WQ2JfYlRKZklUU19sSzN0Z0VlTm50d3FEcnJVX2dsS3pRSnROSHB0V2k5SzFIbTRUTlZYNzZrV0xGZkFKVXRrZ1FiN00wa1VUQTM3VG8wMVFIcUtUVFplQlJRZGcyZS1JVGZkU3c?oc=5",
       "message_id": null,
@@ -3811,7 +3828,7 @@
     "93cbad379bdfdb4a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "93cbad379bdfdb4a",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNlA3VUg1QWRyd3luM1lqSTBLOU5ESDBHV3ltS3FVeXBLQlp0c213ay1wd2hMSnNpZ2RBdm1qU3ZsQVhVTzNEWDluQ2t5TWlCY1Z3OWZTWXFBM2EyWWdfN3Q1UkRkN3F2TXVHc0xXYjFRc2w5Sldud1FMMUgtSkZBMnl6QUtzQ2lpUW83dXhNN3hkai1mdG96NFNZbXk2d1poOU5nbW5HWjRSMUNlS2tDUjNNYkx1aFZETUQzbV9UaHdhS01ITlJhY19yeG55UFBzMnhrQ0hZS0gwVTVyUGFQMkZaU0FuanM?oc=5",
       "message_id": null,
@@ -3998,7 +4015,7 @@
     "9d024d26ba62fc07": {
       "cat": "خبرهای بین‌المللی غذا و رستوران",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "9d024d26ba62fc07",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzgwUTdva0ZQTDNjbXNOd3ZrcTZpVGZ2QXVONm9yamVxNnQtVGUwNFUyb2M3SzMzeHZacHl0dTRPT0N1bkFrVm9TdEwySXYtcHljME9BOGhQbzZqczJvR0Nka2I4SG1scjB4NUItMmxtMUtCOEIxeTJ6QWhkRDhGMHVFcEdEN0E3M0l5UFVtM1hMbmhLVzRrMFZtVXU2dlRDR2NxamJseU55VmZIVGlURjRyNU5iamdBWmc?oc=5",
       "message_id": null,
@@ -6616,7 +6633,7 @@
     "f983dc6e00231694": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "f983dc6e00231694",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnhmMXlQUGRuY25uU2Y0ZEEwZjFtMUtWVHJ4MFd0YjRFcHc4akJyS0YwdDl5R0tGclktQ2E3QnFDVEUxTHV4WF9xUWF2NHJzQVZsUEYzeV9GX2M5M1R2NU84dGtoV1A3YUZ4VmdJVTJxU1Zoa2pWbm9DUUJzNXUwLVBWZ19FOXJPSzc5SEE1RU9jRjZTRG4zYW5xUVA?oc=5",
       "message_id": null,
@@ -6718,7 +6735,7 @@
     "faea62cb5d03491a": {
       "cat": "رستوران و کافه در استانبول",
       "engine": null,
-      "first_seen": "2026-12-31T19:51:47.138061+00:00",
+      "first_seen": "2027-01-01T06:56:58.294720+00:00",
       "id": "faea62cb5d03491a",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTjZXLVBmNXlPeUhleWROSWo0Zy1CWHZ5T0ctenpsVUZNUW1JVHdKY0pCdGxhbmhtM1o3Si1lWVJEaTNjeVJaTDgyeEI0SmJveHlNUGpHVUs2VGM3NDhmNlRKZVpXbG1MelRBUG5DcWkxNE9nd0FHajB3UzgxTl9oZlZuZ3l2VzZM?oc=5",
       "message_id": null,
@@ -6782,32 +6799,9 @@
       "summary_fa": "",
       "title": "Gastromasa 2026: Gastronomi Trendleri, Şefler ve Ödüller - Oggusto",
       "title_fa": ""
-    },
-    "ff1c9d56c55f3deb": {
-      "cat": "خبرهای بین‌المللی غذا و رستوران",
-      "engine": null,
-      "first_seen": "2026-11-30T08:25:56.208117+00:00",
-      "id": "ff1c9d56c55f3deb",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVmU1R2tCdFF4VkV4V2hadEJQU3YybWt3d1lLS1YzeUlGZG14b0wxOFhuTW9FVThnS1p1TFNpRUFHLWhBMVRGbWJZOTc3WWJJWXdEVDM1ZlNPbGVkbU5NbXpQRkZqRGdCd3RUa0VTdmliLVdHd3FMWHhHT2JRMDZ1WkpZWFMxeXl5eWpDbldkdEwxUzJURDM1WU9tZEhiazYxNUZfWUN3QXA0REZkOW55NzRna1g3Rzg1dGpRRW44MDBHMEtL?oc=5",
-      "message_id": null,
-      "post": null,
-      "posted": false,
-      "posted_at": null,
-      "published": "2026-11-28T12:01:02+00:00",
-      "score": null,
-      "source": "Google News — Istanbul food",
-      "summary_fa": "",
-      "title": "Qatar Chamber Wraps Up Istanbul Halal Summit Participation - News and Statistics - IndexBox",
-      "title_fa": ""
     }
   },
   "runs": [
-    {
-      "at": "2026-12-04T20:52:43.288376+00:00",
-      "feeds": 6,
-      "new": 12,
-      "posted": 0
-    },
     {
       "at": "2026-12-05T07:48:26.759245+00:00",
       "feeds": 6,
@@ -7161,6 +7155,12 @@
       "feeds": 6,
       "new": 12,
       "posted": 1
+    },
+    {
+      "at": "2027-01-01T06:56:58.294720+00:00",
+      "feeds": 6,
+      "new": 12,
+      "posted": 0
     }
   ]
 }
